@@ -1,0 +1,372 @@
+> Task :gradle-plugin:settings-plugin:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :gradle-plugin:shared:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :gradle-plugin:shared:compileKotlin UP-TO-DATE
+> Task :gradle-plugin:shared:compileJava NO-SOURCE
+> Task :gradle-plugin:shared:processResources NO-SOURCE
+> Task :gradle-plugin:shared:classes UP-TO-DATE
+> Task :gradle-plugin:shared:jar UP-TO-DATE
+> Task :gradle-plugin:settings-plugin:compileKotlin UP-TO-DATE
+> Task :gradle-plugin:settings-plugin:compileJava NO-SOURCE
+> Task :gradle-plugin:settings-plugin:pluginDescriptors UP-TO-DATE
+> Task :gradle-plugin:settings-plugin:processResources UP-TO-DATE
+> Task :gradle-plugin:settings-plugin:classes UP-TO-DATE
+> Task :gradle-plugin:settings-plugin:jar UP-TO-DATE
+> Task :gradle-plugin:react-native-gradle-plugin:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :gradle-plugin:react-native-gradle-plugin:compileKotlin UP-TO-DATE
+> Task :gradle-plugin:react-native-gradle-plugin:compileJava NO-SOURCE
+> Task :gradle-plugin:react-native-gradle-plugin:pluginDescriptors UP-TO-DATE
+> Task :gradle-plugin:react-native-gradle-plugin:processResources UP-TO-DATE
+> Task :gradle-plugin:react-native-gradle-plugin:classes UP-TO-DATE
+> Task :gradle-plugin:react-native-gradle-plugin:jar UP-TO-DATE
+
+> Configure project :react-native-reanimated
+Android gradle plugin: 8.12.0
+Gradle: 9.0.0
+
+> Task :app:generateAutolinkingNewArchitectureFiles UP-TO-DATE
+> Task :app:generateAutolinkingPackageList UP-TO-DATE
+> Task :app:generateCodegenSchemaFromJavaScript SKIPPED
+> Task :app:generateCodegenArtifactsFromSchema SKIPPED
+> Task :app:generateReactNativeEntryPoint UP-TO-DATE
+> Task :react-native-gesture-handler:generateCodegenSchemaFromJavaScript UP-TO-DATE
+> Task :react-native-gesture-handler:generateCodegenArtifactsFromSchema UP-TO-DATE
+> Task :react-native-gesture-handler:preBuild UP-TO-DATE
+> Task :react-native-get-random-values:generateCodegenSchemaFromJavaScript UP-TO-DATE
+> Task :react-native-get-random-values:generateCodegenArtifactsFromSchema UP-TO-DATE
+> Task :react-native-get-random-values:preBuild UP-TO-DATE
+> Task :react-native-reanimated:assertLatestReactNativeWithNewArchitectureTask SKIPPED
+> Task :react-native-reanimated:assertMinimalReactNativeVersionTask SKIPPED
+> Task :react-native-reanimated:generateCodegenSchemaFromJavaScript UP-TO-DATE
+> Task :react-native-reanimated:generateCodegenArtifactsFromSchema UP-TO-DATE
+> Task :react-native-reanimated:prepareReanimatedHeadersForPrefabs UP-TO-DATE
+> Task :react-native-reanimated:prepareWorkletsHeadersForPrefabs UP-TO-DATE
+> Task :react-native-reanimated:preBuild UP-TO-DATE
+> Task :react-native-safe-area-context:generateCodegenSchemaFromJavaScript UP-TO-DATE
+> Task :react-native-safe-area-context:generateCodegenArtifactsFromSchema UP-TO-DATE
+> Task :react-native-safe-area-context:preBuild UP-TO-DATE
+> Task :react-native-screens:generateCodegenSchemaFromJavaScript UP-TO-DATE
+> Task :react-native-screens:generateCodegenArtifactsFromSchema UP-TO-DATE
+> Task :react-native-screens:preBuild UP-TO-DATE
+> Task :react-native-vector-icons:generateCodegenSchemaFromJavaScript UP-TO-DATE
+> Task :react-native-vector-icons:generateCodegenArtifactsFromSchema UP-TO-DATE
+> Task :react-native-vector-icons:preBuild UP-TO-DATE
+> Task :react-native-worklets-core:generateCodegenSchemaFromJavaScript UP-TO-DATE
+> Task :react-native-worklets-core:generateCodegenArtifactsFromSchema UP-TO-DATE
+> Task :react-native-worklets-core:prepareHeaders UP-TO-DATE
+> Task :react-native-worklets-core:preBuild UP-TO-DATE
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:generateDebugBuildConfig UP-TO-DATE
+> Task :react-native-gesture-handler:preDebugBuild UP-TO-DATE
+> Task :react-native-gesture-handler:writeDebugAarMetadata UP-TO-DATE
+> Task :react-native-get-random-values:preDebugBuild UP-TO-DATE
+> Task :react-native-get-random-values:writeDebugAarMetadata UP-TO-DATE
+> Task :react-native-reanimated:preDebugBuild UP-TO-DATE
+> Task :react-native-reanimated:writeDebugAarMetadata UP-TO-DATE
+> Task :react-native-safe-area-context:preDebugBuild UP-TO-DATE
+> Task :react-native-safe-area-context:writeDebugAarMetadata UP-TO-DATE
+> Task :react-native-screens:preDebugBuild UP-TO-DATE
+> Task :react-native-screens:writeDebugAarMetadata UP-TO-DATE
+> Task :react-native-vector-icons:preDebugBuild UP-TO-DATE
+> Task :react-native-vector-icons:writeDebugAarMetadata UP-TO-DATE
+> Task :react-native-worklets-core:preDebugBuild UP-TO-DATE
+> Task :react-native-worklets-core:writeDebugAarMetadata UP-TO-DATE
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+> Task :app:generateDebugResValues UP-TO-DATE
+> Task :react-native-gesture-handler:generateDebugResValues UP-TO-DATE
+> Task :react-native-gesture-handler:generateDebugResources UP-TO-DATE
+> Task :react-native-gesture-handler:packageDebugResources UP-TO-DATE
+> Task :react-native-get-random-values:generateDebugResValues UP-TO-DATE
+> Task :react-native-get-random-values:generateDebugResources UP-TO-DATE
+> Task :react-native-get-random-values:packageDebugResources UP-TO-DATE
+> Task :react-native-reanimated:generateDebugResValues UP-TO-DATE
+> Task :react-native-reanimated:generateDebugResources UP-TO-DATE
+> Task :react-native-reanimated:packageDebugResources UP-TO-DATE
+> Task :react-native-safe-area-context:generateDebugResValues UP-TO-DATE
+> Task :react-native-safe-area-context:generateDebugResources UP-TO-DATE
+> Task :react-native-safe-area-context:packageDebugResources UP-TO-DATE
+> Task :react-native-screens:generateDebugResValues UP-TO-DATE
+> Task :react-native-screens:generateDebugResources UP-TO-DATE
+> Task :react-native-screens:packageDebugResources UP-TO-DATE
+> Task :react-native-vector-icons:generateDebugResValues UP-TO-DATE
+> Task :react-native-vector-icons:generateDebugResources UP-TO-DATE
+> Task :react-native-vector-icons:packageDebugResources UP-TO-DATE
+> Task :react-native-worklets-core:generateDebugResValues UP-TO-DATE
+> Task :react-native-worklets-core:generateDebugResources UP-TO-DATE
+> Task :react-native-worklets-core:packageDebugResources UP-TO-DATE
+> Task :app:mapDebugSourceSetPaths UP-TO-DATE
+> Task :app:generateDebugResources UP-TO-DATE
+> Task :app:mergeDebugResources UP-TO-DATE
+> Task :app:packageDebugResources UP-TO-DATE
+> Task :app:parseDebugLocalResources UP-TO-DATE
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+> Task :react-native-gesture-handler:extractDeepLinksDebug UP-TO-DATE
+> Task :react-native-gesture-handler:processDebugManifest UP-TO-DATE
+> Task :react-native-get-random-values:extractDeepLinksDebug UP-TO-DATE
+> Task :react-native-get-random-values:processDebugManifest UP-TO-DATE
+> Task :react-native-reanimated:extractDeepLinksDebug UP-TO-DATE
+> Task :react-native-reanimated:processDebugManifest UP-TO-DATE
+> Task :react-native-safe-area-context:extractDeepLinksDebug UP-TO-DATE
+> Task :react-native-safe-area-context:processDebugManifest UP-TO-DATE
+> Task :react-native-screens:extractDeepLinksDebug UP-TO-DATE
+> Task :react-native-screens:processDebugManifest UP-TO-DATE
+> Task :react-native-vector-icons:extractDeepLinksDebug UP-TO-DATE
+> Task :react-native-vector-icons:processDebugManifest UP-TO-DATE
+> Task :react-native-worklets-core:extractDeepLinksDebug UP-TO-DATE
+> Task :react-native-worklets-core:processDebugManifest UP-TO-DATE
+> Task :app:processDebugMainManifest UP-TO-DATE
+> Task :app:processDebugManifest UP-TO-DATE
+> Task :app:processDebugManifestForPackage UP-TO-DATE
+> Task :react-native-gesture-handler:compileDebugLibraryResources UP-TO-DATE
+> Task :react-native-gesture-handler:parseDebugLocalResources UP-TO-DATE
+> Task :react-native-gesture-handler:generateDebugRFile UP-TO-DATE
+> Task :react-native-get-random-values:compileDebugLibraryResources UP-TO-DATE
+> Task :react-native-get-random-values:parseDebugLocalResources UP-TO-DATE
+> Task :react-native-get-random-values:generateDebugRFile UP-TO-DATE
+> Task :react-native-reanimated:compileDebugLibraryResources UP-TO-DATE
+> Task :react-native-reanimated:parseDebugLocalResources UP-TO-DATE
+> Task :react-native-reanimated:generateDebugRFile UP-TO-DATE
+> Task :react-native-safe-area-context:compileDebugLibraryResources UP-TO-DATE
+> Task :react-native-safe-area-context:parseDebugLocalResources UP-TO-DATE
+> Task :react-native-safe-area-context:generateDebugRFile UP-TO-DATE
+> Task :react-native-screens:compileDebugLibraryResources UP-TO-DATE
+> Task :react-native-screens:parseDebugLocalResources UP-TO-DATE
+> Task :react-native-screens:generateDebugRFile UP-TO-DATE
+> Task :react-native-vector-icons:compileDebugLibraryResources UP-TO-DATE
+> Task :react-native-vector-icons:parseDebugLocalResources UP-TO-DATE
+> Task :react-native-vector-icons:generateDebugRFile UP-TO-DATE
+> Task :react-native-worklets-core:compileDebugLibraryResources UP-TO-DATE
+> Task :react-native-worklets-core:parseDebugLocalResources UP-TO-DATE
+> Task :react-native-worklets-core:generateDebugRFile UP-TO-DATE
+> Task :app:processDebugResources UP-TO-DATE
+> Task :react-native-gesture-handler:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :react-native-gesture-handler:generateDebugBuildConfig UP-TO-DATE
+> Task :react-native-reanimated:generateDebugBuildConfig UP-TO-DATE
+> Task :react-native-reanimated:javaPreCompileDebug UP-TO-DATE
+> Task :react-native-reanimated:packageNdkLibs NO-SOURCE
+
+> Task :react-native-reanimated:compileDebugJavaWithJavac FAILED
+D:\Office Work\Projects\POC\Triply\node_modules\react-native-reanimated\android\src\main\java\com\swmansion\reanimated\layoutReanimation\ReaLayoutAnimator.java:13: error: package com.facebook.react.uimanager.layoutanimation does not exist
+import com.facebook.react.uimanager.layoutanimation.LayoutAnimationController;
+                                                   ^
+D:\Office Work\Projects\POC\Triply\node_modules\react-native-reanimated\android\src\main\java\com\swmansion\reanimated\layoutReanimation\ReaLayoutAnimator.java:14: error: package com.facebook.react.uimanager.layoutanimation does not exist
+import com.facebook.react.uimanager.layoutanimation.LayoutAnimationListener;
+                                                   ^
+D:\Office Work\Projects\POC\Triply\node_modules\react-native-reanimated\android\src\main\java\com\swmansion\reanimated\layoutReanimation\ReaLayoutAnimator.java:19: error: cannot find symbol
+class ReaLayoutAnimator extends LayoutAnimationController {
+                                ^
+  symbol: class LayoutAnimationController
+D:\Office Work\Projects\POC\Triply\node_modules\react-native-reanimated\android\src\main\java\com\swmansion\reanimated\layoutReanimation\ReaLayoutAnimator.java:120: error: cannot find symbol
+  public void deleteView(final View view, final LayoutAnimationListener listener) {
+                                                ^
+  symbol:   class LayoutAnimationListener
+  location: class ReaLayoutAnimator
+D:\Office Work\Projects\POC\Triply\node_modules\react-native-reanimated\android\src\reactNativeVersionPatch\ReanimatedUIManager\latest\com\swmansion\reanimated\ReanimatedModule.java:13: error: cannot find symbol
+import com.facebook.react.uimanager.UIManagerModuleListener;
+                                   ^
+  symbol:   class UIManagerModuleListener
+  location: package com.facebook.react.uimanager
+D:\Office Work\Projects\POC\Triply\node_modules\react-native-reanimated\android\src\reactNativeVersionPatch\ReanimatedUIManager\latest\com\swmansion\reanimated\ReanimatedModule.java:20: error: cannot find symbol
+    implements LifecycleEventListener, UIManagerModuleListener, UIManagerListener {
+                                       ^
+  symbol: class UIManagerModuleListener
+D:\Office Work\Projects\POC\Triply\node_modules\react-native-reanimated\android\src\main\java\com\swmansion\reanimated\layoutReanimation\ReaLayoutAnimator.java:44: error: cannot find symbol
+      return super.shouldAnimateLayout(viewToAnimate);
+             ^
+  symbol:   variable super
+  location: class ReaLayoutAnimator
+D:\Office Work\Projects\POC\Triply\node_modules\react-native-reanimated\android\src\main\java\com\swmansion\reanimated\layoutReanimation\ReaLayoutAnimator.java:56: error: method does not override or implement a method from a supertype
+  @Override
+  ^
+D:\Office Work\Projects\POC\Triply\node_modules\react-native-reanimated\android\src\main\java\com\swmansion\reanimated\layoutReanimation\ReaLayoutAnimator.java:58: error: cannot find symbol
+    super.reset();
+    ^
+  symbol:   variable super
+  location: class ReaLayoutAnimator
+D:\Office Work\Projects\POC\Triply\node_modules\react-native-reanimated\android\src\main\java\com\swmansion\reanimated\layoutReanimation\ReaLayoutAnimator.java:85: error: cannot find symbol
+      super.applyLayoutUpdate(view, x, y, width, height);
+      ^
+  symbol:   variable super
+  location: class ReaLayoutAnimator
+D:\Office Work\Projects\POC\Triply\node_modules\react-native-reanimated\android\src\main\java\com\swmansion\reanimated\layoutReanimation\ReaLayoutAnimator.java:95: error: cannot find symbol
+        super.applyLayoutUpdate(view, x, y, width, height);
+        ^
+  symbol:   variable super
+  location: class ReaLayoutAnimator
+D:\Office Work\Projects\POC\Triply\node_modules\react-native-reanimated\android\src\main\java\com\swmansion\reanimated\layoutReanimation\ReaLayoutAnimator.java:122: error: cannot find symbol
+      super.deleteView(view, listener);
+      ^
+  symbol:   variable super
+  location: class ReaLayoutAnimator
+D:\Office Work\Projects\POC\Triply\node_modules\react-native-reanimated\android\src\main\java\com\swmansion\reanimated\layoutReanimation\ReaLayoutAnimator.java:134: error: cannot find symbol
+      super.deleteView(view, listener);
+      ^
+  symbol:   variable super
+  location: class ReaLayoutAnimator
+D:\Office Work\Projects\POC\Triply\node_modules\react-native-reanimated\android\src\main\java\com\swmansion\reanimated\layoutReanimation\ReaLayoutAnimator.java:152: error: cannot find symbol
+        super.deleteView(view, listener);
+        ^
+  symbol:   variable super
+  location: class ReaLayoutAnimator
+D:\Office Work\Projects\POC\Triply\node_modules\react-native-reanimated\android\src\main\java\com\swmansion\reanimated\layoutReanimation\ReaLayoutAnimator.java:158: error: cannot find symbol
+        super.deleteView(view, listener);
+        ^
+  symbol:   variable super
+  location: class ReaLayoutAnimator
+D:\Office Work\Projects\POC\Triply\node_modules\react-native-reanimated\android\src\main\java\com\swmansion\reanimated\ReanimatedPackage.java:72: error: cannot find symbol
+    Systrace.beginSection(Systrace.TRACE_TAG_REACT_JAVA_BRIDGE, "createUIManagerModule");
+                                  ^
+  symbol:   variable TRACE_TAG_REACT_JAVA_BRIDGE
+  location: class Systrace
+D:\Office Work\Projects\POC\Triply\node_modules\react-native-reanimated\android\src\main\java\com\swmansion\reanimated\ReanimatedPackage.java:80: error: cannot find symbol
+      Systrace.endSection(Systrace.TRACE_TAG_REACT_JAVA_BRIDGE);
+                                  ^
+  symbol:   variable TRACE_TAG_REACT_JAVA_BRIDGE
+  location: class Systrace
+D:\Office Work\Projects\POC\Triply\node_modules\react-native-reanimated\android\src\reactNativeVersionPatch\ReanimatedUIManager\latest\com\swmansion\reanimated\layoutReanimation\ReanimatedUIManager.java:25: error: cannot find symbol
+    super.onBatchComplete();
+         ^
+  symbol: method onBatchComplete()
+D:\Office Work\Projects\POC\Triply\node_modules\react-native-reanimated\android\src\reactNativeVersionPatch\ReanimatedUIManager\latest\com\swmansion\reanimated\ReanimatedModule.java:83: error: cannot find symbol
+      uiManager.addUIManagerListener(this);
+               ^
+  symbol:   method addUIManagerListener(ReanimatedModule)
+  location: variable uiManager of type UIManagerModule
+D:\Office Work\Projects\POC\Triply\node_modules\react-native-reanimated\android\src\reactNativeVersionPatch\ReanimatedUIManager\latest\com\swmansion\reanimated\ReanimatedModule.java:107: error: method does not override or implement a method from a supertype
+  @Override
+  ^
+D:\Office Work\Projects\POC\Triply\node_modules\react-native-reanimated\android\src\reactNativeVersionPatch\BorderRadiiDrawableUtils\latest\com\swmansion\reanimated\BorderRadiiDrawableUtils.java:21: error: method resolve in class LengthPercentage cannot be applied to given types;
+    return length.resolve(bounds.width(), bounds.height()).toPixelFromDIP().getHorizontal();
+                 ^
+  required: float
+  found:    int,int
+  reason: actual and formal argument lists differ in length
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+21 errors
+
+[Incubating] Problems report is available at: file:///D:/Office%20Work/Projects/POC/Triply/android/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':react-native-reanimated:compileDebugJavaWithJavac'.
+> Compilation failed; see the compiler output below.
+  D:\Office Work\Projects\POC\Triply\node_modules\react-native-reanimated\android\src\reactNativeVersionPatch\BorderRadiiDrawableUtils\latest\com\swmansion\reanimated\BorderRadiiDrawableUtils.java:21: error: method resolve in class LengthPercentage cannot be applied to given types;
+      return length.resolve(bounds.width(), bounds.height()).toPixelFromDIP().getHorizontal();
+                   ^
+    required: float
+    found:    int,int
+    reason: actual and formal argument lists differ in length
+  D:\Office Work\Projects\POC\Triply\node_modules\react-native-reanimated\android\src\reactNativeVersionPatch\ReanimatedUIManager\latest\com\swmansion\reanimated\layoutReanimation\ReanimatedUIManager.java:25: error: cannot find symbol
+      super.onBatchComplete();
+           ^
+    symbol: method onBatchComplete()
+  Note: Recompile with -Xlint:deprecation for details.
+  D:\Office Work\Projects\POC\Triply\node_modules\react-native-reanimated\android\src\main\java\com\swmansion\reanimated\layoutReanimation\ReaLayoutAnimator.java:120: error: cannot find symbol
+    public void deleteView(final View view, final LayoutAnimationListener listener) {
+                                                  ^
+    symbol:   class LayoutAnimationListener
+    location: class ReaLayoutAnimator
+  D:\Office Work\Projects\POC\Triply\node_modules\react-native-reanimated\android\src\reactNativeVersionPatch\ReanimatedUIManager\latest\com\swmansion\reanimated\ReanimatedModule.java:13: error: cannot find symbol
+  import com.facebook.react.uimanager.UIManagerModuleListener;
+                                     ^
+    symbol:   class UIManagerModuleListener
+    location: package com.facebook.react.uimanager
+  D:\Office Work\Projects\POC\Triply\node_modules\react-native-reanimated\android\src\main\java\com\swmansion\reanimated\layoutReanimation\ReaLayoutAnimator.java:44: error: cannot find symbol
+        return super.shouldAnimateLayout(viewToAnimate);
+               ^
+    symbol:   variable super
+    location: class ReaLayoutAnimator
+  D:\Office Work\Projects\POC\Triply\node_modules\react-native-reanimated\android\src\main\java\com\swmansion\reanimated\layoutReanimation\ReaLayoutAnimator.java:58: error: cannot find symbol
+      super.reset();
+      ^
+    symbol:   variable super
+    location: class ReaLayoutAnimator
+  D:\Office Work\Projects\POC\Triply\node_modules\react-native-reanimated\android\src\main\java\com\swmansion\reanimated\layoutReanimation\ReaLayoutAnimator.java:85: error: cannot find symbol
+        super.applyLayoutUpdate(view, x, y, width, height);
+        ^
+    symbol:   variable super
+    location: class ReaLayoutAnimator
+  D:\Office Work\Projects\POC\Triply\node_modules\react-native-reanimated\android\src\main\java\com\swmansion\reanimated\layoutReanimation\ReaLayoutAnimator.java:95: error: cannot find symbol
+          super.applyLayoutUpdate(view, x, y, width, height);
+          ^
+    symbol:   variable super
+    location: class ReaLayoutAnimator
+  D:\Office Work\Projects\POC\Triply\node_modules\react-native-reanimated\android\src\main\java\com\swmansion\reanimated\layoutReanimation\ReaLayoutAnimator.java:122: error: cannot find symbol
+        super.deleteView(view, listener);
+        ^
+    symbol:   variable super
+    location: class ReaLayoutAnimator
+  D:\Office Work\Projects\POC\Triply\node_modules\react-native-reanimated\android\src\main\java\com\swmansion\reanimated\layoutReanimation\ReaLayoutAnimator.java:134: error: cannot find symbol
+        super.deleteView(view, listener);
+        ^
+    symbol:   variable super
+    location: class ReaLayoutAnimator
+  D:\Office Work\Projects\POC\Triply\node_modules\react-native-reanimated\android\src\main\java\com\swmansion\reanimated\layoutReanimation\ReaLayoutAnimator.java:152: error: cannot find symbol
+          super.deleteView(view, listener);
+          ^
+    symbol:   variable super
+    location: class ReaLayoutAnimator
+  D:\Office Work\Projects\POC\Triply\node_modules\react-native-reanimated\android\src\main\java\com\swmansion\reanimated\layoutReanimation\ReaLayoutAnimator.java:158: error: cannot find symbol
+          super.deleteView(view, listener);
+          ^
+    symbol:   variable super
+    location: class ReaLayoutAnimator
+  D:\Office Work\Projects\POC\Triply\node_modules\react-native-reanimated\android\src\main\java\com\swmansion\reanimated\ReanimatedPackage.java:72: error: cannot find symbol
+      Systrace.beginSection(Systrace.TRACE_TAG_REACT_JAVA_BRIDGE, "createUIManagerModule");
+                                    ^
+    symbol:   variable TRACE_TAG_REACT_JAVA_BRIDGE
+    location: class Systrace
+  D:\Office Work\Projects\POC\Triply\node_modules\react-native-reanimated\android\src\main\java\com\swmansion\reanimated\ReanimatedPackage.java:80: error: cannot find symbol
+        Systrace.endSection(Systrace.TRACE_TAG_REACT_JAVA_BRIDGE);
+                                    ^
+    symbol:   variable TRACE_TAG_REACT_JAVA_BRIDGE
+    location: class Systrace
+  Note: Recompile with -Xlint:unchecked for details.
+  Note: Some input files use or override a deprecated API.
+  D:\Office Work\Projects\POC\Triply\node_modules\react-native-reanimated\android\src\main\java\com\swmansion\reanimated\layoutReanimation\ReaLayoutAnimator.java:56: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+  D:\Office Work\Projects\POC\Triply\node_modules\react-native-reanimated\android\src\reactNativeVersionPatch\ReanimatedUIManager\latest\com\swmansion\reanimated\ReanimatedModule.java:107: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+  D:\Office Work\Projects\POC\Triply\node_modules\react-native-reanimated\android\src\main\java\com\swmansion\reanimated\layoutReanimation\ReaLayoutAnimator.java:19: error: cannot find symbol
+  class ReaLayoutAnimator extends LayoutAnimationController {
+                                  ^
+    symbol: class LayoutAnimationController
+  D:\Office Work\Projects\POC\Triply\node_modules\react-native-reanimated\android\src\reactNativeVersionPatch\ReanimatedUIManager\latest\com\swmansion\reanimated\ReanimatedModule.java:20: error: cannot find symbol
+      implements LifecycleEventListener, UIManagerModuleListener, UIManagerListener {
+                                         ^
+    symbol: class UIManagerModuleListener
+  Note: Some input files use unchecked or unsafe operations.
+  D:\Office Work\Projects\POC\Triply\node_modules\react-native-reanimated\android\src\reactNativeVersionPatch\ReanimatedUIManager\latest\com\swmansion\reanimated\ReanimatedModule.java:83: error: cannot find symbol
+        uiManager.addUIManagerListener(this);
+                 ^
+    symbol:   method addUIManagerListener(ReanimatedModule)
+    location: variable uiManager of type UIManagerModule
+  D:\Office Work\Projects\POC\Triply\node_modules\react-native-reanimated\android\src\main\java\com\swmansion\reanimated\layoutReanimation\ReaLayoutAnimator.java:13: error: package com.facebook.react.uimanager.layoutanimation does not exist
+  import com.facebook.react.uimanager.layoutanimation.LayoutAnimationController;
+                                                     ^
+  D:\Office Work\Projects\POC\Triply\node_modules\react-native-reanimated\android\src\main\java\com\swmansion\reanimated\layoutReanimation\ReaLayoutAnimator.java:14: error: package com.facebook.react.uimanager.layoutanimation does not exist
+  import com.facebook.react.uimanager.layoutanimation.LayoutAnimationListener;
+                                                     ^
+  21 errors
+
+* Try:
+> Check your code and dependencies to fix the compilation error(s)
+> Run with --scan to generate a Build Scan (Powered by Develocity).
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.0.0/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 3s
+111 actionable tasks: 1 executed, 110 up-to-date

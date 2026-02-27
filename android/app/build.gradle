@@ -117,3 +117,4 @@ dependencies {
         implementation jscFlavor
     }
 }
+apply from: new File(['node', '--print', "require.resolve('react-native-vector-icons/package.json')"].execute(null, rootDir).text.trim(), "../fonts.gradle")

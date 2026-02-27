@@ -1,0 +1,962 @@
+﻿> Task :gradle-plugin:settings-plugin:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :gradle-plugin:shared:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :gradle-plugin:shared:compileKotlin UP-TO-DATE
+> Task :gradle-plugin:shared:compileJava NO-SOURCE
+> Task :gradle-plugin:shared:processResources NO-SOURCE
+> Task :gradle-plugin:shared:classes UP-TO-DATE
+> Task :gradle-plugin:shared:jar UP-TO-DATE
+> Task :gradle-plugin:settings-plugin:compileKotlin UP-TO-DATE
+> Task :gradle-plugin:settings-plugin:compileJava NO-SOURCE
+> Task :gradle-plugin:settings-plugin:pluginDescriptors UP-TO-DATE
+> Task :gradle-plugin:settings-plugin:processResources UP-TO-DATE
+> Task :gradle-plugin:settings-plugin:classes UP-TO-DATE
+> Task :gradle-plugin:settings-plugin:jar UP-TO-DATE
+> Task :gradle-plugin:react-native-gradle-plugin:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :gradle-plugin:react-native-gradle-plugin:compileKotlin UP-TO-DATE
+> Task :gradle-plugin:react-native-gradle-plugin:compileJava NO-SOURCE
+> Task :gradle-plugin:react-native-gradle-plugin:pluginDescriptors UP-TO-DATE
+> Task :gradle-plugin:react-native-gradle-plugin:processResources UP-TO-DATE
+> Task :gradle-plugin:react-native-gradle-plugin:classes UP-TO-DATE
+> Task :gradle-plugin:react-native-gradle-plugin:jar UP-TO-DATE
+
+> Task :app:externalNativeBuildCleanDebug FAILED
+Clean react_codegen_RNVectorIconsSpec-armeabi-v7a, react_codegen_rnreanimated-armeabi-v7a, react_codegen_safeareacontext-armeabi-v7a, react_codegen_RNWorkletsSpec-armeabi-v7a, react_codegen_rngesturehandler_codegen-armeabi-v7a, react_codegen_rnscreens-armeabi-v7a, appmodules-armeabi-v7a, react_codegen_RNGetRandomValuesSpec-armeabi-v7a, react_codegen_rnworklets-armeabi-v7a
+C/C++: CMake Error at D:/Office Work/Projects/POC/Triply/android/app/build/generated/autolinking/src/main/jni/Android-autolinking.cmake:9 (add_subdirectory):
+C/C++:   add_subdirectory given source "D:/Office
+C/C++:   Work/Projects/POC/Triply/node_modules/react-native-gesture-handler/android/build/generated/source/codegen/jni/"
+C/C++:   which is not an existing directory.
+C/C++: Call Stack (most recent call first):
+C/C++:   D:/Office Work/Projects/POC/Triply/node_modules/react-native/ReactAndroid/cmake-utils/ReactNative-application.cmake:94 (include)
+C/C++:   CMakeLists.txt:31 (include)
+C/C++: CMake Error at D:/Office Work/Projects/POC/Triply/node_modules/react-native/ReactAndroid/cmake-utils/ReactNative-application.cmake:97 (target_link_libraries):
+C/C++:   Cannot specify link libraries for target
+C/C++:   "react_codegen_rngesturehandler_codegen" which is not built by this
+C/C++:   project.
+C/C++: Call Stack (most recent call first):
+C/C++:   CMakeLists.txt:31 (include)
+C/C++: ninja: error: rebuilding 'build.ninja': subcommand failed
+
+[Incubating] Problems report is available at: file:///D:/Office%20Work/Projects/POC/Triply/android/build/reports/problems/problems-report.html
+.\gradlew : 
+At line:1 char:1
++ .\gradlew clean 
+--stacktrace > 
+clean_error.log 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo           
+   : NotSpecified: (:String  
+  ) [], RemoteException
+    + FullyQualifiedErrorId  
+   : NativeCommandError
+ 
+FAILURE: Build failed with 
+an exception.
+
+* What went wrong:
+Execution failed for task ':a
+pp:externalNativeBuildCleanDe
+bug'.
+> com.android.ide.common.proc
+ess.ProcessException: ninja: 
+Entering directory 
+`D:\Office Work\Projects\POC\
+Triply\android\app\.cxx\Debug
+\a5l173wn\armeabi-v7a'
+  [0/2] Re-checking globbed 
+directories...
+  [1/2] Re-running CMake...
+  -- Configuring incomplete, 
+errors occurred!
+  See also "D:/Office Work/Pr
+ojects/POC/Triply/android/app
+/.cxx/Debug/a5l173wn/armeabi-
+v7a/CMakeFiles/CMakeOutput.lo
+g".
+  See also "D:/Office Work/Pr
+ojects/POC/Triply/android/app
+/.cxx/Debug/a5l173wn/armeabi-
+v7a/CMakeFiles/CMakeError.log
+".
+  FAILED: build.ninja 
+  C:\Users\Asus\AppData\Local
+\Android\Sdk\cmake\3.22.1\bin
+\cmake.exe 
+--regenerate-during-build 
+-S"D:\Office Work\Projects\PO
+C\Triply\node_modules\react-n
+ative\ReactAndroid\cmake-util
+s\default-app-setup" 
+-B"D:\Office Work\Projects\PO
+C\Triply\android\app\.cxx\Deb
+ug\a5l173wn\armeabi-v7a"
+  
+  C++ build system [clean] 
+failed while executing:
+      @echo off
+      "C:\\Users\\Asus\\AppDa
+ta\\Local\\Android\\Sdk\\cmak
+e\\3.22.1\\bin\\ninja.exe" ^
+        -C ^
+        "D:\\Office Work\\Pro
+jects\\POC\\Triply\\android\\
+app\\.cxx\\Debug\\a5l173wn\\a
+rmeabi-v7a" ^
+        clean
+    from D:\Office Work\Proje
+cts\POC\Triply\android\app
+  CMake Error at D:/Office Wo
+rk/Projects/POC/Triply/androi
+d/app/build/generated/autolin
+king/src/main/jni/Android-aut
+olinking.cmake:9 
+(add_subdirectory):
+    add_subdirectory given 
+source "D:/Office
+    Work/Projects/POC/Triply/
+node_modules/react-native-ges
+ture-handler/android/build/ge
+nerated/source/codegen/jni/"
+    which is not an existing 
+directory.
+  Call Stack (most recent 
+call first):
+    D:/Office Work/Projects/P
+OC/Triply/node_modules/react-
+native/ReactAndroid/cmake-uti
+ls/ReactNative-application.cm
+ake:94 (include)
+    CMakeLists.txt:31 
+(include)
+  
+  
+  CMake Error at D:/Office Wo
+rk/Projects/POC/Triply/node_m
+odules/react-native/ReactAndr
+oid/cmake-utils/ReactNative-a
+pplication.cmake:97 
+(target_link_libraries):
+    Cannot specify link 
+libraries for target
+    "react_codegen_rngestureh
+andler_codegen" which is not 
+built by this
+    project.
+  Call Stack (most recent 
+call first):
+    CMakeLists.txt:31 
+(include)
+  
+  
+  ninja: error: rebuilding 
+'build.ninja': subcommand 
+failed
+
+* Try:
+> Run with --info or --debug 
+option to get more log 
+output.
+> Run with --scan to 
+generate a Build Scan 
+(Powered by Develocity).
+> Get more help at 
+https://help.gradle.org.
+
+* Exception is:
+org.gradle.api.tasks.TaskExec
+utionException: Execution 
+failed for task ':app:externa
+lNativeBuildCleanDebug'.
+	at org.gradle.api.internal.t
+asks.execution.ExecuteActions
+TaskExecuter.lambda$executeIf
+Valid$1(ExecuteActionsTaskExe
+cuter.java:135)
+	at org.gradle.internal.Try$F
+ailure.ifSuccessfulOrElse(Try
+.java:288)
+	at org.gradle.api.internal.t
+asks.execution.ExecuteActions
+TaskExecuter.executeIfValid(E
+xecuteActionsTaskExecuter.jav
+a:133)
+	at org.gradle.api.internal.t
+asks.execution.ExecuteActions
+TaskExecuter.execute(ExecuteA
+ctionsTaskExecuter.java:121)
+	at org.gradle.api.internal.t
+asks.execution.ProblemsTaskPa
+thTrackingTaskExecuter.execut
+e(ProblemsTaskPathTrackingTas
+kExecuter.java:41)
+	at org.gradle.api.internal.t
+asks.execution.FinalizeProper
+tiesTaskExecuter.execute(Fina
+lizePropertiesTaskExecuter.ja
+va:46)
+	at org.gradle.api.internal.t
+asks.execution.ResolveTaskExe
+cutionModeExecuter.execute(Re
+solveTaskExecutionModeExecute
+r.java:51)
+	at org.gradle.api.internal.t
+asks.execution.SkipTaskWithNo
+ActionsExecuter.execute(SkipT
+askWithNoActionsExecuter.java
+:57)
+	at org.gradle.api.internal.t
+asks.execution.SkipOnlyIfTask
+Executer.execute(SkipOnlyIfTa
+skExecuter.java:74)
+	at org.gradle.api.internal.t
+asks.execution.CatchException
+TaskExecuter.execute(CatchExc
+eptionTaskExecuter.java:36)
+	at org.gradle.api.internal.t
+asks.execution.EventFiringTas
+kExecuter$1.executeTask(Event
+FiringTaskExecuter.java:77)
+	at org.gradle.api.internal.t
+asks.execution.EventFiringTas
+kExecuter$1.call(EventFiringT
+askExecuter.java:55)
+	at org.gradle.api.internal.t
+asks.execution.EventFiringTas
+kExecuter$1.call(EventFiringT
+askExecuter.java:52)
+	at org.gradle.internal.opera
+tions.DefaultBuildOperationRu
+nner$CallableBuildOperationWo
+rker.execute(DefaultBuildOper
+ationRunner.java:209)
+	at org.gradle.internal.opera
+tions.DefaultBuildOperationRu
+nner$CallableBuildOperationWo
+rker.execute(DefaultBuildOper
+ationRunner.java:204)
+	at org.gradle.internal.opera
+tions.DefaultBuildOperationRu
+nner$2.execute(DefaultBuildOp
+erationRunner.java:66)
+	at org.gradle.internal.opera
+tions.DefaultBuildOperationRu
+nner$2.execute(DefaultBuildOp
+erationRunner.java:59)
+	at org.gradle.internal.opera
+tions.DefaultBuildOperationRu
+nner.execute(DefaultBuildOper
+ationRunner.java:166)
+	at org.gradle.internal.opera
+tions.DefaultBuildOperationRu
+nner.execute(DefaultBuildOper
+ationRunner.java:59)
+	at org.gradle.internal.opera
+tions.DefaultBuildOperationRu
+nner.call(DefaultBuildOperati
+onRunner.java:53)
+	at org.gradle.api.internal.t
+asks.execution.EventFiringTas
+kExecuter.execute(EventFiring
+TaskExecuter.java:52)
+	at org.gradle.execution.plan
+.LocalTaskNodeExecutor.execut
+e(LocalTaskNodeExecutor.java:
+45)
+	at org.gradle.execution.task
+graph.DefaultTaskExecutionGra
+ph$InvokeNodeExecutorsAction.
+execute(DefaultTaskExecutionG
+raph.java:347)
+	at org.gradle.execution.task
+graph.DefaultTaskExecutionGra
+ph$InvokeNodeExecutorsAction.
+execute(DefaultTaskExecutionG
+raph.java:334)
+	at org.gradle.execution.task
+graph.DefaultTaskExecutionGra
+ph$BuildOperationAwareExecuti
+onAction.lambda$execute$0(Def
+aultTaskExecutionGraph.java:3
+30)
+	at org.gradle.internal.opera
+tions.CurrentBuildOperationRe
+f.with(CurrentBuildOperationR
+ef.java:84)
+	at org.gradle.execution.task
+graph.DefaultTaskExecutionGra
+ph$BuildOperationAwareExecuti
+onAction.execute(DefaultTaskE
+xecutionGraph.java:330)
+	at org.gradle.execution.task
+graph.DefaultTaskExecutionGra
+ph$BuildOperationAwareExecuti
+onAction.execute(DefaultTaskE
+xecutionGraph.java:319)
+	at org.gradle.execution.plan
+.DefaultPlanExecutor$Executor
+Worker.execute(DefaultPlanExe
+cutor.java:459)
+	at org.gradle.execution.plan
+.DefaultPlanExecutor$Executor
+Worker.run(DefaultPlanExecuto
+r.java:376)
+	at org.gradle.internal.concu
+rrent.ExecutorPolicy$CatchAnd
+RecordFailures.onExecute(Exec
+utorPolicy.java:64)
+	at org.gradle.internal.concu
+rrent.AbstractManagedExecutor
+$1.run(AbstractManagedExecuto
+r.java:47)
+Caused by: org.gradle.interna
+l.UncheckedException: com.and
+roid.ide.common.process.Proce
+ssException: ninja: Entering 
+directory `D:\Office Work\Pro
+jects\POC\Triply\android\app\
+.cxx\Debug\a5l173wn\armeabi-v
+7a'
+[0/2] Re-checking globbed 
+directories...
+[1/2] Re-running CMake...
+-- Configuring incomplete, 
+errors occurred!
+See also "D:/Office Work/Proj
+ects/POC/Triply/android/app/.
+cxx/Debug/a5l173wn/armeabi-v7
+a/CMakeFiles/CMakeOutput.log"
+.
+See also "D:/Office Work/Proj
+ects/POC/Triply/android/app/.
+cxx/Debug/a5l173wn/armeabi-v7
+a/CMakeFiles/CMakeError.log".
+FAILED: build.ninja 
+C:\Users\Asus\AppData\Local\A
+ndroid\Sdk\cmake\3.22.1\bin\c
+make.exe 
+--regenerate-during-build 
+-S"D:\Office Work\Projects\PO
+C\Triply\node_modules\react-n
+ative\ReactAndroid\cmake-util
+s\default-app-setup" 
+-B"D:\Office Work\Projects\PO
+C\Triply\android\app\.cxx\Deb
+ug\a5l173wn\armeabi-v7a"
+
+C++ build system [clean] 
+failed while executing:
+    @echo off
+    "C:\\Users\\Asus\\AppData
+\\Local\\Android\\Sdk\\cmake\
+\3.22.1\\bin\\ninja.exe" ^
+      -C ^
+      "D:\\Office Work\\Proje
+cts\\POC\\Triply\\android\\ap
+p\\.cxx\\Debug\\a5l173wn\\arm
+eabi-v7a" ^
+      clean
+  from D:\Office Work\Project
+s\POC\Triply\android\app
+CMake Error at D:/Office Work
+/Projects/POC/Triply/android/
+app/build/generated/autolinki
+ng/src/main/jni/Android-autol
+inking.cmake:9 
+(add_subdirectory):
+  add_subdirectory given 
+source "D:/Office
+  Work/Projects/POC/Triply/no
+de_modules/react-native-gestu
+re-handler/android/build/gene
+rated/source/codegen/jni/"
+  which is not an existing 
+directory.
+Call Stack (most recent call 
+first):
+  D:/Office Work/Projects/POC
+/Triply/node_modules/react-na
+tive/ReactAndroid/cmake-utils
+/ReactNative-application.cmak
+e:94 (include)
+  CMakeLists.txt:31 (include)
+
+
+CMake Error at D:/Office Work
+/Projects/POC/Triply/node_mod
+ules/react-native/ReactAndroi
+d/cmake-utils/ReactNative-app
+lication.cmake:97 
+(target_link_libraries):
+  Cannot specify link 
+libraries for target
+  "react_codegen_rngesturehan
+dler_codegen" which is not 
+built by this
+  project.
+Call Stack (most recent call 
+first):
+  CMakeLists.txt:31 (include)
+
+
+ninja: error: rebuilding 
+'build.ninja': subcommand 
+failed
+
+	at org.gradle.internal.Unche
+ckedException.throwAsUnchecke
+dException(UncheckedException
+.java:69)
+	at org.gradle.internal.Unche
+ckedException.throwAsUnchecke
+dException(UncheckedException
+.java:42)
+	at org.gradle.internal.refle
+ct.JavaMethod.invoke(JavaMeth
+od.java:128)
+	at org.gradle.api.internal.p
+roject.taskfactory.StandardTa
+skAction.doExecute(StandardTa
+skAction.java:58)
+	at org.gradle.api.internal.p
+roject.taskfactory.StandardTa
+skAction.execute(StandardTask
+Action.java:51)
+	at org.gradle.api.internal.p
+roject.taskfactory.StandardTa
+skAction.execute(StandardTask
+Action.java:29)
+	at org.gradle.api.internal.t
+asks.execution.TaskExecution$
+3.run(TaskExecution.java:252)
+	at org.gradle.internal.opera
+tions.DefaultBuildOperationRu
+nner$1.execute(DefaultBuildOp
+erationRunner.java:29)
+	at org.gradle.internal.opera
+tions.DefaultBuildOperationRu
+nner$1.execute(DefaultBuildOp
+erationRunner.java:26)
+	at org.gradle.internal.opera
+tions.DefaultBuildOperationRu
+nner$2.execute(DefaultBuildOp
+erationRunner.java:66)
+	at org.gradle.internal.opera
+tions.DefaultBuildOperationRu
+nner$2.execute(DefaultBuildOp
+erationRunner.java:59)
+	at org.gradle.internal.opera
+tions.DefaultBuildOperationRu
+nner.execute(DefaultBuildOper
+ationRunner.java:166)
+	at org.gradle.internal.opera
+tions.DefaultBuildOperationRu
+nner.execute(DefaultBuildOper
+ationRunner.java:59)
+	at org.gradle.internal.opera
+tions.DefaultBuildOperationRu
+nner.run(DefaultBuildOperatio
+nRunner.java:47)
+	at org.gradle.api.internal.t
+asks.execution.TaskExecution.
+executeAction(TaskExecution.j
+ava:237)
+	at org.gradle.api.internal.t
+asks.execution.TaskExecution.
+executeActions(TaskExecution.
+java:220)
+	at org.gradle.api.internal.t
+asks.execution.TaskExecution.
+executeWithPreviousOutputFile
+s(TaskExecution.java:203)
+	at org.gradle.api.internal.t
+asks.execution.TaskExecution.
+execute(TaskExecution.java:17
+0)
+	at org.gradle.internal.execu
+tion.steps.ExecuteStep.execut
+eInternal(ExecuteStep.java:10
+5)
+	at org.gradle.internal.execu
+tion.steps.ExecuteStep.access
+$000(ExecuteStep.java:44)
+	at org.gradle.internal.execu
+tion.steps.ExecuteStep$1.call
+(ExecuteStep.java:59)
+	at org.gradle.internal.execu
+tion.steps.ExecuteStep$1.call
+(ExecuteStep.java:56)
+	at org.gradle.internal.opera
+tions.DefaultBuildOperationRu
+nner$CallableBuildOperationWo
+rker.execute(DefaultBuildOper
+ationRunner.java:209)
+	at org.gradle.internal.opera
+tions.DefaultBuildOperationRu
+nner$CallableBuildOperationWo
+rker.execute(DefaultBuildOper
+ationRunner.java:204)
+	at org.gradle.internal.opera
+tions.DefaultBuildOperationRu
+nner$2.execute(DefaultBuildOp
+erationRunner.java:66)
+	at org.gradle.internal.opera
+tions.DefaultBuildOperationRu
+nner$2.execute(DefaultBuildOp
+erationRunner.java:59)
+	at org.gradle.internal.opera
+tions.DefaultBuildOperationRu
+nner.execute(DefaultBuildOper
+ationRunner.java:166)
+	at org.gradle.internal.opera
+tions.DefaultBuildOperationRu
+nner.execute(DefaultBuildOper
+ationRunner.java:59)
+	at org.gradle.internal.opera
+tions.DefaultBuildOperationRu
+nner.call(DefaultBuildOperati
+onRunner.java:53)
+	at org.gradle.internal.execu
+tion.steps.ExecuteStep.execut
+e(ExecuteStep.java:56)
+	at org.gradle.internal.execu
+tion.steps.ExecuteStep.execut
+e(ExecuteStep.java:44)
+	at org.gradle.internal.execu
+tion.steps.CancelExecutionSte
+p.execute(CancelExecutionStep
+.java:42)
+	at org.gradle.internal.execu
+tion.steps.TimeoutStep.execut
+eWithoutTimeout(TimeoutStep.j
+ava:75)
+	at org.gradle.internal.execu
+tion.steps.TimeoutStep.execut
+e(TimeoutStep.java:55)
+	at org.gradle.internal.execu
+tion.steps.PreCreateOutputPar
+entsStep.execute(PreCreateOut
+putParentsStep.java:50)
+	at org.gradle.internal.execu
+tion.steps.PreCreateOutputPar
+entsStep.execute(PreCreateOut
+putParentsStep.java:28)
+	at org.gradle.internal.execu
+tion.steps.RemovePreviousOutp
+utsStep.execute(RemovePreviou
+sOutputsStep.java:68)
+	at org.gradle.internal.execu
+tion.steps.RemovePreviousOutp
+utsStep.execute(RemovePreviou
+sOutputsStep.java:38)
+	at org.gradle.internal.execu
+tion.steps.BroadcastChangingO
+utputsStep.execute(BroadcastC
+hangingOutputsStep.java:61)
+	at org.gradle.internal.execu
+tion.steps.BroadcastChangingO
+utputsStep.execute(BroadcastC
+hangingOutputsStep.java:26)
+	at org.gradle.internal.execu
+tion.steps.CaptureOutputsAfte
+rExecutionStep.execute(Captur
+eOutputsAfterExecutionStep.ja
+va:69)
+	at org.gradle.internal.execu
+tion.steps.CaptureOutputsAfte
+rExecutionStep.execute(Captur
+eOutputsAfterExecutionStep.ja
+va:46)
+	at org.gradle.internal.execu
+tion.steps.ResolveInputChange
+sStep.execute(ResolveInputCha
+ngesStep.java:39)
+	at org.gradle.internal.execu
+tion.steps.ResolveInputChange
+sStep.execute(ResolveInputCha
+ngesStep.java:28)
+	at org.gradle.internal.execu
+tion.steps.BuildCacheStep.exe
+cuteWithoutCache(BuildCacheSt
+ep.java:189)
+	at org.gradle.internal.execu
+tion.steps.BuildCacheStep.lam
+bda$execute$1(BuildCacheStep.
+java:75)
+	at org.gradle.internal.Eithe
+r$Right.fold(Either.java:176)
+	at org.gradle.internal.execu
+tion.caching.CachingState.fol
+d(CachingState.java:62)
+	at org.gradle.internal.execu
+tion.steps.BuildCacheStep.exe
+cute(BuildCacheStep.java:73)
+	at org.gradle.internal.execu
+tion.steps.BuildCacheStep.exe
+cute(BuildCacheStep.java:48)
+	at org.gradle.internal.execu
+tion.steps.StoreExecutionStat
+eStep.execute(StoreExecutionS
+tateStep.java:46)
+	at org.gradle.internal.execu
+tion.steps.StoreExecutionStat
+eStep.execute(StoreExecutionS
+tateStep.java:35)
+	at org.gradle.internal.execu
+tion.steps.SkipUpToDateStep.e
+xecuteBecause(SkipUpToDateSte
+p.java:75)
+	at org.gradle.internal.execu
+tion.steps.SkipUpToDateStep.l
+ambda$execute$2(SkipUpToDateS
+tep.java:53)
+	at org.gradle.internal.execu
+tion.steps.SkipUpToDateStep.e
+xecute(SkipUpToDateStep.java:
+53)
+	at org.gradle.internal.execu
+tion.steps.SkipUpToDateStep.e
+xecute(SkipUpToDateStep.java:
+35)
+	at org.gradle.internal.execu
+tion.steps.legacy.MarkSnapsho
+ttingInputsFinishedStep.execu
+te(MarkSnapshottingInputsFini
+shedStep.java:37)
+	at org.gradle.internal.execu
+tion.steps.legacy.MarkSnapsho
+ttingInputsFinishedStep.execu
+te(MarkSnapshottingInputsFini
+shedStep.java:27)
+	at org.gradle.internal.execu
+tion.steps.ResolveIncremental
+CachingStateStep.executeDeleg
+ate(ResolveIncrementalCaching
+StateStep.java:49)
+	at org.gradle.internal.execu
+tion.steps.ResolveIncremental
+CachingStateStep.executeDeleg
+ate(ResolveIncrementalCaching
+StateStep.java:27)
+	at org.gradle.internal.execu
+tion.steps.AbstractResolveCac
+hingStateStep.execute(Abstrac
+tResolveCachingStateStep.java
+:71)
+	at org.gradle.internal.execu
+tion.steps.AbstractResolveCac
+hingStateStep.execute(Abstrac
+tResolveCachingStateStep.java
+:39)
+	at org.gradle.internal.execu
+tion.steps.ResolveChangesStep
+.execute(ResolveChangesStep.j
+ava:64)
+	at org.gradle.internal.execu
+tion.steps.ResolveChangesStep
+.execute(ResolveChangesStep.j
+ava:35)
+	at org.gradle.internal.execu
+tion.steps.ValidateStep.execu
+te(ValidateStep.java:62)
+	at org.gradle.internal.execu
+tion.steps.ValidateStep.execu
+te(ValidateStep.java:40)
+	at org.gradle.internal.execu
+tion.steps.AbstractCaptureSta
+teBeforeExecutionStep.execute
+(AbstractCaptureStateBeforeEx
+ecutionStep.java:76)
+	at org.gradle.internal.execu
+tion.steps.AbstractCaptureSta
+teBeforeExecutionStep.execute
+(AbstractCaptureStateBeforeEx
+ecutionStep.java:45)
+	at org.gradle.internal.execu
+tion.steps.AbstractSkipEmptyW
+orkStep.executeWithNonEmptySo
+urces(AbstractSkipEmptyWorkSt
+ep.java:136)
+	at org.gradle.internal.execu
+tion.steps.AbstractSkipEmptyW
+orkStep.execute(AbstractSkipE
+mptyWorkStep.java:61)
+	at org.gradle.internal.execu
+tion.steps.AbstractSkipEmptyW
+orkStep.execute(AbstractSkipE
+mptyWorkStep.java:38)
+	at org.gradle.internal.execu
+tion.steps.legacy.MarkSnapsho
+ttingInputsStartedStep.execut
+e(MarkSnapshottingInputsStart
+edStep.java:38)
+	at org.gradle.internal.execu
+tion.steps.LoadPreviousExecut
+ionStateStep.execute(LoadPrev
+iousExecutionStateStep.java:3
+6)
+	at org.gradle.internal.execu
+tion.steps.LoadPreviousExecut
+ionStateStep.execute(LoadPrev
+iousExecutionStateStep.java:2
+3)
+	at org.gradle.internal.execu
+tion.steps.HandleStaleOutputs
+Step.execute(HandleStaleOutpu
+tsStep.java:75)
+	at org.gradle.internal.execu
+tion.steps.HandleStaleOutputs
+Step.execute(HandleStaleOutpu
+tsStep.java:41)
+	at org.gradle.internal.execu
+tion.steps.AssignMutableWorks
+paceStep.lambda$execute$0(Ass
+ignMutableWorkspaceStep.java:
+35)
+	at org.gradle.api.internal.t
+asks.execution.TaskExecution$
+4.withWorkspace(TaskExecution
+.java:297)
+	at org.gradle.internal.execu
+tion.steps.AssignMutableWorks
+paceStep.execute(AssignMutabl
+eWorkspaceStep.java:31)
+	at org.gradle.internal.execu
+tion.steps.AssignMutableWorks
+paceStep.execute(AssignMutabl
+eWorkspaceStep.java:22)
+	at org.gradle.internal.execu
+tion.steps.ChoosePipelineStep
+.execute(ChoosePipelineStep.j
+ava:40)
+	at org.gradle.internal.execu
+tion.steps.ChoosePipelineStep
+.execute(ChoosePipelineStep.j
+ava:23)
+	at org.gradle.internal.execu
+tion.steps.ExecuteWorkBuildOp
+erationFiringStep.lambda$exec
+ute$2(ExecuteWorkBuildOperati
+onFiringStep.java:67)
+	at org.gradle.internal.execu
+tion.steps.ExecuteWorkBuildOp
+erationFiringStep.execute(Exe
+cuteWorkBuildOperationFiringS
+tep.java:67)
+	at org.gradle.internal.execu
+tion.steps.ExecuteWorkBuildOp
+erationFiringStep.execute(Exe
+cuteWorkBuildOperationFiringS
+tep.java:39)
+	at org.gradle.internal.execu
+tion.steps.IdentityCacheStep.
+execute(IdentityCacheStep.jav
+a:46)
+	at org.gradle.internal.execu
+tion.steps.IdentityCacheStep.
+execute(IdentityCacheStep.jav
+a:34)
+	at org.gradle.internal.execu
+tion.steps.IdentifyStep.execu
+te(IdentifyStep.java:47)
+	at org.gradle.internal.execu
+tion.steps.IdentifyStep.execu
+te(IdentifyStep.java:34)
+	at org.gradle.internal.execu
+tion.impl.DefaultExecutionEng
+ine$1.execute(DefaultExecutio
+nEngine.java:64)
+	at org.gradle.api.internal.t
+asks.execution.ExecuteActions
+TaskExecuter.executeIfValid(E
+xecuteActionsTaskExecuter.jav
+a:132)
+	... 29 more
+Caused by: com.android.ide.co
+mmon.process.ProcessException
+: ninja: Entering directory 
+`D:\Office Work\Projects\POC\
+Triply\android\app\.cxx\Debug
+\a5l173wn\armeabi-v7a'
+[0/2] Re-checking globbed 
+directories...
+[1/2] Re-running CMake...
+-- Configuring incomplete, 
+errors occurred!
+See also "D:/Office Work/Proj
+ects/POC/Triply/android/app/.
+cxx/Debug/a5l173wn/armeabi-v7
+a/CMakeFiles/CMakeOutput.log"
+.
+See also "D:/Office Work/Proj
+ects/POC/Triply/android/app/.
+cxx/Debug/a5l173wn/armeabi-v7
+a/CMakeFiles/CMakeError.log".
+FAILED: build.ninja 
+C:\Users\Asus\AppData\Local\A
+ndroid\Sdk\cmake\3.22.1\bin\c
+make.exe 
+--regenerate-during-build 
+-S"D:\Office Work\Projects\PO
+C\Triply\node_modules\react-n
+ative\ReactAndroid\cmake-util
+s\default-app-setup" 
+-B"D:\Office Work\Projects\PO
+C\Triply\android\app\.cxx\Deb
+ug\a5l173wn\armeabi-v7a"
+
+C++ build system [clean] 
+failed while executing:
+    @echo off
+    "C:\\Users\\Asus\\AppData
+\\Local\\Android\\Sdk\\cmake\
+\3.22.1\\bin\\ninja.exe" ^
+      -C ^
+      "D:\\Office Work\\Proje
+cts\\POC\\Triply\\android\\ap
+p\\.cxx\\Debug\\a5l173wn\\arm
+eabi-v7a" ^
+      clean
+  from D:\Office Work\Project
+s\POC\Triply\android\app
+CMake Error at D:/Office Work
+/Projects/POC/Triply/android/
+app/build/generated/autolinki
+ng/src/main/jni/Android-autol
+inking.cmake:9 
+(add_subdirectory):
+  add_subdirectory given 
+source "D:/Office
+  Work/Projects/POC/Triply/no
+de_modules/react-native-gestu
+re-handler/android/build/gene
+rated/source/codegen/jni/"
+  which is not an existing 
+directory.
+Call Stack (most recent call 
+first):
+  D:/Office Work/Projects/POC
+/Triply/node_modules/react-na
+tive/ReactAndroid/cmake-utils
+/ReactNative-application.cmak
+e:94 (include)
+  CMakeLists.txt:31 (include)
+
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.0.0/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+11 actionable tasks: 1 executed, 10 up-to-date
+
+CMake Error at D:/Office Work
+/Projects/POC/Triply/node_mod
+ules/react-native/ReactAndroi
+d/cmake-utils/ReactNative-app
+lication.cmake:97 
+(target_link_libraries):
+  Cannot specify link 
+libraries for target
+  "react_codegen_rngesturehan
+dler_codegen" which is not 
+built by this
+  project.
+Call Stack (most recent call 
+first):
+  CMakeLists.txt:31 (include)
+
+
+ninja: error: rebuilding 
+'build.ninja': subcommand 
+failed
+
+	at com.android.build.gradle.
+internal.cxx.process.ExecuteP
+rocessKt.execute(ExecuteProce
+ss.kt:288)
+	at com.android.build.gradle.
+internal.cxx.process.ExecuteP
+rocessKt$executeProcess$1.inv
+oke(ExecuteProcess.kt:108)
+	at com.android.build.gradle.
+internal.cxx.process.ExecuteP
+rocessKt$executeProcess$1.inv
+oke(ExecuteProcess.kt:106)
+	at com.android.build.gradle.
+internal.cxx.timing.TimingEnv
+ironmentKt.time(TimingEnviron
+ment.kt:32)
+	at com.android.build.gradle.
+internal.cxx.process.ExecuteP
+rocessKt.executeProcess(Execu
+teProcess.kt:106)
+	at com.android.build.gradle.
+internal.cxx.process.ExecuteP
+rocessKt.executeProcess$defau
+lt(ExecuteProcess.kt:85)
+	at com.android.build.gradle.
+tasks.ExternalNativeCleanTask
+.executeProcessBatch(External
+NativeCleanTask.kt:135)
+	at com.android.build.gradle.
+tasks.ExternalNativeCleanTask
+.doTaskAction(ExternalNativeC
+leanTask.kt:107)
+	at com.android.build.gradle.
+internal.tasks.NonIncremental
+Task$taskAction$$inlined$reco
+rdTaskAction$1.invoke(BaseTas
+k.kt:60)
+	at com.android.build.gradle.
+internal.tasks.Blocks.recordS
+pan(Blocks.java:51)
+	at com.android.build.gradle.
+internal.tasks.NonIncremental
+Task.taskAction(NonIncrementa
+lTask.kt:78)
+	at org.gradle.internal.refle
+ct.JavaMethod.invoke(JavaMeth
+od.java:125)
+	... 117 more
+Caused by: com.android.ide.co
+mmon.process.ProcessException
+: Error while executing 
+process C:\Users\Asus\AppData
+\Local\Android\Sdk\cmake\3.22
+.1\bin\ninja.exe with 
+arguments {-C D:\Office Work\
+Projects\POC\Triply\android\a
+pp\.cxx\Debug\a5l173wn\armeab
+i-v7a clean}
+	at com.android.build.gradle.
+internal.process.GradleProces
+sResult.buildProcessException
+(GradleProcessResult.java:73)
+	at com.android.build.gradle.
+internal.process.GradleProces
+sResult.assertNormalExitValue
+(GradleProcessResult.java:48)
+	at com.android.build.gradle.
+internal.cxx.process.ExecuteP
+rocessKt.execute(ExecuteProce
+ss.kt:277)
+	... 128 more
+Caused by: org.gradle.process
+.ProcessExecutionException: 
+Process 'command 'C:\Users\As
+us\AppData\Local\Android\Sdk\
+cmake\3.22.1\bin\ninja.exe'' 
+finished with non-zero exit 
+value 1
+	at org.gradle.process.intern
+al.DefaultExecHandle$ExecResu
+ltImpl.assertNormalExitValue(
+DefaultExecHandle.java:443)
+	at com.android.build.gradle.
+internal.process.GradleProces
+sResult.assertNormalExitValue
+(GradleProcessResult.java:46)
+	... 129 more
+
+
+BUILD FAILED in 4s
