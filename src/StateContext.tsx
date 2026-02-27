@@ -6,6 +6,7 @@ export interface Place {
   id: string;
   url: string;
   name: string;
+  isDone?: boolean;
 }
 
 export type ItineraryItems = Record<string, Place[]>;
@@ -15,6 +16,8 @@ interface StateContextProps {
   addPlace: (date: string, url: string, name: string) => void;
   updatePlacesOrder: (date: string, newPlaces: Place[]) => void;
   removePlace: (date: string, id: string) => void;
+  editPlace: (date: string, id: string, name: string, url: string) => void;
+  togglePlaceDone: (date: string, id: string) => void;
 }
 
 const StateContext = createContext<StateContextProps | undefined>(undefined);
@@ -49,8 +52,28 @@ export const StateProvider: React.FC<{ children: React.ReactNode }> = ({ childre
     });
   };
 
+  const editPlace = (date: string, id: string, name: string, url: string) => {
+    setItinerary((prev) => {
+      const dayPlaces = prev[date] || [];
+      return {
+        ...prev,
+        [date]: dayPlaces.map((p) => p.id === id ? { ...p, name, url } : p),
+      };
+    });
+  };
+
+  const togglePlaceDone = (date: string, id: string) => {
+    setItinerary((prev) => {
+      const dayPlaces = prev[date] || [];
+      return {
+        ...prev,
+        [date]: dayPlaces.map((p) => p.id === id ? { ...p, isDone: !p.isDone } : p),
+      };
+    });
+  };
+
   return (
-    <StateContext.Provider value={{ itinerary, addPlace, updatePlacesOrder, removePlace }}>
+    <StateContext.Provider value={{ itinerary, addPlace, updatePlacesOrder, removePlace, editPlace, togglePlaceDone }}>
       {children}
     </StateContext.Provider>
   );
