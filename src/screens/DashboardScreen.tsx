@@ -1,9 +1,10 @@
 import React, { useMemo } from 'react';
-import { View, StyleSheet, Text, SafeAreaView, StatusBar, Dimensions } from 'react-native';
-import { CalendarList, DateData } from 'react-native-calendars';
+import { View, StyleSheet, Text, SafeAreaView, StatusBar, ScrollView, TouchableOpacity, Linking } from 'react-native';
+import CalendarPicker from 'react-native-calendar-picker';
 import { useStateContext } from '../StateContext';
 import { useNavigation } from '@react-navigation/native';
 import { NativeStackNavigationProp } from '@react-navigation/native-stack';
+import Feather from 'react-native-vector-icons/Feather';
 import { RootStackParamList } from '../navigation/types';
 
 type NavigationProp = NativeStackNavigationProp<RootStackParamList, 'Dashboard'>;
@@ -12,61 +13,116 @@ export default function DashboardScreen() {
   const { itinerary } = useStateContext();
   const navigation = useNavigation<NavigationProp>();
 
-  const markedDates = useMemo(() => {
-    const marks: Record<string, any> = {};
-    Object.keys(itinerary).forEach((date) => {
-      if (itinerary[date] && itinerary[date].length > 0) {
-        marks[date] = { marked: true, dotColor: '#3B82F6', activeOpacity: 0.7 };
-      }
-    });
-    return marks;
+  const todayString = useMemo(() => {
+    const d = new Date();
+    const year = d.getFullYear();
+    const month = String(d.getMonth() + 1).padStart(2, '0');
+    const day = String(d.getDate()).padStart(2, '0');
+    return `${year}-${month}-${day}`;
+  }, []);
+
+  const todaysItinerary = itinerary[todayString] || [];
+
+  const customDatesStyles = useMemo(() => {
+    return Object.keys(itinerary)
+      .filter((date) => itinerary[date] && itinerary[date].length > 0)
+      .map((date) => {
+        return {
+          date: new Date(date),
+          style: { backgroundColor: '#E0F2FE', borderRadius: 20 },
+          textStyle: { fontWeight: 'bold', color: '#0369A1' }
+        };
+      });
   }, [itinerary]);
 
-  const onDayPress = (day: DateData) => {
-    navigation.navigate('Itinerary', { date: day.dateString });
+  const onDateChange = (date: any) => {
+    if (date) {
+      // Create a local YYYY-MM-DD string that isn't distorted by UTC shifts
+      const d = new Date(date);
+      const year = d.getFullYear();
+      const month = String(d.getMonth() + 1).padStart(2, '0');
+      const day = String(d.getDate()).padStart(2, '0');
+      const dateString = `${year}-${month}-${day}`;
+      
+      navigation.navigate('Itinerary', { date: dateString });
+    }
   };
 
   return (
     <SafeAreaView style={styles.container}>
       <StatusBar barStyle="dark-content" backgroundColor="#F8FAFC" />
+      <ScrollView showsVerticalScrollIndicator={false}>
       <View style={styles.headerContainer}>
         <Text style={styles.header}>Your Travel Dashboard</Text>
         <Text style={styles.subHeader}>Select a date to plan your itinerary</Text>
       </View>
       
       <View style={styles.calendarContainer}>
-        <CalendarList
-          onDayPress={onDayPress}
-          markedDates={markedDates}
-          pastScrollRange={24}
-          futureScrollRange={120}
-          scrollEnabled={true}
-          showScrollIndicator={true}
-          calendarWidth={Dimensions.get('window').width - 32}
-          theme={{
-            backgroundColor: '#ffffff',
-            calendarBackground: '#ffffff',
-            textSectionTitleColor: '#64748B',
-            selectedDayBackgroundColor: '#3B82F6',
-            selectedDayTextColor: '#ffffff',
-            todayTextColor: '#3B82F6',
-            dayTextColor: '#334155',
-            textDisabledColor: '#CBD5E1',
-            dotColor: '#3B82F6',
-            selectedDotColor: '#ffffff',
-            arrowColor: '#3B82F6',
-            monthTextColor: '#0F172A',
-            indicatorColor: '#3B82F6',
-            textDayFontWeight: '500',
-            textMonthFontWeight: '800',
-            textDayHeaderFontWeight: '700',
-            textDayFontSize: 16,
-            textMonthFontSize: 20,
-            textDayHeaderFontSize: 14
+        <CalendarPicker
+          onDateChange={onDateChange}
+          customDatesStyles={customDatesStyles}
+          showDayStragglers={true}
+          selectedDayColor="#3B82F6"
+          selectedDayTextColor="#ffffff"
+          todayBackgroundColor="#F1F5F9"
+          textStyle={{
+            fontFamily: 'System',
+            color: '#334155',
+            fontWeight: '500'
           }}
-          style={styles.calendar}
+          monthTitleStyle={{
+            fontWeight: 'bold',
+            fontSize: 22,
+            color: '#0F172A'
+          }}
+          yearTitleStyle={{
+            fontWeight: 'bold',
+            fontSize: 22,
+            color: '#0F172A'
+          }}
+          previousComponent={<Feather name="chevron-left" size={28} color="#3B82F6" />}
+          nextComponent={<Feather name="chevron-right" size={28} color="#3B82F6" />}
+          dayLabelsWrapper={{
+            borderTopWidth: 0,
+            borderBottomWidth: 0,
+            paddingTop: 10,
+            paddingBottom: 20,
+          }}
+          customDayHeaderStyles={() => {
+            return {
+              textStyle: {
+                color: '#64748B',
+                fontWeight: '600',
+              }
+            };
+          }}
         />
       </View>
+
+      <View style={styles.todaysSection}>
+        <Text style={styles.todaysHeader}>Today's Plans</Text>
+        {todaysItinerary.length === 0 ? (
+          <Text style={styles.emptyText}>Nothing planned for today. Tap the date above to add some!</Text>
+        ) : (
+          todaysItinerary.map((place) => (
+            <View key={place.id} style={styles.placeItem}>
+               <View style={styles.placeContent}>
+                 <Text style={[styles.placeName, place.isDone && styles.placeNameDone]}>{place.name}</Text>
+                 {!!place.url && <Text style={styles.placeUrl} numberOfLines={1}>{place.url}</Text>}
+               </View>
+               {!!place.url && (
+                 <TouchableOpacity onPress={() => Linking.openURL(place.url)} style={styles.iconButton}>
+                   <Feather name="map-pin" size={18} color="#64748B" />
+                 </TouchableOpacity>
+               )}
+               <TouchableOpacity onPress={() => navigation.navigate('Itinerary', { date: todayString })} style={styles.iconButton}>
+                 <Feather name="edit-2" size={18} color="#64748B" />
+               </TouchableOpacity>
+            </View>
+          ))
+        )}
+      </View>
+      </ScrollView>
     </SafeAreaView>
   );
 }
@@ -103,10 +159,60 @@ const styles = StyleSheet.create({
     shadowRadius: 12,
     shadowOffset: { width: 0, height: 6 },
     overflow: 'hidden',
-    flex: 1,
-    marginBottom: 20,
+    paddingVertical: 15,
   },
-  calendar: {
-    paddingBottom: 10,
+  todaysSection: {
+    paddingHorizontal: 24,
+    marginTop: 30,
+    paddingBottom: 40,
+  },
+  todaysHeader: {
+    fontSize: 22,
+    fontWeight: '800',
+    color: '#0F172A',
+    marginBottom: 16,
+  },
+  placeItem: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    backgroundColor: '#FFFFFF',
+    padding: 16,
+    borderRadius: 12,
+    marginBottom: 12,
+    elevation: 3,
+    shadowColor: '#64748B',
+    shadowOpacity: 0.1,
+    shadowRadius: 5,
+    shadowOffset: { width: 0, height: 2 },
+  },
+  placeContent: {
+    flex: 1,
+    paddingRight: 8,
+  },
+  placeName: {
+    fontSize: 16,
+    fontWeight: '700',
+    color: '#1E293B',
+    marginBottom: 4,
+  },
+  placeNameDone: {
+    textDecorationLine: 'line-through',
+    color: '#94A3B8',
+  },
+  placeUrl: {
+    fontSize: 14,
+    color: '#3B82F6',
+    fontWeight: '500',
+  },
+  emptyText: {
+    color: '#64748B',
+    fontSize: 15,
+    fontStyle: 'italic',
+  },
+  iconButton: {
+    padding: 8,
+    marginHorizontal: 4,
+    backgroundColor: '#F1F5F9',
+    borderRadius: 8,
   },
 });
