@@ -108,6 +108,26 @@ export default function ItineraryScreen() {
     }
   };
 
+  const handleOpenRoute = () => {
+    if (places.length < 2) {
+      Alert.alert('Not enough places', 'You need at least 2 places to create a route.');
+      return;
+    }
+
+    const origin = encodeURIComponent(places[0].name);
+    const destination = encodeURIComponent(places[places.length - 1].name);
+    
+    let waypoints = '';
+    if (places.length > 2) {
+      const waypointsArray = places.slice(1, places.length - 1).map(p => p.name);
+      waypoints = `&waypoints=${encodeURIComponent(waypointsArray.join('|'))}`;
+    }
+
+    const mapUrl = `https://www.google.com/maps/dir/?api=1&origin=${origin}&destination=${destination}${waypoints}`;
+    
+    Linking.openURL(mapUrl).catch(err => console.error("Couldn't open maps", err));
+  };
+
   const renderItem = ({ item, drag, isActive }: RenderItemParams<Place>) => {
     return (
       <ScaleDecorator>
@@ -175,6 +195,13 @@ export default function ItineraryScreen() {
           <Text style={styles.addButtonText}>Add Place</Text>
         </TouchableOpacity>
       </View>
+
+      {places.length >= 2 && (
+        <TouchableOpacity style={styles.routeButton} onPress={handleOpenRoute}>
+          <Feather name="map" size={18} color="#FFFFFF" style={styles.routeIcon} />
+          <Text style={styles.routeButtonText}>Create Route in Google Maps</Text>
+        </TouchableOpacity>
+      )}
 
       <DraggableFlatList
         data={places}
@@ -274,6 +301,30 @@ const styles = StyleSheet.create({
     backgroundColor: '#94A3B8',
   },
   addButtonText: {
+    color: '#FFFFFF',
+    fontSize: 16,
+    fontWeight: 'bold',
+    letterSpacing: 0.5,
+  },
+  routeButton: {
+    backgroundColor: '#10B981', // Emerald green
+    marginHorizontal: 16,
+    padding: 14,
+    borderRadius: 16,
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'center',
+    marginBottom: 10,
+    elevation: 4,
+    shadowColor: '#10B981',
+    shadowOpacity: 0.2,
+    shadowRadius: 6,
+    shadowOffset: { width: 0, height: 3 },
+  },
+  routeIcon: {
+    marginRight: 8,
+  },
+  routeButtonText: {
     color: '#FFFFFF',
     fontSize: 16,
     fontWeight: 'bold',
