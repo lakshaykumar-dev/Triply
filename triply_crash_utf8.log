@@ -1,0 +1,550 @@
+﻿--------- beginning of main
+02-28 23:16:49.749 16496 16496 E cmd     : BBinder_init Processname  cmd  
+02-28 23:16:49.749 16496 16496 E cmd     : BBinder_init hasGetProcessName  cmd
+02-28 23:16:49.804 12460 14261 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~bIvU0UQor632ejK8gGT_IQ==/com.triply-oZ5siVKrbG-3Vh0HJbdGOg==/oat/arm64/base.odex) is kOatUpToDate with filter 'speed-profile' executable 'false'
+02-28 23:16:49.804 16509 16509 I com.triply: Using CollectorTypeCC GC.
+02-28 23:16:49.809 16509 16509 E com.triply: BBinder_init Processname  com.triply  
+02-28 23:16:49.809 16509 16509 E com.triply: BBinder_init hasGetProcessName  com.triply
+02-28 23:16:49.820 26363 15105 I IPCThreadState: oneway function results for code 10001 on binder at 0xb4000077f602a580 will be dropped but finished with status UNKNOWN_TRANSACTION
+02-28 23:16:49.833 16509 16509 I com.triply: AssetManager2(0xb400007835f1ed98) locale list changing from [] to [en-US]
+02-28 23:16:49.835 16509 16509 W VSPA    : Unable to open /proc/vivo_rsc/frame_set_priority: Permission denied
+02-28 23:16:49.835 16509 16509 W VSPA    : Unable to open /proc/vivo_rsc/frame_set_priority: Permission denied
+02-28 23:16:49.843 13553 13553 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2113 
+02-28 23:16:49.843 13553 13553 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 0, locked = false
+02-28 23:16:49.843 13553 13553 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1384 onStartInput(EditorInfo{EditorInfo{packageName=com.android.launcher3, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+02-28 23:16:49.844 13553 13553 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 1, locked = false
+02-28 23:16:49.844 26363 26363 I ImeTracker: com.android.launcher3:d06f5ba5: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+02-28 23:16:49.845 16509 16509 W SoLoader: Initializing SoLoader: 0
+02-28 23:16:49.845 16509 16509 W SoLoader: Recording new base apk path: /data/app/~~bIvU0UQor632ejK8gGT_IQ==/com.triply-oZ5siVKrbG-3Vh0HJbdGOg==/base.apk
+02-28 23:16:49.845 16509 16509 W SoLoader: Previously recorded 0 base apk paths.
+02-28 23:16:49.845 16509 16509 I SoLoader: Preparing SO source: DirectorySoSource[root = /vendor/lib64 flags = 2]
+02-28 23:16:49.845 16509 16509 I SoLoader: Preparing SO source: DirectorySoSource[root = /system/lib64 flags = 2]
+02-28 23:16:49.845 16509 16509 I SoLoader: Preparing SO source: DirectApkSoSource[root = [/data/app/~~bIvU0UQor632ejK8gGT_IQ==/com.triply-oZ5siVKrbG-3Vh0HJbdGOg==/base.apk!/lib/arm64-v8a]]
+02-28 23:16:49.846 16509 16509 I SoLoader: Preparing SO source: ApplicationSoSource[DirectorySoSource[root = /data/app/~~bIvU0UQor632ejK8gGT_IQ==/com.triply-oZ5siVKrbG-3Vh0HJbdGOg==/lib/arm64 flags = 0]]
+02-28 23:16:49.846 16509 16509 I SoLoader: init finish: 4 SO sources prepared
+02-28 23:16:49.846 16509 16509 W SoLoader: SoLoader initialized: 8
+--------- beginning of system
+02-28 23:16:49.861 16509 16533 I DisplayManager: Choreographer implicitly registered for the refresh rate.
+02-28 23:16:49.861 16509 16509 I com.triply: AssetManager2(0xb400007835f26db8) locale list changing from [] to [en-US]
+02-28 23:16:49.862 16509 16509 I com.triply: AssetManager2(0xb400007835f25198) locale list changing from [] to [en-US]
+02-28 23:16:49.864 16509 16509 E ashmem  : Pinning is deprecated since Android Q. Please use trim or other methods.
+02-28 23:16:49.864 16509 16533 I AdrenoGLES-0: QUALCOMM build                   : 4a4a7d07e5, I6689e30232
+02-28 23:16:49.864 16509 16533 I AdrenoGLES-0: Build Date                       : 05/16/25
+02-28 23:16:49.864 16509 16533 I AdrenoGLES-0: OpenGL ES Shader Compiler Version: E031.45.02.25
+02-28 23:16:49.864 16509 16533 I AdrenoGLES-0: Local Branch                     : 
+02-28 23:16:49.864 16509 16533 I AdrenoGLES-0: Remote Branch                    : refs/tags/AU_LINUX_ANDROID_LA.VENDOR.14.3.0.11.00.00.973.948
+02-28 23:16:49.864 16509 16533 I AdrenoGLES-0: Remote Branch                    : NONE
+02-28 23:16:49.864 16509 16533 I AdrenoGLES-0: Reconstruct Branch               : NOTHING
+02-28 23:16:49.864 16509 16533 I AdrenoGLES-0: Build Config                     : S P 16.1.2 AArch64
+02-28 23:16:49.864 16509 16533 I AdrenoGLES-0: Driver Path                      : /vendor/lib64/egl/libGLESv2_adreno.so
+02-28 23:16:49.864 16509 16533 I AdrenoGLES-0: Driver Version                   : 0762.36
+02-28 23:16:49.864 16509 16533 I AdrenoGLES-0: Process Name                     : com.triply
+02-28 23:16:49.867 16509 16533 I AdrenoGLES-0: PFP: 0x01520181, ME: 0x01520023
+02-28 23:16:49.872 16509 16533 I AdrenoUtils: <ReadGpuID:357>: Reading chip ID through GSL
+02-28 23:16:49.874 16509 16509 W VSPA    : Unable to open /proc/vivo_rsc/frame_set_priority: Permission denied
+02-28 23:16:49.874 16509 16509 W VSPA    : Unable to open /proc/vivo_rsc/frame_set_priority: Permission denied
+02-28 23:16:49.878 16509 16509 W unknown:BridgelessReact: ReactHost{0}.startSurface(surfaceId = 0): Schedule
+02-28 23:16:49.878 16509 16509 W unknown:BridgelessReact: ReactHost{0}.attachSurface(surfaceId = 0)
+02-28 23:16:49.878 16509 16539 W unknown:BridgelessReact: ReactHost{0}.getOrCreateReactInstanceTask()
+02-28 23:16:49.878 16509 16539 W unknown:BridgelessReact: ReactHost{0}.getOrCreateReactInstanceTask(): Start
+02-28 23:16:49.878 16509 16539 W unknown:BridgelessReact: ReactHost{0}.getJSBundleLoader()
+02-28 23:16:49.879 16509 16509 W VSPA    : Unable to open /proc/vivo_rsc/frame_set_priority: Permission denied
+02-28 23:16:49.879 16509 16539 W unknown:BridgelessReact: ReactHost{0}.getOrCreateReactContext(): Creating BridgelessReactContext
+02-28 23:16:49.879 16509 16509 W VSPA    : Unable to open /proc/vivo_rsc/frame_set_priority: Permission denied
+02-28 23:16:49.879 16509 16539 W unknown:BridgelessReact: ReactHost{0}.getOrCreateReactInstanceTask(): Creating ReactInstance
+02-28 23:16:49.884 16509 16509 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+02-28 23:16:49.884 16509 16509 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+02-28 23:16:49.886 16509 16509 W unknown:BridgelessReact: ReactHost{0}.onHostResume(activity)
+02-28 23:16:49.886 16509 16509 W unknown:BridgelessReact: ReactContext.onHostResume()
+02-28 23:16:49.889 16509 16509 W libc    : Access denied finding property "persist.vivo.ltw.enabled"
+02-28 23:16:49.896 16509 16539 W unknown:BridgelessReact: ReactHost{0}.getOrCreateReactInstanceTask(): Loading JS Bundle
+02-28 23:16:49.896 16509 16539 W unknown:BridgelessReact: ReactHost{0}.getOrCreateReactInstanceTask(): Calling DevSupportManagerBase.onNewReactContextCreated(reactContext)
+02-28 23:16:49.896 16509 16539 W unknown:BridgelessReact: ReactHost{0}.startSurface(surfaceId = 0): Execute
+02-28 23:16:49.900 16509 16533 W BLASTBufferQueue: Unable to open /proc/vivo_rsc/frame_set_priority: Permission denied
+02-28 23:16:49.900 16509 16533 I BLASTBufferQueue: QoSAllocBuff Successful. Ret 0 
+02-28 23:16:49.900 16509 16509 W VSPA    : Unable to open /proc/vivo_rsc/frame_set_priority: Permission denied
+02-28 23:16:49.901 16509 16509 W VSPA    : Unable to open /proc/vivo_rsc/frame_set_priority: Permission denied
+02-28 23:16:49.909 16509 16545 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.th3rdwave.safeareacontext.SafeAreaProviderManager
+02-28 23:16:49.910 16509 16545 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.uimanager.LayoutShadowNode
+02-28 23:16:49.910 16509 16545 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.swmansion.rnscreens.SearchBarManager
+02-28 23:16:49.910 16509 16545 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.swmansion.rnscreens.ScreenFooterManager
+02-28 23:16:49.910 16509 16545 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.swmansion.rnscreens.ScreenContainerViewManager
+02-28 23:16:49.911 16509 16545 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.swmansion.rnscreens.ModalScreenViewManager
+02-28 23:16:49.911 16509 16545 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.swmansion.rnscreens.ScreenStackHeaderConfigViewManager
+02-28 23:16:49.911 16509 16545 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.swmansion.rnscreens.ScreenContentWrapperManager
+02-28 23:16:49.911 16509 16545 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.swmansion.rnscreens.gamma.tabs.TabsScreenViewManager
+02-28 23:16:49.912 16509 16545 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.th3rdwave.safeareacontext.SafeAreaViewManager
+02-28 23:16:49.912 16509 16545 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.th3rdwave.safeareacontext.SafeAreaViewShadowNode
+02-28 23:16:49.912 16509 16545 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.swmansion.rnscreens.safearea.SafeAreaViewManager
+02-28 23:16:49.912 16509 16545 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.swmansion.rnscreens.safearea.paper.SafeAreaViewShadowNode
+02-28 23:16:49.912 16509 16545 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.swmansion.rnscreens.ScreenViewManager
+02-28 23:16:49.912 16509 16545 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.swmansion.rnscreens.gamma.stack.host.StackHostViewManager
+02-28 23:16:49.912 16509 16545 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.swmansion.rnscreens.ScreenStackHeaderSubviewManager
+02-28 23:16:49.913 16509 16545 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.swmansion.rnscreens.gamma.stack.screen.StackScreenViewManager
+02-28 23:16:49.913 16509 16545 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.swmansion.rnscreens.ScreenStackViewManager
+02-28 23:16:49.913 16509 16545 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.swmansion.rnscreens.gamma.tabs.TabsHostViewManager
+02-28 23:16:49.918 16509 16533 E MEMCWrapper: MEMC_POST_PROCESSING_ENABLE_PROPERTY false.
+02-28 23:16:49.920 16509 16509 W unknown:BridgelessReact: ReactContext.onHostResume()
+02-28 23:16:49.920 16509 16509 W unknown:BridgelessReact: ReactHost{0}.getOrCreateReactInstanceTask(): Executing ReactInstanceEventListeners
+02-28 23:16:49.920 16509 16545 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.swmansion.gesturehandler.react.RNGestureHandlerButtonViewManager
+02-28 23:16:49.921 16509 16545 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.views.safeareaview.ReactSafeAreaViewManager
+02-28 23:16:49.921 16509 16545 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.views.safeareaview.ReactSafeAreaViewShadowNode
+02-28 23:16:49.921 16509 16545 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.views.modal.ReactModalHostManager
+02-28 23:16:49.922 16509 16545 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.views.text.frescosupport.FrescoBasedReactTextInlineImageViewManager
+02-28 23:16:49.922 16509 16545 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.views.text.frescosupport.FrescoBasedReactTextInlineImageShadowNode
+02-28 23:16:49.922 16509 16545 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.views.progressbar.ReactProgressBarViewManager
+02-28 23:16:49.923 16509 16545 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.views.progressbar.ProgressBarShadowNode
+02-28 23:16:49.923 16509 16545 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.views.scroll.ReactHorizontalScrollViewManager
+02-28 23:16:49.925 16509 16545 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.views.image.ReactImageManager
+02-28 23:16:49.925 16509 16545 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.views.text.ReactTextViewManager
+02-28 23:16:49.926 16509 16545 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.views.text.ReactTextShadowNode
+02-28 23:16:49.926 16509 16545 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.views.scroll.ReactHorizontalScrollContainerViewManager
+02-28 23:16:49.927 16509 16545 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.views.unimplementedview.ReactUnimplementedViewManager
+02-28 23:16:49.927 16509 16545 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.views.scroll.ReactScrollViewManager
+02-28 23:16:49.928 16509 16545 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.views.view.ReactViewManager
+02-28 23:16:49.929 16509 16545 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.views.drawer.ReactDrawerLayoutManager
+02-28 23:16:49.929 16509 16545 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.views.switchview.ReactSwitchManager
+02-28 23:16:49.930 16509 16545 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.views.switchview.ReactSwitchShadowNode
+02-28 23:16:49.930 16509 16545 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.views.text.ReactVirtualTextViewManager
+02-28 23:16:49.930 16509 16545 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.views.text.ReactVirtualTextShadowNode
+02-28 23:16:49.930 16509 16545 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.views.swiperefresh.SwipeRefreshLayoutManager
+02-28 23:16:49.931 16509 16545 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.views.text.ReactRawTextManager
+02-28 23:16:49.931 16509 16545 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.views.text.ReactRawTextShadowNode
+02-28 23:16:49.931 16509 16545 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.views.textinput.ReactTextInputManager
+02-28 23:16:49.932 16509 16545 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.views.textinput.ReactTextInputShadowNode
+02-28 23:16:49.933 16509 16545 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.swmansion.gesturehandler.react.RNGestureHandlerRootViewManager
+02-28 23:16:49.935  2941  3143 I ActivityTaskManager: Displayed com.triply/.MainActivity for user 0: +161ms
+02-28 23:16:49.943 16509 16509 I ImeTracker: com.triply:d218cb1e: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+02-28 23:16:49.945 13553 13553 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2113 
+02-28 23:16:49.945 13553 13553 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 0, locked = false
+02-28 23:16:49.946 13553 13553 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1384 onStartInput(EditorInfo{EditorInfo{packageName=com.triply, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+02-28 23:16:49.946 13553 13553 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 1, locked = false
+02-28 23:16:49.976 16509 16545 I ReactNativeJS: Running "Triply"
+02-28 23:16:50.002 16509 16545 W ReactNativeJS: SafeAreaView has been deprecated and will be removed in a future release. Please use 'react-native-safe-area-context' instead. See https://github.com/th3rdwave/react-native-safe-area-context
+02-28 23:16:50.036 16509 16509 W [RNScreens]: backTitleFontFamily prop is not available on Android
+02-28 23:16:50.036 16509 16509 W [RNScreens]: disableBackButtonMenu prop is not available on Android
+02-28 23:16:50.036 16509 16509 W [RNScreens]: backTitleVisible prop is not available on Android
+02-28 23:16:50.036 16509 16509 W [RNScreens]: topInsetEnabled prop is not available on Android
+02-28 23:16:50.036 16509 16509 W [RNScreens]: largeTitleHideShadow prop is not available on Android
+02-28 23:16:50.036 16509 16509 W [RNScreens]: largeTitleFontWeight prop is not available on Android
+02-28 23:16:50.036 16509 16509 W [RNScreens]: userInterfaceStyle prop is not available on Android
+02-28 23:16:50.036 16509 16509 W [RNScreens]: largeTitleFontFamily prop is not available on Android
+02-28 23:16:50.045 26363 26704 I IPCThreadState: oneway function results for code 10003 on binder at 0xb4000077f602a580 will be dropped but finished with status UNKNOWN_TRANSACTION
+02-28 23:16:50.053 16509 16545 E ReactNativeJS: [Error: Incompatible React versions: The "react" and "react-native-renderer" packages must have the exact same version. Instead got:
+02-28 23:16:50.053 16509 16545 E ReactNativeJS:   - react:                  19.2.3
+02-28 23:16:50.053 16509 16545 E ReactNativeJS:   - react-native-renderer:  19.1.0
+02-28 23:16:50.053 16509 16545 E ReactNativeJS: Learn more: https://react.dev/warnings/version-mismatch]
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: ReactHost{0}.handleHostException(message = "Error: Incompatible React versions: The "react" and "react-native-renderer" packages must have the exact same version. Instead got:
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact:   - react:                  19.2.3
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact:   - react-native-renderer:  19.1.0
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: Learn more: https://react.dev/warnings/version-mismatch, stack:
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: anonymous@1:376242
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: loadModuleImplementation@1:40689
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: guardedLoadModule@1:40213
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: metroRequire@1:39809
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: anonymous@1:369349
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: loadModuleImplementation@1:40689
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: guardedLoadModule@1:40170
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: metroRequire@1:39809
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: findNodeHandle@1:132698
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: attachNativeEventImpl@1:514521
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: __attach@1:515540
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: anonymous@1:544037
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: anonymous@1:545756
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: anonymous@1:549421
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: anonymous@1:549350
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: anonymous@1:545756
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: safelyAttachRef@1:193003
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: commitLayoutEffectOnFiber@1:194132
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: commitLayoutEffectOnFiber@1:194577
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: commitLayoutEffectOnFiber@1:194577
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: commitLayoutEffectOnFiber@1:193896
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: commitLayoutEffectOnFiber@1:193932
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: commitLayoutEffectOnFiber@1:194577
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: commitLayoutEffectOnFiber@1:194577
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: commitLayoutEffectOnFiber@1:194577
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: commitLayoutEffectOnFiber@1:194577
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: commitLayoutEffectOnFiber@1:194577
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: commitLayoutEffectOnFiber@1:194620
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: commitLayoutEffectOnFiber@1:194620
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: commitLayoutEffectOnFiber@1:194577
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: commitLayoutEffectOnFiber@1:194062
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: commitLayoutEffectOnFiber@1:194577
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: commitLayoutEffectOnFiber@1:194620
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: commitLayoutEffectOnFiber@1:194620
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: commitLayoutEffectOnFiber@1:194620
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: commitLayoutEffectOnFiber@1:194620
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: commitLayoutEffectOnFiber@1:194620
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: commitLayoutEffectOnFiber@1:194577
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: commitLayoutEffectOnFiber@1:194620
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: commitLayoutEffectOnFiber@1:194620
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: commitLayoutEffectOnFiber@1:194620
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: commitLayoutEffectOnFiber@1:194577
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: commitLayoutEffectOnFiber@1:194577
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: commitLayoutEffectOnFiber@1:194620
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: commitLayoutEffectOnFiber@1:194577
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: commitLayoutEffectOnFiber@1:194620
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: commitLayoutEffectOnFiber@1:194620
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: commitLayoutEffectOnFiber@1:194062
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: commitLayoutEffectOnFiber@1:194577
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: commitLayoutEffectOnFiber@1:194577
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: commitLayoutEffectOnFiber@1:194062
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: commitLayoutEffectOnFiber@1:194577
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: commitLayoutEffectOnFiber@1:194620
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: commitLayoutEffectOnFiber@1:194577
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: commitLayoutEffectOnFiber@1:194620
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: commitLayoutEffectOnFiber@1:194157
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: flushLayoutEffects@1:207378
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: commitRoot@1:206922
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: commitRootWhenReady@1:202631
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: performWorkOnRoot@1:202256
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: performWorkOnRootViaSchedulerTask@1:155501
+02-28 23:16:50.058 16509 16551 W unknown:BridgelessReact: ")
+--------- beginning of crash
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: FATAL EXCEPTION: mqt_v_native
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: Process: com.triply, PID: 16509
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: com.facebook.react.common.JavascriptException: Error: Incompatible React versions: The "react" and "react-native-renderer" packages must have the exact same version. Instead got:
+02-28 23:16:50.058 16509 16551 E AndroidRuntime:   - react:                  19.2.3
+02-28 23:16:50.058 16509 16551 E AndroidRuntime:   - react-native-renderer:  19.1.0
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: Learn more: https://react.dev/warnings/version-mismatch, stack:
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: anonymous@1:376242
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: loadModuleImplementation@1:40689
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: guardedLoadModule@1:40213
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: metroRequire@1:39809
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: anonymous@1:369349
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: loadModuleImplementation@1:40689
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: guardedLoadModule@1:40170
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: metroRequire@1:39809
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: findNodeHandle@1:132698
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: attachNativeEventImpl@1:514521
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: __attach@1:515540
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: anonymous@1:544037
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: anonymous@1:545756
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: anonymous@1:549421
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: anonymous@1:549350
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: anonymous@1:545756
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: safelyAttachRef@1:193003
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: commitLayoutEffectOnFiber@1:194132
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: commitLayoutEffectOnFiber@1:194577
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: commitLayoutEffectOnFiber@1:194577
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: commitLayoutEffectOnFiber@1:193896
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: commitLayoutEffectOnFiber@1:193932
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: commitLayoutEffectOnFiber@1:194577
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: commitLayoutEffectOnFiber@1:194577
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: commitLayoutEffectOnFiber@1:194577
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: commitLayoutEffectOnFiber@1:194577
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: commitLayoutEffectOnFiber@1:194577
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: commitLayoutEffectOnFiber@1:194620
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: commitLayoutEffectOnFiber@1:194620
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: commitLayoutEffectOnFiber@1:194577
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: commitLayoutEffectOnFiber@1:194062
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: commitLayoutEffectOnFiber@1:194577
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: commitLayoutEffectOnFiber@1:194620
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: commitLayoutEffectOnFiber@1:194620
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: commitLayoutEffectOnFiber@1:194620
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: commitLayoutEffectOnFiber@1:194620
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: commitLayoutEffectOnFiber@1:194620
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: commitLayoutEffectOnFiber@1:194577
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: commitLayoutEffectOnFiber@1:194620
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: commitLayoutEffectOnFiber@1:194620
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: commitLayoutEffectOnFiber@1:194620
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: commitLayoutEffectOnFiber@1:194577
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: commitLayoutEffectOnFiber@1:194577
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: commitLayoutEffectOnFiber@1:194620
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: commitLayoutEffectOnFiber@1:194577
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: commitLayoutEffectOnFiber@1:194620
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: commitLayoutEffectOnFiber@1:194620
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: commitLayoutEffectOnFiber@1:194062
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: commitLayoutEffectOnFiber@1:194577
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: commitLayoutEffectOnFiber@1:194577
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: commitLayoutEffectOnFiber@1:194062
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: commitLayoutEffectOnFiber@1:194577
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: commitLayoutEffectOnFiber@1:194620
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: commitLayoutEffectOnFiber@1:194577
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: commitLayoutEffectOnFiber@1:194620
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: recursivelyTraverseLayoutEffects@1:196881
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: commitLayoutEffectOnFiber@1:194157
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: flushLayoutEffects@1:207378
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: commitRoot@1:206922
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: commitRootWhenReady@1:202631
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: performWorkOnRoot@1:202256
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: performWorkOnRootViaSchedulerTask@1:155501
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: 
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: 	at com.facebook.react.modules.core.ExceptionsManagerModule.reportException(ExceptionsManagerModule.kt:52)
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: 	at com.facebook.jni.NativeRunnable.run(Native Method)
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: 	at android.os.Handler.handleCallback(Handler.java:1051)
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:107)
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: 	at com.facebook.react.bridge.queue.MessageQueueThreadHandler.dispatchMessage(MessageQueueThreadHandler.kt:21)
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: 	at android.os.Looper.loopOnce(Looper.java:266)
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:361)
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: 	at com.facebook.react.bridge.queue.MessageQueueThreadImpl$Companion.startNewBackgroundThread$lambda$1(MessageQueueThreadImpl.kt:175)
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: 	at com.facebook.react.bridge.queue.MessageQueueThreadImpl$Companion.$r8$lambda$ldnZnqelhYFctGaUKkOKYj5rxo4(Unknown Source:0)
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: 	at com.facebook.react.bridge.queue.MessageQueueThreadImpl$Companion$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+02-28 23:16:50.058 16509 16551 E AndroidRuntime: 	at java.lang.Thread.run(Thread.java:1563)
+02-28 23:16:50.059 16509 16545 E ReactNativeJS: [Error: Incompatible React versions: The "react" and "react-native-renderer" packages must have the exact same version. Instead got:
+02-28 23:16:50.059 16509 16545 E ReactNativeJS:   - react:                  19.2.3
+02-28 23:16:50.059 16509 16545 E ReactNativeJS:   - react-native-renderer:  19.1.0
+02-28 23:16:50.059 16509 16545 E ReactNativeJS: Learn more: https://react.dev/warnings/version-mismatch]
+02-28 23:16:50.066 16509 16509 W unknown:BridgelessReact: ReactHost{0}.onHostPause(activity)
+02-28 23:16:50.066 16509 16509 W unknown:BridgelessReact: ReactContext.onHostPause()
+02-28 23:16:50.067 16509 16551 I Process : Sending signal. PID: 16509 SIG: 9
+02-28 23:16:50.118 26363 26363 V ImeFocusController: onWindowFocus: android.widget.ListView{1dd63d VFED.VC.. .F...... 0,0-721,322 #7f0b0419 app:id/main_layout aid=616} softInputMode=STATE_UNSPECIFIED|ADJUST_NOTHING
+02-28 23:16:50.120 26363 26363 I ImeTracker: com.android.launcher3:c35dc644: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+02-28 23:16:50.120 13553 13553 V InputMethod: bindInput(): binding=InputBinding{android.os.BinderProxy@7478a7 / uid 10111 / pid 26363} ic=RemoteInputConnection{idHash=#c419155}
+02-28 23:16:50.121 13553 13553 V InputMethod: startInput(): editor=android.view.inputmethod.EditorInfo@ef0f76a
+02-28 23:16:50.121 13553 13553 V InputMethodService: CALL: doFinishInput
+02-28 23:16:50.121 13553 13553 D InlineSuggestionSessionController: notifyOnFinishInput
+02-28 23:16:50.121 13553 13553 V InputMethodService: CALL: onFinishInput
+02-28 23:16:50.121 13553 13553 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2113 
+02-28 23:16:50.121 13553 13553 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 0, locked = false
+02-28 23:16:50.121 13553 13553 V InputMethodService: finishStylusHandwriting()
+02-28 23:16:50.121 13553 13553 D InlineSuggestionSessionController: notifyOnStartInput: com.android.launcher3, 0
+02-28 23:16:50.121 13553 13553 V InputMethodService: CALL: onStartInput
+02-28 23:16:50.121 13553 13553 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1384 onStartInput(EditorInfo{EditorInfo{packageName=com.android.launcher3, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+02-28 23:16:50.122 13553 13553 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 1, locked = false
+02-28 23:16:50.173 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha -0.000378, clamping
+02-28 23:16:50.173 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha 1.000378, clamping
+02-28 23:16:50.173 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha -0.000378, clamping
+02-28 23:16:50.181 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha -0.001890, clamping
+02-28 23:16:50.181 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha 1.001890, clamping
+02-28 23:16:50.181 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha -0.001890, clamping
+02-28 23:16:50.189 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha -0.003250, clamping
+02-28 23:16:50.189 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha 1.003250, clamping
+02-28 23:16:50.189 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha -0.003250, clamping
+02-28 23:16:50.198 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha -0.004196, clamping
+02-28 23:16:50.198 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha 1.004196, clamping
+02-28 23:16:50.198 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha -0.004196, clamping
+02-28 23:16:50.206 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha -0.004928, clamping
+02-28 23:16:50.206 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha 1.004928, clamping
+02-28 23:16:50.206 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha -0.004928, clamping
+02-28 23:16:50.214 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha -0.005530, clamping
+02-28 23:16:50.214 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha 1.005530, clamping
+02-28 23:16:50.214 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha -0.005530, clamping
+02-28 23:16:50.223 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha -0.005899, clamping
+02-28 23:16:50.223 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha 1.005899, clamping
+02-28 23:16:50.223 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha -0.005899, clamping
+02-28 23:16:50.231 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha -0.006135, clamping
+02-28 23:16:50.231 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha 1.006135, clamping
+02-28 23:16:50.231 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha -0.006135, clamping
+02-28 23:16:50.239 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha -0.006258, clamping
+02-28 23:16:50.239 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha 1.006258, clamping
+02-28 23:16:50.239 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha -0.006258, clamping
+02-28 23:16:50.247 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha -0.006284, clamping
+02-28 23:16:50.248 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha 1.006284, clamping
+02-28 23:16:50.248 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha -0.006284, clamping
+02-28 23:16:50.256 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha -0.006226, clamping
+02-28 23:16:50.256 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha 1.006226, clamping
+02-28 23:16:50.256 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha -0.006226, clamping
+02-28 23:16:50.264 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha -0.006106, clamping
+02-28 23:16:50.264 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha 1.006106, clamping
+02-28 23:16:50.264 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha -0.006106, clamping
+02-28 23:16:50.272 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha -0.005911, clamping
+02-28 23:16:50.273 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha 1.005911, clamping
+02-28 23:16:50.273 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha -0.005911, clamping
+02-28 23:16:50.281 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha -0.005697, clamping
+02-28 23:16:50.281 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha 1.005697, clamping
+02-28 23:16:50.281 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha -0.005697, clamping
+02-28 23:16:50.289 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha -0.005455, clamping
+02-28 23:16:50.289 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha 1.005455, clamping
+02-28 23:16:50.289 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha -0.005455, clamping
+02-28 23:16:50.297 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha -0.005157, clamping
+02-28 23:16:50.297 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha 1.005157, clamping
+02-28 23:16:50.298 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha -0.005157, clamping
+02-28 23:16:50.306 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha -0.004878, clamping
+02-28 23:16:50.306 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha 1.004877, clamping
+02-28 23:16:50.306 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha -0.004878, clamping
+02-28 23:16:50.314 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha -0.004591, clamping
+02-28 23:16:50.314 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha 1.004590, clamping
+02-28 23:16:50.314 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha -0.004591, clamping
+02-28 23:16:50.322 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha -0.004264, clamping
+02-28 23:16:50.322 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha 1.004264, clamping
+02-28 23:16:50.322 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha -0.004264, clamping
+02-28 23:16:50.331 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha -0.003975, clamping
+02-28 23:16:50.331 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha 1.003974, clamping
+02-28 23:16:50.331 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha -0.003975, clamping
+02-28 23:16:50.339 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha -0.003690, clamping
+02-28 23:16:50.339 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha 1.003690, clamping
+02-28 23:16:50.339 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha -0.003690, clamping
+02-28 23:16:50.347 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha -0.003378, clamping
+02-28 23:16:50.347 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha 1.003378, clamping
+02-28 23:16:50.347 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha -0.003378, clamping
+02-28 23:16:50.356 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha -0.003110, clamping
+02-28 23:16:50.356 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha 1.003110, clamping
+02-28 23:16:50.356 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha -0.003110, clamping
+02-28 23:16:50.364 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha -0.002853, clamping
+02-28 23:16:50.364 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha 1.002853, clamping
+02-28 23:16:50.364 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha -0.002853, clamping
+02-28 23:16:50.372 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha -0.002578, clamping
+02-28 23:16:50.372 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha 1.002578, clamping
+02-28 23:16:50.373 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha -0.002578, clamping
+02-28 23:16:50.381 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha -0.002347, clamping
+02-28 23:16:50.381 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha 1.002347, clamping
+02-28 23:16:50.381 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha -0.002347, clamping
+02-28 23:16:50.389 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha -0.002129, clamping
+02-28 23:16:50.389 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha 1.002129, clamping
+02-28 23:16:50.389 26363 26445 E SurfaceComposerClient: SurfaceComposerClient::Transaction::setAlpha: invalid alpha -0.002129, clamping
+02-28 23:16:50.441 26363 26363 V ImeFocusController: onWindowFocus: android.widget.ListView{1dd63d VFED.VC.. .F...... 0,0-721,322 #7f0b0419 app:id/main_layout aid=616} softInputMode=STATE_UNSPECIFIED|ADJUST_NOTHING
+02-28 23:16:50.442 26363 26363 I ImeTracker: com.android.launcher3:ed0d80b8: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+02-28 23:16:50.442 13553 13553 V InputMethod: startInput(): editor=android.view.inputmethod.EditorInfo@bd6edd1
+02-28 23:16:50.442 13553 13553 V InputMethodService: CALL: doFinishInput
+02-28 23:16:50.442 13553 13553 D InlineSuggestionSessionController: notifyOnFinishInput
+02-28 23:16:50.443 13553 13553 V InputMethodService: CALL: onFinishInput
+02-28 23:16:50.443 13553 13553 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2113 
+02-28 23:16:50.443 13553 13553 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 0, locked = false
+02-28 23:16:50.443 13553 13553 V InputMethodService: finishStylusHandwriting()
+02-28 23:16:50.443 13553 13553 D InlineSuggestionSessionController: notifyOnStartInput: com.android.launcher3, 0
+02-28 23:16:50.443 13553 13553 V InputMethodService: CALL: onStartInput
+02-28 23:16:50.443 13553 13553 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1384 onStartInput(EditorInfo{EditorInfo{packageName=com.android.launcher3, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+02-28 23:16:50.444 13553 13553 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 1, locked = false
+02-28 23:16:50.675 10521 10521 I QcrilOemhookMsgTunnel: [0]invokeOemRilRequestRaw: serial=104965 length=30
+02-28 23:16:50.678 10521 10563 I QtiOemHookAidl: oemHookRawResponse: serial no: 104965 error: 0length=1015
+02-28 23:16:51.203 26363 26877 D SQLiteQueryBuilder: SELECT * FROM widgets WHERE (pkgName='com.vivo.timerwidget')
+02-28 23:16:51.799 16532 16532 I bumu    : (REDACTED) SearchWidgetProvider#onUpdate with ids: %s
+02-28 23:16:51.799 16532 16596 I busj    : onUpdate
+02-28 23:16:51.802 16532 16532 I bumu    : (REDACTED) SearchWidgetProvider#onUpdate with ids: %s
+02-28 23:16:51.802 16532 16578 I busj    : onUpdateStarted
+02-28 23:16:51.803 16532 16578 I busj    : onUpdate
+02-28 23:16:51.804 16532 16585 I busj    : onUpdateStarted
+02-28 23:16:51.810 16532 16578 I bkau    : (REDACTED) Checked: %s
+02-28 23:16:51.812 16532 16578 I bkau    : (REDACTED) Checked: %s
+02-28 23:16:51.812 16532 16578 I bvcc    : (REDACTED) Started updating widget %d with width %d
+02-28 23:16:51.813 16532 16596 I bkau    : (REDACTED) Checked: %s
+02-28 23:16:51.814 16532 16596 I bkau    : (REDACTED) Checked: %s
+02-28 23:16:51.814 16532 16596 I bvcc    : (REDACTED) Started updating widget %d with width %d
+02-28 23:16:51.817 16532 16586 I drpv    : (REDACTED) shouldShowBlockingScreenForEntrypoint for %s
+02-28 23:16:51.818 16532 16586 I drpv    : (REDACTED) shouldShowBlockingScreenForEntrypoint for %s
+02-28 23:16:51.819 16532 16585 I drpv    : (REDACTED) shouldShowBlockingScreenForEntrypoint for %s
+02-28 23:16:51.819 16532 16586 I drpv    : (REDACTED) shouldShowBlockingScreenForEntrypoint for %s
+02-28 23:16:51.819 16532 16585 I drpv    : (REDACTED) shouldShowBlockingScreenForEntrypoint for %s
+02-28 23:16:51.820 16532 16585 I drpv    : (REDACTED) shouldShowBlockingScreenForEntrypoint for %s
+02-28 23:16:51.821 16532 16586 I bunt    : (REDACTED) Customizing widget with theme %s and shortcut %s
+02-28 23:16:51.822 16532 16585 I bunt    : (REDACTED) Customizing widget with theme %s and shortcut %s
+02-28 23:16:51.822 16532 16586 I drpv    : (REDACTED) shouldShowBlockingScreenForEntrypoint for %s
+02-28 23:16:51.823 16532 16586 I drpv    : (REDACTED) shouldShowBlockingScreenForEntrypoint for %s
+02-28 23:16:51.823 16532 16585 I drpv    : (REDACTED) shouldShowBlockingScreenForEntrypoint for %s
+02-28 23:16:51.824 16532 16586 I drpv    : (REDACTED) shouldShowBlockingScreenForEntrypoint for %s
+02-28 23:16:51.824 16532 16585 I drpv    : (REDACTED) shouldShowBlockingScreenForEntrypoint for %s
+02-28 23:16:51.825 16532 16586 I drpv    : (REDACTED) shouldShowBlockingScreenForEntrypoint for %s
+02-28 23:16:51.825 16532 16585 I drpv    : (REDACTED) shouldShowBlockingScreenForEntrypoint for %s
+02-28 23:16:51.825 16532 16586 I drpv    : (REDACTED) shouldShowBlockingScreenForEntrypoint for %s
+02-28 23:16:51.826 16532 16586 I drpv    : (REDACTED) shouldShowBlockingScreenForEntrypoint for %s
+02-28 23:16:51.827 16532 16585 I drpv    : (REDACTED) shouldShowBlockingScreenForEntrypoint for %s
+02-28 23:16:51.828 16532 16586 I bvcc    : (REDACTED) Finished updating widget %d
+02-28 23:16:51.828 16532 16586 I bvcc    : (REDACTED) Started updating widget %d with width %d
+02-28 23:16:51.831 16532 16585 I drpv    : (REDACTED) shouldShowBlockingScreenForEntrypoint for %s
+02-28 23:16:51.832 16532 16596 I drpv    : (REDACTED) shouldShowBlockingScreenForEntrypoint for %s
+02-28 23:16:51.832 16532 16585 I drpv    : (REDACTED) shouldShowBlockingScreenForEntrypoint for %s
+02-28 23:16:51.833 16532 16596 I drpv    : (REDACTED) shouldShowBlockingScreenForEntrypoint for %s
+02-28 23:16:51.833 16532 16596 I drpv    : (REDACTED) shouldShowBlockingScreenForEntrypoint for %s
+02-28 23:16:51.834 16532 16585 I bvcc    : (REDACTED) Finished updating widget %d
+02-28 23:16:51.834 16532 16585 I bvcc    : (REDACTED) Started updating widget %d with width %d
+02-28 23:16:51.837 16532 16585 I bunt    : (REDACTED) Customizing widget with theme %s and shortcut %s
+02-28 23:16:51.838 16532 16585 I drpv    : (REDACTED) shouldShowBlockingScreenForEntrypoint for %s
+02-28 23:16:51.839 16532 16585 I drpv    : (REDACTED) shouldShowBlockingScreenForEntrypoint for %s
+02-28 23:16:51.840 16532 16585 I drpv    : (REDACTED) shouldShowBlockingScreenForEntrypoint for %s
+02-28 23:16:51.840 30701 25403 D SQLiteQueryBuilder: SELECT account._id, account.account_name, account.storage_version, account.sync_status, account.account_state FROM account WHERE ((account_name=?))
+02-28 23:16:51.840 16532 16586 I drpv    : (REDACTED) shouldShowBlockingScreenForEntrypoint for %s
+02-28 23:16:51.841 30701 32367 D SQLiteQueryBuilder: SELECT account._id, account.account_name, account.storage_version, account.sync_status, account.account_state FROM account
+02-28 23:16:51.842 16532 16585 I drpv    : (REDACTED) shouldShowBlockingScreenForEntrypoint for %s
+02-28 23:16:51.842 16532 16586 I drpv    : (REDACTED) shouldShowBlockingScreenForEntrypoint for %s
+02-28 23:16:51.842 16532 16585 I drpv    : (REDACTED) shouldShowBlockingScreenForEntrypoint for %s
+02-28 23:16:51.843 30701 25403 D SQLiteQueryBuilder: SELECT reminders.recurrence_every, reminders.snoozed_time_millis, reminders.recurrence_end_minute, reminders.recurrence_start_second, reminders.server_assigned_id, reminders.link_id, reminders.location_fprint, reminders.recurrence_start_unspecified_future_time, reminders.monthly_pattern_week_day_number, reminders.experiment, reminders.recurrence_end_auto_renew, reminders.recurrence_end_auto_renew_until_unspecified_future_time, reminders.recurrence_end_hour, reminders.recurrence_end_auto_renew_until_minute, reminders.recurrence_end_auto_renew_until_absolute_time_ms, reminders.address_street_name, reminders.lng, reminders.recurrence_end_auto_renew_until_all_day, reminders.monthly_pattern_month_day, reminders.event_date_year, reminders.recurrence_end_auto_renew_until_hour, reminders.due_date_date_range, reminders.recurrence_end_month, reminders.due_date_millis, reminders.extensions, reminders.due_date_all_day, reminders.location_cell_id, reminders.address_locality, reminders.due_date_second, reminders.chain_id_cell_id, reminders.yearly_pattern_year_month, reminders.event_date_unspecified_future_time, reminders.address_name, reminders.snoozed, reminders.chain_id_fprint, reminders.archived, reminders.category_id, reminders.client_assigned_id, reminders.recurrence_end_period, reminders.event_date_day, reminders.chain_name, reminders.recurrence_end_auto_renew_until_month, reminders.due_date_day, reminders.location_query_type, reminders.recurrence_start_date_range, reminders.address_postal_code, reminders.display_address, reminders.yearly_pattern_monthly_pattern_week_day_number, reminders.yearly_pattern_monthly_pattern_week_day, reminders.location_type, reminders.recurrence_end_absolute_time_ms, reminders.created_time_millis, reminders.account_id, reminders.deleted, reminders.daily_pattern_all_day, reminders.recurrence_end_date_range, reminders.event_date_minute, reminders.recurrence_end_day, reminders.recurrence_start_period, reminders.due_date_unspecified_future_time, reminders.location_query, reminders.recurrence_start_absolute_time_ms, reminders.address_region, reminders.radius_meters, reminders.event_date_absolute_time_ms, reminders.daily_pattern_minute, reminders.lat, reminders.due_date_month, reminders.due_date_absolute_time_ms, reminders.recurrence_master, reminders.due_date_period, reminders.link_application, reminders.due_date_year, reminders.event_date_all_day, reminders.recurrence_end_year, reminders.recurrence_end_second, reminders.recurrence_end_auto_renew_until_year, reminders.event_date_hour, reminders.display_name, reminders.address_street_address, reminders.dirty_sync_bit, reminders.recurrence_end_num_occurrences, reminders.due_date_hour, reminders.recurrence_start_year, reminders.name, reminders.recurrence_end_auto_renew_until_second, reminders._id, reminders.monthly_pattern_week_day, reminders.daily_pattern_hour, reminders.recurrence_end_unspecified_future_time, reminders.pinned, reminders.recurrence_start_hour, reminders.recurrence_start_all_day, reminders.title, reminders.recurrence_end_auto_renew_until_day, reminders.assistance, reminders.weekly_pattern_weekday, reminders.archived_time_ms, reminders.daily_pattern_period, reminders.event_date_month, reminders.yearly_pattern_monthly_pattern_month_day, reminders.event_date_second, reminders.recurrence_id, reminders.place_types, reminders.task_list, reminders.recurrence_start_month, reminders.recurrence_frequency, reminders.client_assigned_thread_id, reminders.fired_time_millis, reminders.recurrence_exceptional, reminders.address_street_number, reminders.due_date_minute, reminders.location_alias_id, reminders.address_country, reminders.location_snoozed_until_ms, reminders.recurrence_start_day, reminders.recurrence_start_minute, reminders.event_date_date_range, reminders.recurrence_end_all_day, reminders.event_date_period, reminders.recurrence_end_auto_renew_until_date_range, reminders.recurrence_end_auto_renew_until_period, reminders.daily_pattern_second, reminders.reminder_type FROM reminders WHERE ((deleted=0 
+02-28 23:16:51.844 16532 16585 I drpv    : (REDACTED) shouldShowBlockingScreenForEntrypoint for %s
+02-28 23:16:51.844 16532 16586 I drpv    : (REDACTED) shouldShowBlockingScreenForEntrypoint for %s
+02-28 23:16:51.846 16532 16585 I bunt    : (REDACTED) Customizing widget with theme %s and shortcut %s
+02-28 23:16:51.847 16532 16585 I bvcc    : (REDACTED) Finished updating widget %d
+02-28 23:16:51.847 13978 14005 D SQLiteQueryBuilder: SELECT tree_entity._id, tree_entity.uuid, tree_entity.server_id, tree_entity.type, tree_entity.is_dirty, tree_entity.title, tree_entity.color_name, (SELECT value = 0 FROM setting WHERE tree_entity.account_id=setting.account_id AND setting.type=2), tree_entity.is_graveyard_closed, tree_entity.is_new_list_item_from_top, tree_entity.parent_id, tree_entity.order_in_parent, tree_entity.is_pinned, tree_entity.is_archived, tree_entity.is_trashed, (SELECT GROUP_CONCAT(imagesGroupConcatSourceTable.image_metadata_concat, ' / ') FROM (SELECT imagesGroupConcatBlobsTable._id || ' : ' || CASE WHEN imagesGroupConcatBlobsTable.thumbnail_finger_print IS NULL THEN '0' ELSE (REPLACE(REPLACE(imagesGroupConcatBlobsTable.thumbnail_finger_print,':','::'),'/','//')) END || ' : ' || CASE WHEN imagesGroupConcatBlobsTable.data1 IS NULL THEN '0' ELSE (REPLACE(REPLACE(imagesGroupConcatBlobsTable.data1,':','::'),'/','//')) END || ' : ' || CASE WHEN imagesGroupConcatBlobsTable.data2 IS NULL THEN '0' ELSE (REPLACE(REPLACE(imagesGroupConcatBlobsTable.data2,':','::'),'/','//')) END || ' : ' || CASE WHEN imagesGroupConcatBlobsTable.file_name IS NULL THEN '' ELSE (REPLACE(REPLACE(imagesGroupConcatBlobsTable.file_name,':','::'),'/','//')) END || ' : ' || CASE WHEN imagesGroupConcatBlobsTable.sync_status IS NULL THEN '0' ELSE (REPLACE(REPLACE(imagesGroupConcatBlobsTable.sync_status,':','::'),'/','//')) END || ' : ' || CASE WHEN imagesGroupConcatBlobsTable.local_fingerprint IS NOT NULL THEN 0 WHEN imagesGroupConcatBlobsTable.type=2 THEN 1 WHEN imagesGroupConcatBlobsTable.type=0 AND imagesGroupConcatBlobsTable.use_edited=1 THEN 1 ELSE 0 END AS image_metadata_concat  FROM (blob_node JOIN blob ON CASE use_edited WHEN 1 THEN edited_id = blob_id ELSE original_id = blob_id END) AS imagesGroupConcatBlobsTable WHERE imagesGroupConcatBlobsTable.tree_entity_id=tree_entity._id AND (imagesGroupConcatBlobsTable.type=0 OR imagesGroupConcatBlobsTable.type=2)  AND imagesGroupConcatBlobsTable.is_deleted=0 ORDER BY imagesGroupConcatBlobsTable.time_created DESC LIMIT 6) AS imagesGroupConcatSourceTable), (SELECT COUNT(*) FROM blob_node AS blobCountTable WHERE tree_entity._id=blobCountTable.tree_entity_id AND blobCountTable.is_deleted=0 AND blobCountTable.type=0), (SELECT COUNT(*) FROM blob_node AS blobCountTable WHERE tree_entity._id=blobCountTable.tree_entity_id AND blobCountTable.is_deleted=0 AND blobCountTable.type=1), (SELECT COUNT(*) FROM blob_node AS blobCountTable WHERE tree_entity._id=blobCountTable.tree_entity_id AND blobCountTable.is_deleted=0 AND blobCountTable.type=2), (SELECT GROUP_CONCAT(CASE WHEN groupConcatSourceTable.is_checked IS NULL THEN '0' ELSE (REPLACE(REPLACE(groupConcatSourceTable.is_checked,':','::'),'/','//')) END || ' : ' || CASE WHEN groupConcatSourceTable.text IS NULL THEN '' ELSE (REPLACE(REPLACE(groupConcatSourceTable.text,':','::'),'/','//')) END || ' : ' || CASE WHEN groupConcatSourceTable.uuid IS NULL THEN '' ELSE (REPLACE(REPLACE(groupConcatSourceTable.uuid,':','::'),'/','//')) END || ' : ' || CASE WHEN groupConcatSourceTable.super_list_item_uuid IS NULL THEN '' ELSE (REPLACE(REPLACE(groupConcatSourceTable.super_list_item_uuid,':','::'),'/','//')) END, ' / ') FROM (SELECT grpConcatListItemTable.is_checked, grpConcatListItemTable.text, grpConcatListItemTable.uuid, grpConcatListItemTable.super_list_item_uuid, CASE setting.value WHEN 0 THEN 0 ELSE grpConcatListItemTable.is_checked END AS first_order FROM list_item AS grpConcatListItemTable LEFT OUTER JOIN setting ON grpConcatListItemTable.account_id=setting.account_id AND setting.type=2 WHERE grpConcatListItemTable.list_parent_id=tree_entity._id AND grpConcatListItemTable.is_deleted=0 ORDER BY first_order ASC,grpConcatListItemTable.order_in_parent DESC,grpConcatListItemTable.time_last_updated DESC    ) AS groupConcatSourceTable), (SELECT COUNT(1) FROM list_item WHERE tree_entity._id=list_item.list_parent_id AND list_item.is_checked=1), tree_entity.account_id, tree_entity.version, tree_entity.is_owner, tree_entity.has_read, (SELECT COUNT(1) FROM sha
+02-28 23:16:51.850 16532 16596 I drpv    : (REDACTED) shouldShowBlockingScreenForEntrypoint for %s
+02-28 23:16:51.851 16532 16596 I drpv    : (REDACTED) shouldShowBlockingScreenForEntrypoint for %s
+02-28 23:16:51.851 16532 16585 I busj    : onUpdateCompleted
+02-28 23:16:51.852 16532 16596 I drpv    : (REDACTED) shouldShowBlockingScreenForEntrypoint for %s
+02-28 23:16:51.857 16532 16596 I drpv    : (REDACTED) shouldShowBlockingScreenForEntrypoint for %s
+02-28 23:16:51.858 16532 16596 I drpv    : (REDACTED) shouldShowBlockingScreenForEntrypoint for %s
+02-28 23:16:51.858 16532 16596 I drpv    : (REDACTED) shouldShowBlockingScreenForEntrypoint for %s
+02-28 23:16:51.860 16532 16596 I bvcc    : (REDACTED) Finished updating widget %d
+02-28 23:16:51.861 16532 16596 I busj    : onUpdateCompleted
+02-28 23:16:51.867 30701 25403 D SQLiteQueryBuilder: SELECT account._id, account.account_name, account.storage_version, account.sync_status, account.account_state FROM account WHERE ((account_name=?))
+02-28 23:16:51.867 30701 25403 D SQLiteQueryBuilder: SELECT reminders.recurrence_every, reminders.snoozed_time_millis, reminders.recurrence_end_minute, reminders.recurrence_start_second, reminders.server_assigned_id, reminders.link_id, reminders.location_fprint, reminders.recurrence_start_unspecified_future_time, reminders.monthly_pattern_week_day_number, reminders.experiment, reminders.recurrence_end_auto_renew, reminders.recurrence_end_auto_renew_until_unspecified_future_time, reminders.recurrence_end_hour, reminders.recurrence_end_auto_renew_until_minute, reminders.recurrence_end_auto_renew_until_absolute_time_ms, reminders.address_street_name, reminders.lng, reminders.recurrence_end_auto_renew_until_all_day, reminders.monthly_pattern_month_day, reminders.event_date_year, reminders.recurrence_end_auto_renew_until_hour, reminders.due_date_date_range, reminders.recurrence_end_month, reminders.due_date_millis, reminders.extensions, reminders.due_date_all_day, reminders.location_cell_id, reminders.address_locality, reminders.due_date_second, reminders.chain_id_cell_id, reminders.yearly_pattern_year_month, reminders.event_date_unspecified_future_time, reminders.address_name, reminders.snoozed, reminders.chain_id_fprint, reminders.archived, reminders.category_id, reminders.client_assigned_id, reminders.recurrence_end_period, reminders.event_date_day, reminders.chain_name, reminders.recurrence_end_auto_renew_until_month, reminders.due_date_day, reminders.location_query_type, reminders.recurrence_start_date_range, reminders.address_postal_code, reminders.display_address, reminders.yearly_pattern_monthly_pattern_week_day_number, reminders.yearly_pattern_monthly_pattern_week_day, reminders.location_type, reminders.recurrence_end_absolute_time_ms, reminders.created_time_millis, reminders.account_id, reminders.deleted, reminders.daily_pattern_all_day, reminders.recurrence_end_date_range, reminders.event_date_minute, reminders.recurrence_end_day, reminders.recurrence_start_period, reminders.due_date_unspecified_future_time, reminders.location_query, reminders.recurrence_start_absolute_time_ms, reminders.address_region, reminders.radius_meters, reminders.event_date_absolute_time_ms, reminders.daily_pattern_minute, reminders.lat, reminders.due_date_month, reminders.due_date_absolute_time_ms, reminders.recurrence_master, reminders.due_date_period, reminders.link_application, reminders.due_date_year, reminders.event_date_all_day, reminders.recurrence_end_year, reminders.recurrence_end_second, reminders.recurrence_end_auto_renew_until_year, reminders.event_date_hour, reminders.display_name, reminders.address_street_address, reminders.dirty_sync_bit, reminders.recurrence_end_num_occurrences, reminders.due_date_hour, reminders.recurrence_start_year, reminders.name, reminders.recurrence_end_auto_renew_until_second, reminders._id, reminders.monthly_pattern_week_day, reminders.daily_pattern_hour, reminders.recurrence_end_unspecified_future_time, reminders.pinned, reminders.recurrence_start_hour, reminders.recurrence_start_all_day, reminders.title, reminders.recurrence_end_auto_renew_until_day, reminders.assistance, reminders.weekly_pattern_weekday, reminders.archived_time_ms, reminders.daily_pattern_period, reminders.event_date_month, reminders.yearly_pattern_monthly_pattern_month_day, reminders.event_date_second, reminders.recurrence_id, reminders.place_types, reminders.task_list, reminders.recurrence_start_month, reminders.recurrence_frequency, reminders.client_assigned_thread_id, reminders.fired_time_millis, reminders.recurrence_exceptional, reminders.address_street_number, reminders.due_date_minute, reminders.location_alias_id, reminders.address_country, reminders.location_snoozed_until_ms, reminders.recurrence_start_day, reminders.recurrence_start_minute, reminders.event_date_date_range, reminders.recurrence_end_all_day, reminders.event_date_period, reminders.recurrence_end_auto_renew_until_date_range, reminders.recurrence_end_auto_renew_until_period, reminders.daily_pattern_second, reminders.reminder_type FROM reminders WHERE ((deleted=0 
+02-28 23:16:51.876 13978 16622 D SQLiteQueryBuilder: SELECT tree_entity._id, tree_entity.uuid, tree_entity.server_id, tree_entity.type, tree_entity.is_dirty, tree_entity.title, tree_entity.color_name, (SELECT value = 0 FROM setting WHERE tree_entity.account_id=setting.account_id AND setting.type=2), tree_entity.is_graveyard_closed, tree_entity.is_new_list_item_from_top, tree_entity.parent_id, tree_entity.order_in_parent, tree_entity.is_pinned, tree_entity.is_archived, tree_entity.is_trashed, (SELECT GROUP_CONCAT(imagesGroupConcatSourceTable.image_metadata_concat, ' / ') FROM (SELECT imagesGroupConcatBlobsTable._id || ' : ' || CASE WHEN imagesGroupConcatBlobsTable.thumbnail_finger_print IS NULL THEN '0' ELSE (REPLACE(REPLACE(imagesGroupConcatBlobsTable.thumbnail_finger_print,':','::'),'/','//')) END || ' : ' || CASE WHEN imagesGroupConcatBlobsTable.data1 IS NULL THEN '0' ELSE (REPLACE(REPLACE(imagesGroupConcatBlobsTable.data1,':','::'),'/','//')) END || ' : ' || CASE WHEN imagesGroupConcatBlobsTable.data2 IS NULL THEN '0' ELSE (REPLACE(REPLACE(imagesGroupConcatBlobsTable.data2,':','::'),'/','//')) END || ' : ' || CASE WHEN imagesGroupConcatBlobsTable.file_name IS NULL THEN '' ELSE (REPLACE(REPLACE(imagesGroupConcatBlobsTable.file_name,':','::'),'/','//')) END || ' : ' || CASE WHEN imagesGroupConcatBlobsTable.sync_status IS NULL THEN '0' ELSE (REPLACE(REPLACE(imagesGroupConcatBlobsTable.sync_status,':','::'),'/','//')) END || ' : ' || CASE WHEN imagesGroupConcatBlobsTable.local_fingerprint IS NOT NULL THEN 0 WHEN imagesGroupConcatBlobsTable.type=2 THEN 1 WHEN imagesGroupConcatBlobsTable.type=0 AND imagesGroupConcatBlobsTable.use_edited=1 THEN 1 ELSE 0 END AS image_metadata_concat  FROM (blob_node JOIN blob ON CASE use_edited WHEN 1 THEN edited_id = blob_id ELSE original_id = blob_id END) AS imagesGroupConcatBlobsTable WHERE imagesGroupConcatBlobsTable.tree_entity_id=tree_entity._id AND (imagesGroupConcatBlobsTable.type=0 OR imagesGroupConcatBlobsTable.type=2)  AND imagesGroupConcatBlobsTable.is_deleted=0 ORDER BY imagesGroupConcatBlobsTable.time_created DESC LIMIT 6) AS imagesGroupConcatSourceTable), (SELECT COUNT(*) FROM blob_node AS blobCountTable WHERE tree_entity._id=blobCountTable.tree_entity_id AND blobCountTable.is_deleted=0 AND blobCountTable.type=0), (SELECT COUNT(*) FROM blob_node AS blobCountTable WHERE tree_entity._id=blobCountTable.tree_entity_id AND blobCountTable.is_deleted=0 AND blobCountTable.type=1), (SELECT COUNT(*) FROM blob_node AS blobCountTable WHERE tree_entity._id=blobCountTable.tree_entity_id AND blobCountTable.is_deleted=0 AND blobCountTable.type=2), (SELECT GROUP_CONCAT(CASE WHEN groupConcatSourceTable.is_checked IS NULL THEN '0' ELSE (REPLACE(REPLACE(groupConcatSourceTable.is_checked,':','::'),'/','//')) END || ' : ' || CASE WHEN groupConcatSourceTable.text IS NULL THEN '' ELSE (REPLACE(REPLACE(groupConcatSourceTable.text,':','::'),'/','//')) END || ' : ' || CASE WHEN groupConcatSourceTable.uuid IS NULL THEN '' ELSE (REPLACE(REPLACE(groupConcatSourceTable.uuid,':','::'),'/','//')) END || ' : ' || CASE WHEN groupConcatSourceTable.super_list_item_uuid IS NULL THEN '' ELSE (REPLACE(REPLACE(groupConcatSourceTable.super_list_item_uuid,':','::'),'/','//')) END, ' / ') FROM (SELECT grpConcatListItemTable.is_checked, grpConcatListItemTable.text, grpConcatListItemTable.uuid, grpConcatListItemTable.super_list_item_uuid, CASE setting.value WHEN 0 THEN 0 ELSE grpConcatListItemTable.is_checked END AS first_order FROM list_item AS grpConcatListItemTable LEFT OUTER JOIN setting ON grpConcatListItemTable.account_id=setting.account_id AND setting.type=2 WHERE grpConcatListItemTable.list_parent_id=tree_entity._id AND grpConcatListItemTable.is_deleted=0 ORDER BY first_order ASC,grpConcatListItemTable.order_in_parent DESC,grpConcatListItemTable.time_last_updated DESC    ) AS groupConcatSourceTable), (SELECT COUNT(1) FROM list_item WHERE tree_entity._id=list_item.list_parent_id AND list_item.is_checked=1), tree_entity.account_id, tree_entity.version, tree_entity.is_owner, tree_entity.has_read, (SELECT COUNT(1) FROM sha
+02-28 23:16:51.879 13978 16622 D SQLiteQueryBuilder: SELECT setting._id, setting.account_id, setting.type, setting.value, setting.text_value, setting.applicable_platforms, setting.is_dirty FROM setting WHERE ((account_id=15))
+02-28 23:16:51.881 13978 16622 D SQLiteQueryBuilder: SELECT pending_queue_bundles.encoding, pending_queue_bundles.request_id, pending_queue_bundles.session_id, pending_queue_bundles_chunks.commands_chunk FROM pending_queue_bundles_chunks LEFT OUTER JOIN pending_queue_bundles ON pending_queue_bundles_chunks.tree_entity_id=pending_queue_bundles.tree_entity_id AND pending_queue_bundles_chunks.request_id=pending_queue_bundles.request_id WHERE (pending_queue_bundles.tree_entity_id=(SELECT _id FROM tree_entity WHERE account_id=? AND uuid=?) AND pending_queue_bundles.request_id>= ?) ORDER BY pending_queue_bundles_chunks.request_id ASC, pending_queue_bundles_chunks.chunk_index ASC 
+02-28 23:16:51.890 30701 25403 D SQLiteQueryBuilder: SELECT account._id, account.account_name, account.storage_version, account.sync_status, account.account_state FROM account WHERE ((account_name=?))
+02-28 23:16:51.891 30701 25403 D SQLiteQueryBuilder: SELECT reminders.recurrence_every, reminders.snoozed_time_millis, reminders.recurrence_end_minute, reminders.recurrence_start_second, reminders.server_assigned_id, reminders.link_id, reminders.location_fprint, reminders.recurrence_start_unspecified_future_time, reminders.monthly_pattern_week_day_number, reminders.experiment, reminders.recurrence_end_auto_renew, reminders.recurrence_end_auto_renew_until_unspecified_future_time, reminders.recurrence_end_hour, reminders.recurrence_end_auto_renew_until_minute, reminders.recurrence_end_auto_renew_until_absolute_time_ms, reminders.address_street_name, reminders.lng, reminders.recurrence_end_auto_renew_until_all_day, reminders.monthly_pattern_month_day, reminders.event_date_year, reminders.recurrence_end_auto_renew_until_hour, reminders.due_date_date_range, reminders.recurrence_end_month, reminders.due_date_millis, reminders.extensions, reminders.due_date_all_day, reminders.location_cell_id, reminders.address_locality, reminders.due_date_second, reminders.chain_id_cell_id, reminders.yearly_pattern_year_month, reminders.event_date_unspecified_future_time, reminders.address_name, reminders.snoozed, reminders.chain_id_fprint, reminders.archived, reminders.category_id, reminders.client_assigned_id, reminders.recurrence_end_period, reminders.event_date_day, reminders.chain_name, reminders.recurrence_end_auto_renew_until_month, reminders.due_date_day, reminders.location_query_type, reminders.recurrence_start_date_range, reminders.address_postal_code, reminders.display_address, reminders.yearly_pattern_monthly_pattern_week_day_number, reminders.yearly_pattern_monthly_pattern_week_day, reminders.location_type, reminders.recurrence_end_absolute_time_ms, reminders.created_time_millis, reminders.account_id, reminders.deleted, reminders.daily_pattern_all_day, reminders.recurrence_end_date_range, reminders.event_date_minute, reminders.recurrence_end_day, reminders.recurrence_start_period, reminders.due_date_unspecified_future_time, reminders.location_query, reminders.recurrence_start_absolute_time_ms, reminders.address_region, reminders.radius_meters, reminders.event_date_absolute_time_ms, reminders.daily_pattern_minute, reminders.lat, reminders.due_date_month, reminders.due_date_absolute_time_ms, reminders.recurrence_master, reminders.due_date_period, reminders.link_application, reminders.due_date_year, reminders.event_date_all_day, reminders.recurrence_end_year, reminders.recurrence_end_second, reminders.recurrence_end_auto_renew_until_year, reminders.event_date_hour, reminders.display_name, reminders.address_street_address, reminders.dirty_sync_bit, reminders.recurrence_end_num_occurrences, reminders.due_date_hour, reminders.recurrence_start_year, reminders.name, reminders.recurrence_end_auto_renew_until_second, reminders._id, reminders.monthly_pattern_week_day, reminders.daily_pattern_hour, reminders.recurrence_end_unspecified_future_time, reminders.pinned, reminders.recurrence_start_hour, reminders.recurrence_start_all_day, reminders.title, reminders.recurrence_end_auto_renew_until_day, reminders.assistance, reminders.weekly_pattern_weekday, reminders.archived_time_ms, reminders.daily_pattern_period, reminders.event_date_month, reminders.yearly_pattern_monthly_pattern_month_day, reminders.event_date_second, reminders.recurrence_id, reminders.place_types, reminders.task_list, reminders.recurrence_start_month, reminders.recurrence_frequency, reminders.client_assigned_thread_id, reminders.fired_time_millis, reminders.recurrence_exceptional, reminders.address_street_number, reminders.due_date_minute, reminders.location_alias_id, reminders.address_country, reminders.location_snoozed_until_ms, reminders.recurrence_start_day, reminders.recurrence_start_minute, reminders.event_date_date_range, reminders.recurrence_end_all_day, reminders.event_date_period, reminders.recurrence_end_auto_renew_until_date_range, reminders.recurrence_end_auto_renew_until_period, reminders.daily_pattern_second, reminders.reminder_type FROM reminders WHERE ((deleted=0 
+02-28 23:16:51.897 13978 14810 D SQLiteQueryBuilder: SELECT tree_entity._id, tree_entity.uuid, tree_entity.server_id, tree_entity.type, tree_entity.is_dirty, tree_entity.title, tree_entity.color_name, (SELECT value = 0 FROM setting WHERE tree_entity.account_id=setting.account_id AND setting.type=2), tree_entity.is_graveyard_closed, tree_entity.is_new_list_item_from_top, tree_entity.parent_id, tree_entity.order_in_parent, tree_entity.is_pinned, tree_entity.is_archived, tree_entity.is_trashed, (SELECT GROUP_CONCAT(imagesGroupConcatSourceTable.image_metadata_concat, ' / ') FROM (SELECT imagesGroupConcatBlobsTable._id || ' : ' || CASE WHEN imagesGroupConcatBlobsTable.thumbnail_finger_print IS NULL THEN '0' ELSE (REPLACE(REPLACE(imagesGroupConcatBlobsTable.thumbnail_finger_print,':','::'),'/','//')) END || ' : ' || CASE WHEN imagesGroupConcatBlobsTable.data1 IS NULL THEN '0' ELSE (REPLACE(REPLACE(imagesGroupConcatBlobsTable.data1,':','::'),'/','//')) END || ' : ' || CASE WHEN imagesGroupConcatBlobsTable.data2 IS NULL THEN '0' ELSE (REPLACE(REPLACE(imagesGroupConcatBlobsTable.data2,':','::'),'/','//')) END || ' : ' || CASE WHEN imagesGroupConcatBlobsTable.file_name IS NULL THEN '' ELSE (REPLACE(REPLACE(imagesGroupConcatBlobsTable.file_name,':','::'),'/','//')) END || ' : ' || CASE WHEN imagesGroupConcatBlobsTable.sync_status IS NULL THEN '0' ELSE (REPLACE(REPLACE(imagesGroupConcatBlobsTable.sync_status,':','::'),'/','//')) END || ' : ' || CASE WHEN imagesGroupConcatBlobsTable.local_fingerprint IS NOT NULL THEN 0 WHEN imagesGroupConcatBlobsTable.type=2 THEN 1 WHEN imagesGroupConcatBlobsTable.type=0 AND imagesGroupConcatBlobsTable.use_edited=1 THEN 1 ELSE 0 END AS image_metadata_concat  FROM (blob_node JOIN blob ON CASE use_edited WHEN 1 THEN edited_id = blob_id ELSE original_id = blob_id END) AS imagesGroupConcatBlobsTable WHERE imagesGroupConcatBlobsTable.tree_entity_id=tree_entity._id AND (imagesGroupConcatBlobsTable.type=0 OR imagesGroupConcatBlobsTable.type=2)  AND imagesGroupConcatBlobsTable.is_deleted=0 ORDER BY imagesGroupConcatBlobsTable.time_created DESC LIMIT 6) AS imagesGroupConcatSourceTable), (SELECT COUNT(*) FROM blob_node AS blobCountTable WHERE tree_entity._id=blobCountTable.tree_entity_id AND blobCountTable.is_deleted=0 AND blobCountTable.type=0), (SELECT COUNT(*) FROM blob_node AS blobCountTable WHERE tree_entity._id=blobCountTable.tree_entity_id AND blobCountTable.is_deleted=0 AND blobCountTable.type=1), (SELECT COUNT(*) FROM blob_node AS blobCountTable WHERE tree_entity._id=blobCountTable.tree_entity_id AND blobCountTable.is_deleted=0 AND blobCountTable.type=2), (SELECT GROUP_CONCAT(CASE WHEN groupConcatSourceTable.is_checked IS NULL THEN '0' ELSE (REPLACE(REPLACE(groupConcatSourceTable.is_checked,':','::'),'/','//')) END || ' : ' || CASE WHEN groupConcatSourceTable.text IS NULL THEN '' ELSE (REPLACE(REPLACE(groupConcatSourceTable.text,':','::'),'/','//')) END || ' : ' || CASE WHEN groupConcatSourceTable.uuid IS NULL THEN '' ELSE (REPLACE(REPLACE(groupConcatSourceTable.uuid,':','::'),'/','//')) END || ' : ' || CASE WHEN groupConcatSourceTable.super_list_item_uuid IS NULL THEN '' ELSE (REPLACE(REPLACE(groupConcatSourceTable.super_list_item_uuid,':','::'),'/','//')) END, ' / ') FROM (SELECT grpConcatListItemTable.is_checked, grpConcatListItemTable.text, grpConcatListItemTable.uuid, grpConcatListItemTable.super_list_item_uuid, CASE setting.value WHEN 0 THEN 0 ELSE grpConcatListItemTable.is_checked END AS first_order FROM list_item AS grpConcatListItemTable LEFT OUTER JOIN setting ON grpConcatListItemTable.account_id=setting.account_id AND setting.type=2 WHERE grpConcatListItemTable.list_parent_id=tree_entity._id AND grpConcatListItemTable.is_deleted=0 ORDER BY first_order ASC,grpConcatListItemTable.order_in_parent DESC,grpConcatListItemTable.time_last_updated DESC    ) AS groupConcatSourceTable), (SELECT COUNT(1) FROM list_item WHERE tree_entity._id=list_item.list_parent_id AND list_item.is_checked=1), tree_entity.account_id, tree_entity.version, tree_entity.is_owner, tree_entity.has_read, (SELECT COUNT(1) FROM sha
+02-28 23:16:51.899 13978 14810 D SQLiteQueryBuilder: SELECT setting._id, setting.account_id, setting.type, setting.value, setting.text_value, setting.applicable_platforms, setting.is_dirty FROM setting WHERE ((account_id=15))
+02-28 23:16:51.901 13978 14810 D SQLiteQueryBuilder: SELECT pending_queue_bundles.encoding, pending_queue_bundles.request_id, pending_queue_bundles.session_id, pending_queue_bundles_chunks.commands_chunk FROM pending_queue_bundles_chunks LEFT OUTER JOIN pending_queue_bundles ON pending_queue_bundles_chunks.tree_entity_id=pending_queue_bundles.tree_entity_id AND pending_queue_bundles_chunks.request_id=pending_queue_bundles.request_id WHERE (pending_queue_bundles.tree_entity_id=(SELECT _id FROM tree_entity WHERE account_id=? AND uuid=?) AND pending_queue_bundles.request_id>= ?) ORDER BY pending_queue_bundles_chunks.request_id ASC, pending_queue_bundles_chunks.chunk_index ASC 
