@@ -109,21 +109,21 @@ export default function ItineraryScreen() {
   };
 
   const handleOpenRoute = () => {
-    if (places.length < 2) {
-      Alert.alert('Not enough places', 'You need at least 2 places to create a route.');
+    if (places.length === 0) {
+      Alert.alert('No places', 'Add at least 1 place to create a route.');
       return;
     }
 
-    const origin = encodeURIComponent(places[0].name);
     const destination = encodeURIComponent(places[places.length - 1].name);
     
     let waypoints = '';
-    if (places.length > 2) {
-      const waypointsArray = places.slice(1, places.length - 1).map(p => p.name);
+    if (places.length > 1) {
+      const waypointsArray = places.slice(0, places.length - 1).map(p => p.name);
       waypoints = `&waypoints=${encodeURIComponent(waypointsArray.join('|'))}`;
     }
 
-    const mapUrl = `https://www.google.com/maps/dir/?api=1&origin=${origin}&destination=${destination}${waypoints}`;
+    // Omitting origin defaults to the user's current GPS location in Google Maps
+    const mapUrl = `https://www.google.com/maps/dir/?api=1&destination=${destination}${waypoints}`;
     
     Linking.openURL(mapUrl).catch(err => console.error("Couldn't open maps", err));
   };
@@ -196,7 +196,7 @@ export default function ItineraryScreen() {
         </TouchableOpacity>
       </View>
 
-      {places.length >= 2 && (
+      {places.length >= 1 && (
         <TouchableOpacity style={styles.routeButton} onPress={handleOpenRoute}>
           <Feather name="map" size={18} color="#FFFFFF" style={styles.routeIcon} />
           <Text style={styles.routeButtonText}>Create Route in Google Maps</Text>
