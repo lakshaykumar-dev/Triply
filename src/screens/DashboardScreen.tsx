@@ -30,7 +30,7 @@ export default function DashboardScreen() {
         return {
           date: new Date(date),
           style: { backgroundColor: '#E0F2FE', borderRadius: 20 },
-          textStyle: { fontWeight: 'bold', color: '#0369A1' }
+          textStyle: { fontWeight: 'bold' as const, color: '#0369A1' }
         };
       });
   }, [itinerary]);
@@ -68,15 +68,15 @@ export default function DashboardScreen() {
           textStyle={{
             fontFamily: 'System',
             color: '#334155',
-            fontWeight: '500'
+            fontWeight: '500' as const
           }}
           monthTitleStyle={{
-            fontWeight: 'bold',
+            fontWeight: 'bold' as const,
             fontSize: 22,
             color: '#0F172A'
           }}
           yearTitleStyle={{
-            fontWeight: 'bold',
+            fontWeight: 'bold' as const,
             fontSize: 22,
             color: '#0F172A'
           }}
@@ -92,7 +92,7 @@ export default function DashboardScreen() {
             return {
               textStyle: {
                 color: '#64748B',
-                fontWeight: '600',
+                fontWeight: '600' as const,
               }
             };
           }}

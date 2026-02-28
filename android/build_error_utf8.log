@@ -18,6 +18,7 @@
 > Task :gradle-plugin:react-native-gradle-plugin:processResources UP-TO-DATE
 > Task :gradle-plugin:react-native-gradle-plugin:classes UP-TO-DATE
 > Task :gradle-plugin:react-native-gradle-plugin:jar UP-TO-DATE
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
 > Task :app:generateAutolinkingNewArchitectureFiles UP-TO-DATE
 > Task :app:generateAutolinkingPackageList UP-TO-DATE
 > Task :app:generateCodegenSchemaFromJavaScript SKIPPED
@@ -56,375 +57,265 @@
 > Task :react-native-worklets-core:prepareHeaders UP-TO-DATE
 > Task :react-native-worklets-core:preBuild UP-TO-DATE
 > Task :app:preBuild
-> Task :app:preDebugBuild
-> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
-> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
-> Task :app:generateDebugBuildConfig UP-TO-DATE
-> Task :react-native-gesture-handler:preDebugBuild UP-TO-DATE
-> Task :react-native-gesture-handler:writeDebugAarMetadata UP-TO-DATE
-> Task :react-native-get-random-values:preDebugBuild UP-TO-DATE
-> Task :react-native-get-random-values:writeDebugAarMetadata UP-TO-DATE
-> Task :react-native-reanimated:preDebugBuild
-> Task :react-native-reanimated:writeDebugAarMetadata UP-TO-DATE
-> Task :react-native-safe-area-context:preDebugBuild UP-TO-DATE
-> Task :react-native-safe-area-context:writeDebugAarMetadata UP-TO-DATE
-> Task :react-native-screens:preDebugBuild UP-TO-DATE
-> Task :react-native-screens:writeDebugAarMetadata UP-TO-DATE
-> Task :react-native-vector-icons:preDebugBuild UP-TO-DATE
-> Task :react-native-vector-icons:writeDebugAarMetadata UP-TO-DATE
-> Task :react-native-worklets:preDebugBuild
-> Task :react-native-worklets:writeDebugAarMetadata UP-TO-DATE
-> Task :react-native-worklets-core:preDebugBuild UP-TO-DATE
-> Task :react-native-worklets-core:writeDebugAarMetadata UP-TO-DATE
-> Task :app:checkDebugAarMetadata UP-TO-DATE
-> Task :app:generateDebugResValues UP-TO-DATE
-> Task :react-native-gesture-handler:generateDebugResValues UP-TO-DATE
-> Task :react-native-gesture-handler:generateDebugResources UP-TO-DATE
-> Task :react-native-gesture-handler:packageDebugResources UP-TO-DATE
-> Task :react-native-get-random-values:generateDebugResValues UP-TO-DATE
-> Task :react-native-get-random-values:generateDebugResources UP-TO-DATE
-> Task :react-native-get-random-values:packageDebugResources UP-TO-DATE
-> Task :react-native-reanimated:generateDebugResValues UP-TO-DATE
-> Task :react-native-reanimated:generateDebugResources UP-TO-DATE
-> Task :react-native-reanimated:packageDebugResources UP-TO-DATE
-> Task :react-native-safe-area-context:generateDebugResValues UP-TO-DATE
-> Task :react-native-safe-area-context:generateDebugResources UP-TO-DATE
-> Task :react-native-safe-area-context:packageDebugResources UP-TO-DATE
-> Task :react-native-screens:generateDebugResValues UP-TO-DATE
-> Task :react-native-screens:generateDebugResources UP-TO-DATE
-> Task :react-native-screens:packageDebugResources UP-TO-DATE
-> Task :react-native-vector-icons:generateDebugResValues UP-TO-DATE
-> Task :react-native-vector-icons:generateDebugResources UP-TO-DATE
-> Task :react-native-vector-icons:packageDebugResources UP-TO-DATE
-> Task :react-native-worklets:generateDebugResValues UP-TO-DATE
-> Task :react-native-worklets:generateDebugResources UP-TO-DATE
-> Task :react-native-worklets:packageDebugResources UP-TO-DATE
-> Task :react-native-worklets-core:generateDebugResValues UP-TO-DATE
-> Task :react-native-worklets-core:generateDebugResources UP-TO-DATE
-> Task :react-native-worklets-core:packageDebugResources UP-TO-DATE
-> Task :app:mapDebugSourceSetPaths UP-TO-DATE
-> Task :app:generateDebugResources UP-TO-DATE
-> Task :app:mergeDebugResources UP-TO-DATE
-> Task :app:packageDebugResources UP-TO-DATE
-> Task :app:parseDebugLocalResources UP-TO-DATE
-> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
-> Task :app:extractDeepLinksDebug UP-TO-DATE
-> Task :react-native-gesture-handler:extractDeepLinksDebug UP-TO-DATE
-> Task :react-native-gesture-handler:processDebugManifest UP-TO-DATE
-> Task :react-native-get-random-values:extractDeepLinksDebug UP-TO-DATE
-> Task :react-native-get-random-values:processDebugManifest UP-TO-DATE
-> Task :react-native-reanimated:extractDeepLinksDebug UP-TO-DATE
-> Task :react-native-reanimated:processDebugManifest UP-TO-DATE
-> Task :react-native-safe-area-context:extractDeepLinksDebug UP-TO-DATE
-> Task :react-native-safe-area-context:processDebugManifest UP-TO-DATE
-> Task :react-native-screens:extractDeepLinksDebug UP-TO-DATE
-> Task :react-native-screens:processDebugManifest UP-TO-DATE
-> Task :react-native-vector-icons:extractDeepLinksDebug UP-TO-DATE
-> Task :react-native-vector-icons:processDebugManifest UP-TO-DATE
-> Task :react-native-worklets:extractDeepLinksDebug UP-TO-DATE
-> Task :react-native-worklets:processDebugManifest UP-TO-DATE
-> Task :react-native-worklets-core:extractDeepLinksDebug UP-TO-DATE
-> Task :react-native-worklets-core:processDebugManifest UP-TO-DATE
-> Task :app:processDebugMainManifest UP-TO-DATE
-> Task :app:processDebugManifest UP-TO-DATE
-> Task :app:processDebugManifestForPackage UP-TO-DATE
-> Task :react-native-gesture-handler:compileDebugLibraryResources UP-TO-DATE
-> Task :react-native-gesture-handler:parseDebugLocalResources UP-TO-DATE
-> Task :react-native-gesture-handler:generateDebugRFile UP-TO-DATE
-> Task :react-native-get-random-values:compileDebugLibraryResources UP-TO-DATE
-> Task :react-native-get-random-values:parseDebugLocalResources UP-TO-DATE
-> Task :react-native-get-random-values:generateDebugRFile UP-TO-DATE
-> Task :react-native-reanimated:compileDebugLibraryResources UP-TO-DATE
-> Task :react-native-reanimated:parseDebugLocalResources UP-TO-DATE
-> Task :react-native-reanimated:generateDebugRFile UP-TO-DATE
-> Task :react-native-safe-area-context:compileDebugLibraryResources UP-TO-DATE
-> Task :react-native-safe-area-context:parseDebugLocalResources UP-TO-DATE
-> Task :react-native-safe-area-context:generateDebugRFile UP-TO-DATE
-> Task :react-native-screens:compileDebugLibraryResources UP-TO-DATE
-> Task :react-native-screens:parseDebugLocalResources UP-TO-DATE
-> Task :react-native-screens:generateDebugRFile UP-TO-DATE
-> Task :react-native-vector-icons:compileDebugLibraryResources UP-TO-DATE
-> Task :react-native-vector-icons:parseDebugLocalResources UP-TO-DATE
-> Task :react-native-vector-icons:generateDebugRFile UP-TO-DATE
-> Task :react-native-worklets:compileDebugLibraryResources UP-TO-DATE
-> Task :react-native-worklets:parseDebugLocalResources UP-TO-DATE
-> Task :react-native-worklets:generateDebugRFile UP-TO-DATE
-> Task :react-native-worklets-core:compileDebugLibraryResources UP-TO-DATE
-> Task :react-native-worklets-core:parseDebugLocalResources UP-TO-DATE
-> Task :react-native-worklets-core:generateDebugRFile UP-TO-DATE
-> Task :app:processDebugResources UP-TO-DATE
+> Task :app:preReleaseBuild
+> Task :app:generateReleaseBuildConfig UP-TO-DATE
+> Task :react-native-gesture-handler:preReleaseBuild UP-TO-DATE
+> Task :react-native-gesture-handler:writeReleaseAarMetadata UP-TO-DATE
+> Task :react-native-get-random-values:preReleaseBuild UP-TO-DATE
+> Task :react-native-get-random-values:writeReleaseAarMetadata UP-TO-DATE
+> Task :react-native-reanimated:preReleaseBuild
+> Task :react-native-reanimated:writeReleaseAarMetadata UP-TO-DATE
+> Task :react-native-safe-area-context:preReleaseBuild UP-TO-DATE
+> Task :react-native-safe-area-context:writeReleaseAarMetadata UP-TO-DATE
+> Task :react-native-screens:preReleaseBuild UP-TO-DATE
+> Task :react-native-screens:writeReleaseAarMetadata UP-TO-DATE
+> Task :react-native-vector-icons:preReleaseBuild UP-TO-DATE
+> Task :react-native-vector-icons:writeReleaseAarMetadata UP-TO-DATE
+> Task :react-native-worklets:preReleaseBuild
+> Task :react-native-worklets:writeReleaseAarMetadata UP-TO-DATE
+> Task :react-native-worklets-core:preReleaseBuild UP-TO-DATE
+> Task :react-native-worklets-core:writeReleaseAarMetadata UP-TO-DATE
+> Task :app:checkReleaseAarMetadata UP-TO-DATE
+> Task :app:createBundleReleaseJsAndAssets UP-TO-DATE
+> Task :app:generateReleaseResValues UP-TO-DATE
+> Task :react-native-gesture-handler:generateReleaseResValues UP-TO-DATE
+> Task :react-native-gesture-handler:generateReleaseResources UP-TO-DATE
+> Task :react-native-gesture-handler:packageReleaseResources UP-TO-DATE
+> Task :react-native-get-random-values:generateReleaseResValues UP-TO-DATE
+> Task :react-native-get-random-values:generateReleaseResources UP-TO-DATE
+> Task :react-native-get-random-values:packageReleaseResources UP-TO-DATE
+> Task :react-native-reanimated:generateReleaseResValues UP-TO-DATE
+> Task :react-native-reanimated:generateReleaseResources UP-TO-DATE
+> Task :react-native-reanimated:packageReleaseResources UP-TO-DATE
+> Task :react-native-safe-area-context:generateReleaseResValues UP-TO-DATE
+> Task :react-native-safe-area-context:generateReleaseResources UP-TO-DATE
+> Task :react-native-safe-area-context:packageReleaseResources UP-TO-DATE
+> Task :react-native-screens:generateReleaseResValues UP-TO-DATE
+> Task :react-native-screens:generateReleaseResources UP-TO-DATE
+> Task :react-native-screens:packageReleaseResources UP-TO-DATE
+> Task :react-native-vector-icons:generateReleaseResValues UP-TO-DATE
+> Task :react-native-vector-icons:generateReleaseResources UP-TO-DATE
+> Task :react-native-vector-icons:packageReleaseResources UP-TO-DATE
+> Task :react-native-worklets:generateReleaseResValues UP-TO-DATE
+> Task :react-native-worklets:generateReleaseResources UP-TO-DATE
+> Task :react-native-worklets:packageReleaseResources UP-TO-DATE
+> Task :react-native-worklets-core:generateReleaseResValues UP-TO-DATE
+> Task :react-native-worklets-core:generateReleaseResources UP-TO-DATE
+> Task :react-native-worklets-core:packageReleaseResources UP-TO-DATE
+> Task :app:mapReleaseSourceSetPaths UP-TO-DATE
+> Task :app:generateReleaseResources UP-TO-DATE
+> Task :app:mergeReleaseResources UP-TO-DATE
+> Task :app:packageReleaseResources UP-TO-DATE
+> Task :app:parseReleaseLocalResources UP-TO-DATE
+> Task :app:createReleaseCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractDeepLinksRelease UP-TO-DATE
+> Task :react-native-gesture-handler:extractDeepLinksRelease UP-TO-DATE
+> Task :react-native-gesture-handler:processReleaseManifest UP-TO-DATE
+> Task :react-native-get-random-values:extractDeepLinksRelease UP-TO-DATE
+> Task :react-native-get-random-values:processReleaseManifest UP-TO-DATE
+> Task :react-native-reanimated:extractDeepLinksRelease UP-TO-DATE
+> Task :react-native-reanimated:processReleaseManifest UP-TO-DATE
+> Task :react-native-safe-area-context:extractDeepLinksRelease UP-TO-DATE
+> Task :react-native-safe-area-context:processReleaseManifest UP-TO-DATE
+> Task :react-native-screens:extractDeepLinksRelease UP-TO-DATE
+> Task :react-native-screens:processReleaseManifest UP-TO-DATE
+> Task :react-native-vector-icons:extractDeepLinksRelease UP-TO-DATE
+> Task :react-native-vector-icons:processReleaseManifest UP-TO-DATE
+> Task :react-native-worklets:extractDeepLinksRelease UP-TO-DATE
+> Task :react-native-worklets:processReleaseManifest UP-TO-DATE
+> Task :react-native-worklets-core:extractDeepLinksRelease UP-TO-DATE
+> Task :react-native-worklets-core:processReleaseManifest UP-TO-DATE
+> Task :app:processReleaseMainManifest UP-TO-DATE
+> Task :app:processReleaseManifest UP-TO-DATE
+> Task :app:processReleaseManifestForPackage UP-TO-DATE
+> Task :react-native-gesture-handler:compileReleaseLibraryResources UP-TO-DATE
+> Task :react-native-gesture-handler:parseReleaseLocalResources UP-TO-DATE
+> Task :react-native-gesture-handler:generateReleaseRFile UP-TO-DATE
+> Task :react-native-get-random-values:compileReleaseLibraryResources UP-TO-DATE
+> Task :react-native-get-random-values:parseReleaseLocalResources UP-TO-DATE
+> Task :react-native-get-random-values:generateReleaseRFile UP-TO-DATE
+> Task :react-native-reanimated:compileReleaseLibraryResources UP-TO-DATE
+> Task :react-native-reanimated:parseReleaseLocalResources UP-TO-DATE
+> Task :react-native-reanimated:generateReleaseRFile UP-TO-DATE
+> Task :react-native-safe-area-context:compileReleaseLibraryResources UP-TO-DATE
+> Task :react-native-safe-area-context:parseReleaseLocalResources UP-TO-DATE
+> Task :react-native-safe-area-context:generateReleaseRFile UP-TO-DATE
+> Task :react-native-screens:compileReleaseLibraryResources UP-TO-DATE
+> Task :react-native-screens:parseReleaseLocalResources UP-TO-DATE
+> Task :react-native-screens:generateReleaseRFile UP-TO-DATE
+> Task :react-native-vector-icons:compileReleaseLibraryResources UP-TO-DATE
+> Task :react-native-vector-icons:parseReleaseLocalResources UP-TO-DATE
+> Task :react-native-vector-icons:generateReleaseRFile UP-TO-DATE
+> Task :react-native-worklets:compileReleaseLibraryResources UP-TO-DATE
+> Task :react-native-worklets:parseReleaseLocalResources UP-TO-DATE
+> Task :react-native-worklets:generateReleaseRFile UP-TO-DATE
+> Task :react-native-worklets-core:compileReleaseLibraryResources UP-TO-DATE
+> Task :react-native-worklets-core:parseReleaseLocalResources UP-TO-DATE
+> Task :react-native-worklets-core:generateReleaseRFile UP-TO-DATE
+> Task :app:processReleaseResources UP-TO-DATE
 > Task :react-native-gesture-handler:checkKotlinGradlePluginConfigurationErrors SKIPPED
-> Task :react-native-gesture-handler:generateDebugBuildConfig UP-TO-DATE
-> Task :react-native-reanimated:generateDebugBuildConfig UP-TO-DATE
-> Task :react-native-reanimated:javaPreCompileDebug UP-TO-DATE
-> Task :react-native-worklets:generateDebugBuildConfig UP-TO-DATE
-> Task :react-native-worklets:javaPreCompileDebug UP-TO-DATE
-> Task :react-native-worklets:compileDebugJavaWithJavac UP-TO-DATE
-> Task :react-native-worklets:bundleLibCompileToJarDebug UP-TO-DATE
-> Task :react-native-reanimated:compileDebugJavaWithJavac UP-TO-DATE
-> Task :react-native-reanimated:bundleLibCompileToJarDebug UP-TO-DATE
-> Task :react-native-gesture-handler:compileDebugKotlin UP-TO-DATE
-> Task :react-native-gesture-handler:javaPreCompileDebug UP-TO-DATE
-> Task :react-native-gesture-handler:compileDebugJavaWithJavac UP-TO-DATE
-> Task :react-native-gesture-handler:bundleLibCompileToJarDebug UP-TO-DATE
-> Task :react-native-get-random-values:generateDebugBuildConfig UP-TO-DATE
-> Task :react-native-get-random-values:javaPreCompileDebug UP-TO-DATE
-> Task :react-native-get-random-values:compileDebugJavaWithJavac UP-TO-DATE
-> Task :react-native-get-random-values:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :react-native-gesture-handler:generateReleaseBuildConfig UP-TO-DATE
+> Task :react-native-reanimated:generateReleaseBuildConfig UP-TO-DATE
+> Task :react-native-reanimated:javaPreCompileRelease UP-TO-DATE
+> Task :react-native-worklets:generateReleaseBuildConfig UP-TO-DATE
+> Task :react-native-worklets:javaPreCompileRelease UP-TO-DATE
+> Task :react-native-worklets:compileReleaseJavaWithJavac UP-TO-DATE
+> Task :react-native-worklets:bundleLibCompileToJarRelease UP-TO-DATE
+> Task :react-native-reanimated:compileReleaseJavaWithJavac UP-TO-DATE
+> Task :react-native-reanimated:bundleLibCompileToJarRelease UP-TO-DATE
+> Task :react-native-gesture-handler:compileReleaseKotlin UP-TO-DATE
+> Task :react-native-gesture-handler:javaPreCompileRelease UP-TO-DATE
+> Task :react-native-gesture-handler:compileReleaseJavaWithJavac UP-TO-DATE
+> Task :react-native-gesture-handler:bundleLibCompileToJarRelease UP-TO-DATE
+> Task :react-native-get-random-values:generateReleaseBuildConfig UP-TO-DATE
+> Task :react-native-get-random-values:javaPreCompileRelease UP-TO-DATE
+> Task :react-native-get-random-values:compileReleaseJavaWithJavac UP-TO-DATE
+> Task :react-native-get-random-values:bundleLibCompileToJarRelease UP-TO-DATE
 > Task :react-native-safe-area-context:checkKotlinGradlePluginConfigurationErrors SKIPPED
-> Task :react-native-safe-area-context:generateDebugBuildConfig UP-TO-DATE
-> Task :react-native-safe-area-context:compileDebugKotlin UP-TO-DATE
-> Task :react-native-safe-area-context:javaPreCompileDebug UP-TO-DATE
-> Task :react-native-safe-area-context:compileDebugJavaWithJavac UP-TO-DATE
-> Task :react-native-safe-area-context:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :react-native-safe-area-context:generateReleaseBuildConfig UP-TO-DATE
+> Task :react-native-safe-area-context:compileReleaseKotlin UP-TO-DATE
+> Task :react-native-safe-area-context:javaPreCompileRelease UP-TO-DATE
+> Task :react-native-safe-area-context:compileReleaseJavaWithJavac UP-TO-DATE
+> Task :react-native-safe-area-context:bundleLibCompileToJarRelease UP-TO-DATE
 > Task :react-native-screens:checkKotlinGradlePluginConfigurationErrors SKIPPED
-> Task :react-native-screens:generateDebugBuildConfig UP-TO-DATE
-> Task :react-native-screens:compileDebugKotlin UP-TO-DATE
-> Task :react-native-screens:javaPreCompileDebug UP-TO-DATE
-> Task :react-native-screens:compileDebugJavaWithJavac UP-TO-DATE
-> Task :react-native-screens:bundleLibCompileToJarDebug UP-TO-DATE
-> Task :react-native-vector-icons:generateDebugBuildConfig UP-TO-DATE
-> Task :react-native-vector-icons:javaPreCompileDebug UP-TO-DATE
-> Task :react-native-vector-icons:compileDebugJavaWithJavac UP-TO-DATE
-> Task :react-native-vector-icons:bundleLibCompileToJarDebug UP-TO-DATE
-> Task :react-native-worklets-core:generateDebugBuildConfig UP-TO-DATE
-> Task :react-native-worklets-core:javaPreCompileDebug UP-TO-DATE
-> Task :react-native-worklets-core:compileDebugJavaWithJavac UP-TO-DATE
-> Task :react-native-worklets-core:bundleLibCompileToJarDebug UP-TO-DATE
-> Task :app:compileDebugKotlin UP-TO-DATE
-> Task :app:javaPreCompileDebug UP-TO-DATE
-> Task :app:compileDebugJavaWithJavac UP-TO-DATE
-> Task :app:mergeDebugShaders UP-TO-DATE
-> Task :app:compileDebugShaders NO-SOURCE
-> Task :app:copyReactNativeVectorIconFonts UP-TO-DATE
-> Task :app:generateDebugAssets UP-TO-DATE
-> Task :react-native-gesture-handler:mergeDebugShaders UP-TO-DATE
-> Task :react-native-gesture-handler:compileDebugShaders NO-SOURCE
-> Task :react-native-gesture-handler:generateDebugAssets UP-TO-DATE
-> Task :react-native-gesture-handler:mergeDebugAssets UP-TO-DATE
-> Task :react-native-get-random-values:mergeDebugShaders UP-TO-DATE
-> Task :react-native-get-random-values:compileDebugShaders NO-SOURCE
-> Task :react-native-get-random-values:generateDebugAssets UP-TO-DATE
-> Task :react-native-get-random-values:mergeDebugAssets UP-TO-DATE
-> Task :react-native-reanimated:mergeDebugShaders UP-TO-DATE
-> Task :react-native-reanimated:compileDebugShaders NO-SOURCE
-> Task :react-native-reanimated:generateDebugAssets UP-TO-DATE
-> Task :react-native-reanimated:mergeDebugAssets UP-TO-DATE
-> Task :react-native-safe-area-context:mergeDebugShaders UP-TO-DATE
-> Task :react-native-safe-area-context:compileDebugShaders NO-SOURCE
-> Task :react-native-safe-area-context:generateDebugAssets UP-TO-DATE
-> Task :react-native-safe-area-context:mergeDebugAssets UP-TO-DATE
-> Task :react-native-screens:mergeDebugShaders UP-TO-DATE
-> Task :react-native-screens:compileDebugShaders NO-SOURCE
-> Task :react-native-screens:generateDebugAssets UP-TO-DATE
-> Task :react-native-screens:mergeDebugAssets UP-TO-DATE
-> Task :react-native-vector-icons:mergeDebugShaders UP-TO-DATE
-> Task :react-native-vector-icons:compileDebugShaders NO-SOURCE
-> Task :react-native-vector-icons:generateDebugAssets UP-TO-DATE
-> Task :react-native-vector-icons:mergeDebugAssets UP-TO-DATE
-> Task :react-native-worklets:mergeDebugShaders UP-TO-DATE
-> Task :react-native-worklets:compileDebugShaders NO-SOURCE
-> Task :react-native-worklets:generateDebugAssets UP-TO-DATE
-> Task :react-native-worklets:mergeDebugAssets UP-TO-DATE
-> Task :react-native-worklets-core:mergeDebugShaders UP-TO-DATE
-> Task :react-native-worklets-core:compileDebugShaders NO-SOURCE
-> Task :react-native-worklets-core:generateDebugAssets UP-TO-DATE
-> Task :react-native-worklets-core:mergeDebugAssets UP-TO-DATE
-> Task :app:mergeDebugAssets UP-TO-DATE
-> Task :app:compressDebugAssets UP-TO-DATE
-> Task :react-native-gesture-handler:bundleLibRuntimeToJarDebug UP-TO-DATE
-> Task :react-native-safe-area-context:bundleLibRuntimeToJarDebug UP-TO-DATE
-> Task :react-native-screens:bundleLibRuntimeToJarDebug UP-TO-DATE
-> Task :react-native-get-random-values:bundleLibRuntimeToJarDebug UP-TO-DATE
-> Task :react-native-reanimated:bundleLibRuntimeToJarDebug UP-TO-DATE
-> Task :react-native-vector-icons:bundleLibRuntimeToJarDebug UP-TO-DATE
-> Task :react-native-worklets:bundleLibRuntimeToJarDebug UP-TO-DATE
-> Task :react-native-worklets-core:bundleLibRuntimeToJarDebug UP-TO-DATE
-> Task :app:desugarDebugFileDependencies UP-TO-DATE
-> Task :app:dexBuilderDebug UP-TO-DATE
-> Task :app:mergeDebugGlobalSynthetics UP-TO-DATE
-> Task :app:processDebugJavaRes UP-TO-DATE
-> Task :react-native-gesture-handler:processDebugJavaRes UP-TO-DATE
-> Task :react-native-get-random-values:processDebugJavaRes NO-SOURCE
-> Task :react-native-reanimated:processDebugJavaRes NO-SOURCE
-> Task :react-native-safe-area-context:processDebugJavaRes UP-TO-DATE
-> Task :react-native-screens:processDebugJavaRes UP-TO-DATE
-> Task :react-native-vector-icons:processDebugJavaRes NO-SOURCE
-> Task :react-native-worklets:processDebugJavaRes NO-SOURCE
-> Task :react-native-worklets-core:processDebugJavaRes NO-SOURCE
-> Task :app:mergeDebugJavaResource UP-TO-DATE
-> Task :app:checkDebugDuplicateClasses UP-TO-DATE
-> Task :app:mergeExtDexDebug UP-TO-DATE
-> Task :react-native-gesture-handler:bundleLibRuntimeToDirDebug UP-TO-DATE
-> Task :react-native-safe-area-context:bundleLibRuntimeToDirDebug UP-TO-DATE
-> Task :react-native-screens:bundleLibRuntimeToDirDebug UP-TO-DATE
-> Task :react-native-get-random-values:bundleLibRuntimeToDirDebug UP-TO-DATE
-> Task :react-native-reanimated:bundleLibRuntimeToDirDebug UP-TO-DATE
-> Task :react-native-vector-icons:bundleLibRuntimeToDirDebug UP-TO-DATE
-> Task :react-native-worklets:bundleLibRuntimeToDirDebug UP-TO-DATE
-> Task :react-native-worklets-core:bundleLibRuntimeToDirDebug UP-TO-DATE
-> Task :app:mergeProjectDexDebug UP-TO-DATE
-> Task :react-native-worklets:configureCMakeDebug[arm64-v8a]
-> Task :app:mergeLibDexDebug UP-TO-DATE
+> Task :react-native-screens:generateReleaseBuildConfig UP-TO-DATE
+> Task :react-native-screens:compileReleaseKotlin UP-TO-DATE
+> Task :react-native-screens:javaPreCompileRelease UP-TO-DATE
+> Task :react-native-screens:compileReleaseJavaWithJavac UP-TO-DATE
+> Task :react-native-screens:bundleLibCompileToJarRelease UP-TO-DATE
+> Task :react-native-vector-icons:generateReleaseBuildConfig UP-TO-DATE
+> Task :react-native-vector-icons:javaPreCompileRelease UP-TO-DATE
+> Task :react-native-vector-icons:compileReleaseJavaWithJavac UP-TO-DATE
+> Task :react-native-vector-icons:bundleLibCompileToJarRelease UP-TO-DATE
+> Task :react-native-worklets-core:generateReleaseBuildConfig UP-TO-DATE
+> Task :react-native-worklets-core:javaPreCompileRelease UP-TO-DATE
+> Task :react-native-worklets-core:compileReleaseJavaWithJavac UP-TO-DATE
+> Task :react-native-worklets-core:bundleLibCompileToJarRelease UP-TO-DATE
 
-> Task :react-native-worklets:buildCMakeDebug[arm64-v8a][worklets]
-C/C++: Hard link from 'C:\Users\Asus\.gradle\caches\9.0.0\transforms\6674e6cc609acce3f4c1e3e62b9ca47c\transformed\react-android-0.84.0-debug\prefab\modules\reactnative\libs\android.arm64-v8a\libreactnative.so' to 'D:\Office Work\Projects\POC\Triply\node_modules\react-native-worklets\android\build\intermediates\cxx\Debug\o6tu3u48\obj\arm64-v8a\libreactnative.so' failed. Doing a slower copy instead.
-C/C++: Hard link from 'C:\Users\Asus\.gradle\caches\9.0.0\transforms\6674e6cc609acce3f4c1e3e62b9ca47c\transformed\react-android-0.84.0-debug\prefab\modules\reactnative\libs\android.arm64-v8a\libreactnative.so' to 'D:\Office Work\Projects\POC\Triply\node_modules\react-native-worklets\android\build\intermediates\cxx\Debug\o6tu3u48\obj\arm64-v8a\libreactnative.so' failed. Doing a slower copy instead.
-
-> Task :react-native-worklets:configureCMakeDebug[armeabi-v7a]
-
-> Task :react-native-worklets:buildCMakeDebug[armeabi-v7a][worklets]
-C/C++: Hard link from 'C:\Users\Asus\.gradle\caches\9.0.0\transforms\6674e6cc609acce3f4c1e3e62b9ca47c\transformed\react-android-0.84.0-debug\prefab\modules\reactnative\libs\android.armeabi-v7a\libreactnative.so' to 'D:\Office Work\Projects\POC\Triply\node_modules\react-native-worklets\android\build\intermediates\cxx\Debug\o6tu3u48\obj\armeabi-v7a\libreactnative.so' failed. Doing a slower copy instead.
-C/C++: Hard link from 'C:\Users\Asus\.gradle\caches\9.0.0\transforms\6674e6cc609acce3f4c1e3e62b9ca47c\transformed\react-android-0.84.0-debug\prefab\modules\reactnative\libs\android.armeabi-v7a\libreactnative.so' to 'D:\Office Work\Projects\POC\Triply\node_modules\react-native-worklets\android\build\intermediates\cxx\Debug\o6tu3u48\obj\armeabi-v7a\libreactnative.so' failed. Doing a slower copy instead.
-
-> Task :react-native-worklets:configureCMakeDebug[x86]
-
-> Task :react-native-worklets:buildCMakeDebug[x86][worklets]
-C/C++: Hard link from 'C:\Users\Asus\.gradle\caches\9.0.0\transforms\6674e6cc609acce3f4c1e3e62b9ca47c\transformed\react-android-0.84.0-debug\prefab\modules\reactnative\libs\android.x86\libreactnative.so' to 'D:\Office Work\Projects\POC\Triply\node_modules\react-native-worklets\android\build\intermediates\cxx\Debug\o6tu3u48\obj\x86\libreactnative.so' failed. Doing a slower copy instead.
-C/C++: Hard link from 'C:\Users\Asus\.gradle\caches\9.0.0\transforms\6674e6cc609acce3f4c1e3e62b9ca47c\transformed\react-android-0.84.0-debug\prefab\modules\reactnative\libs\android.x86\libreactnative.so' to 'D:\Office Work\Projects\POC\Triply\node_modules\react-native-worklets\android\build\intermediates\cxx\Debug\o6tu3u48\obj\x86\libreactnative.so' failed. Doing a slower copy instead.
-
-> Task :react-native-worklets:configureCMakeDebug[x86_64]
-
-> Task :react-native-worklets:buildCMakeDebug[x86_64][worklets]
-C/C++: Hard link from 'C:\Users\Asus\.gradle\caches\9.0.0\transforms\6674e6cc609acce3f4c1e3e62b9ca47c\transformed\react-android-0.84.0-debug\prefab\modules\reactnative\libs\android.x86_64\libreactnative.so' to 'D:\Office Work\Projects\POC\Triply\node_modules\react-native-worklets\android\build\intermediates\cxx\Debug\o6tu3u48\obj\x86_64\libreactnative.so' failed. Doing a slower copy instead.
-C/C++: Hard link from 'C:\Users\Asus\.gradle\caches\9.0.0\transforms\6674e6cc609acce3f4c1e3e62b9ca47c\transformed\react-android-0.84.0-debug\prefab\modules\reactnative\libs\android.x86_64\libreactnative.so' to 'D:\Office Work\Projects\POC\Triply\node_modules\react-native-worklets\android\build\intermediates\cxx\Debug\o6tu3u48\obj\x86_64\libreactnative.so' failed. Doing a slower copy instead.
-
-> Task :react-native-worklets:externalNativeBuildDebug
-> Task :react-native-worklets:generateJsonModelDebug
-> Task :react-native-worklets:prefabDebugConfigurePackage
-> Task :react-native-reanimated:configureCMakeDebug[arm64-v8a]
-> Task :react-native-reanimated:configureCMakeDebug[armeabi-v7a]
-> Task :react-native-reanimated:configureCMakeDebug[x86]
-> Task :react-native-reanimated:configureCMakeDebug[x86_64]
-> Task :react-native-reanimated:generateJsonModelDebug
-> Task :react-native-reanimated:prefabDebugConfigurePackage UP-TO-DATE
-> Task :react-native-worklets-core:configureCMakeDebug[arm64-v8a]
-
-> Task :react-native-worklets-core:buildCMakeDebug[arm64-v8a]
-C/C++: Hard link from 'C:\Users\Asus\.gradle\caches\9.0.0\transforms\6674e6cc609acce3f4c1e3e62b9ca47c\transformed\react-android-0.84.0-debug\prefab\modules\reactnative\libs\android.arm64-v8a\libreactnative.so' to 'D:\Office Work\Projects\POC\Triply\node_modules\react-native-worklets-core\android\build\intermediates\cxx\Debug\jxd1z1u6\obj\arm64-v8a\libreactnative.so' failed. Doing a slower copy instead.
-C/C++: Hard link from 'C:\Users\Asus\.gradle\caches\9.0.0\transforms\6674e6cc609acce3f4c1e3e62b9ca47c\transformed\react-android-0.84.0-debug\prefab\modules\reactnative\libs\android.arm64-v8a\libreactnative.so' to 'D:\Office Work\Projects\POC\Triply\node_modules\react-native-worklets-core\android\build\intermediates\cxx\Debug\jxd1z1u6\obj\arm64-v8a\libreactnative.so' failed. Doing a slower copy instead.
-
-> Task :react-native-worklets-core:configureCMakeDebug[armeabi-v7a]
-
-> Task :react-native-worklets-core:buildCMakeDebug[armeabi-v7a]
-C/C++: Hard link from 'C:\Users\Asus\.gradle\caches\9.0.0\transforms\6674e6cc609acce3f4c1e3e62b9ca47c\transformed\react-android-0.84.0-debug\prefab\modules\reactnative\libs\android.armeabi-v7a\libreactnative.so' to 'D:\Office Work\Projects\POC\Triply\node_modules\react-native-worklets-core\android\build\intermediates\cxx\Debug\jxd1z1u6\obj\armeabi-v7a\libreactnative.so' failed. Doing a slower copy instead.
-C/C++: Hard link from 'C:\Users\Asus\.gradle\caches\9.0.0\transforms\6674e6cc609acce3f4c1e3e62b9ca47c\transformed\react-android-0.84.0-debug\prefab\modules\reactnative\libs\android.armeabi-v7a\libreactnative.so' to 'D:\Office Work\Projects\POC\Triply\node_modules\react-native-worklets-core\android\build\intermediates\cxx\Debug\jxd1z1u6\obj\armeabi-v7a\libreactnative.so' failed. Doing a slower copy instead.
-
-> Task :react-native-worklets-core:configureCMakeDebug[x86]
-
-> Task :react-native-worklets-core:buildCMakeDebug[x86]
-C/C++: Hard link from 'C:\Users\Asus\.gradle\caches\9.0.0\transforms\6674e6cc609acce3f4c1e3e62b9ca47c\transformed\react-android-0.84.0-debug\prefab\modules\reactnative\libs\android.x86\libreactnative.so' to 'D:\Office Work\Projects\POC\Triply\node_modules\react-native-worklets-core\android\build\intermediates\cxx\Debug\jxd1z1u6\obj\x86\libreactnative.so' failed. Doing a slower copy instead.
-C/C++: Hard link from 'C:\Users\Asus\.gradle\caches\9.0.0\transforms\6674e6cc609acce3f4c1e3e62b9ca47c\transformed\react-android-0.84.0-debug\prefab\modules\reactnative\libs\android.x86\libreactnative.so' to 'D:\Office Work\Projects\POC\Triply\node_modules\react-native-worklets-core\android\build\intermediates\cxx\Debug\jxd1z1u6\obj\x86\libreactnative.so' failed. Doing a slower copy instead.
-
-> Task :react-native-worklets-core:configureCMakeDebug[x86_64]
-
-> Task :react-native-worklets-core:buildCMakeDebug[x86_64]
-C/C++: Hard link from 'C:\Users\Asus\.gradle\caches\9.0.0\transforms\6674e6cc609acce3f4c1e3e62b9ca47c\transformed\react-android-0.84.0-debug\prefab\modules\reactnative\libs\android.x86_64\libreactnative.so' to 'D:\Office Work\Projects\POC\Triply\node_modules\react-native-worklets-core\android\build\intermediates\cxx\Debug\jxd1z1u6\obj\x86_64\libreactnative.so' failed. Doing a slower copy instead.
-C/C++: Hard link from 'C:\Users\Asus\.gradle\caches\9.0.0\transforms\6674e6cc609acce3f4c1e3e62b9ca47c\transformed\react-android-0.84.0-debug\prefab\modules\reactnative\libs\android.x86_64\libreactnative.so' to 'D:\Office Work\Projects\POC\Triply\node_modules\react-native-worklets-core\android\build\intermediates\cxx\Debug\jxd1z1u6\obj\x86_64\libreactnative.so' failed. Doing a slower copy instead.
-
-> Task :react-native-worklets-core:externalNativeBuildDebug
-> Task :react-native-worklets-core:generateJsonModelDebug
-> Task :react-native-worklets-core:prefabDebugConfigurePackage
-> Task :app:configureCMakeDebug[arm64-v8a]
-> Task :react-native-worklets:prefabDebugPackage UP-TO-DATE
-
-> Task :react-native-reanimated:buildCMakeDebug[arm64-v8a][reanimated]
-C/C++: Hard link from 'C:\Users\Asus\.gradle\caches\9.0.0\transforms\6674e6cc609acce3f4c1e3e62b9ca47c\transformed\react-android-0.84.0-debug\prefab\modules\reactnative\libs\android.arm64-v8a\libreactnative.so' to 'D:\Office Work\Projects\POC\Triply\node_modules\react-native-reanimated\android\build\intermediates\cxx\Debug\555b54y6\obj\arm64-v8a\libreactnative.so' failed. Doing a slower copy instead.
-C/C++: Hard link from 'C:\Users\Asus\.gradle\caches\9.0.0\transforms\6674e6cc609acce3f4c1e3e62b9ca47c\transformed\react-android-0.84.0-debug\prefab\modules\reactnative\libs\android.arm64-v8a\libreactnative.so' to 'D:\Office Work\Projects\POC\Triply\node_modules\react-native-reanimated\android\build\intermediates\cxx\Debug\555b54y6\obj\arm64-v8a\libreactnative.so' failed. Doing a slower copy instead.
-
-> Task :react-native-reanimated:buildCMakeDebug[armeabi-v7a][reanimated]
-C/C++: Hard link from 'C:\Users\Asus\.gradle\caches\9.0.0\transforms\6674e6cc609acce3f4c1e3e62b9ca47c\transformed\react-android-0.84.0-debug\prefab\modules\reactnative\libs\android.armeabi-v7a\libreactnative.so' to 'D:\Office Work\Projects\POC\Triply\node_modules\react-native-reanimated\android\build\intermediates\cxx\Debug\555b54y6\obj\armeabi-v7a\libreactnative.so' failed. Doing a slower copy instead.
-C/C++: Hard link from 'C:\Users\Asus\.gradle\caches\9.0.0\transforms\6674e6cc609acce3f4c1e3e62b9ca47c\transformed\react-android-0.84.0-debug\prefab\modules\reactnative\libs\android.armeabi-v7a\libreactnative.so' to 'D:\Office Work\Projects\POC\Triply\node_modules\react-native-reanimated\android\build\intermediates\cxx\Debug\555b54y6\obj\armeabi-v7a\libreactnative.so' failed. Doing a slower copy instead.
-
-> Task :react-native-reanimated:buildCMakeDebug[x86][reanimated]
-C/C++: Hard link from 'C:\Users\Asus\.gradle\caches\9.0.0\transforms\6674e6cc609acce3f4c1e3e62b9ca47c\transformed\react-android-0.84.0-debug\prefab\modules\reactnative\libs\android.x86\libreactnative.so' to 'D:\Office Work\Projects\POC\Triply\node_modules\react-native-reanimated\android\build\intermediates\cxx\Debug\555b54y6\obj\x86\libreactnative.so' failed. Doing a slower copy instead.
-C/C++: Hard link from 'C:\Users\Asus\.gradle\caches\9.0.0\transforms\6674e6cc609acce3f4c1e3e62b9ca47c\transformed\react-android-0.84.0-debug\prefab\modules\reactnative\libs\android.x86\libreactnative.so' to 'D:\Office Work\Projects\POC\Triply\node_modules\react-native-reanimated\android\build\intermediates\cxx\Debug\555b54y6\obj\x86\libreactnative.so' failed. Doing a slower copy instead.
-
-> Task :react-native-reanimated:buildCMakeDebug[x86_64][reanimated]
-C/C++: Hard link from 'C:\Users\Asus\.gradle\caches\9.0.0\transforms\6674e6cc609acce3f4c1e3e62b9ca47c\transformed\react-android-0.84.0-debug\prefab\modules\reactnative\libs\android.x86_64\libreactnative.so' to 'D:\Office Work\Projects\POC\Triply\node_modules\react-native-reanimated\android\build\intermediates\cxx\Debug\555b54y6\obj\x86_64\libreactnative.so' failed. Doing a slower copy instead.
-C/C++: Hard link from 'C:\Users\Asus\.gradle\caches\9.0.0\transforms\6674e6cc609acce3f4c1e3e62b9ca47c\transformed\react-android-0.84.0-debug\prefab\modules\reactnative\libs\android.x86_64\libreactnative.so' to 'D:\Office Work\Projects\POC\Triply\node_modules\react-native-reanimated\android\build\intermediates\cxx\Debug\555b54y6\obj\x86_64\libreactnative.so' failed. Doing a slower copy instead.
-
-> Task :react-native-worklets:mergeDebugJniLibFolders UP-TO-DATE
-> Task :react-native-worklets:mergeDebugNativeLibs UP-TO-DATE
-> Task :react-native-worklets:copyDebugJniLibsProjectOnly UP-TO-DATE
-> Task :react-native-reanimated:externalNativeBuildDebug
-> Task :react-native-reanimated:prefabDebugPackage UP-TO-DATE
-> Task :react-native-worklets-core:prefabDebugPackage UP-TO-DATE
-
-> Task :app:buildCMakeDebug[arm64-v8a]
-C/C++: Hard link from 'C:\Users\Asus\.gradle\caches\9.0.0\transforms\6674e6cc609acce3f4c1e3e62b9ca47c\transformed\react-android-0.84.0-debug\prefab\modules\reactnative\libs\android.arm64-v8a\libreactnative.so' to 'D:\Office Work\Projects\POC\Triply\android\app\build\intermediates\cxx\Debug\a5l173wn\obj\arm64-v8a\libreactnative.so' failed. Doing a slower copy instead.
-C/C++: Hard link from 'C:\Users\Asus\.gradle\caches\9.0.0\transforms\6674e6cc609acce3f4c1e3e62b9ca47c\transformed\react-android-0.84.0-debug\prefab\modules\reactnative\libs\android.arm64-v8a\libreactnative.so' to 'D:\Office Work\Projects\POC\Triply\android\app\build\intermediates\cxx\Debug\a5l173wn\obj\arm64-v8a\libreactnative.so' failed. Doing a slower copy instead.
-
-> Task :app:configureCMakeDebug[armeabi-v7a]
-
-> Task :app:buildCMakeDebug[armeabi-v7a]
-C/C++: Hard link from 'C:\Users\Asus\.gradle\caches\9.0.0\transforms\6674e6cc609acce3f4c1e3e62b9ca47c\transformed\react-android-0.84.0-debug\prefab\modules\reactnative\libs\android.armeabi-v7a\libreactnative.so' to 'D:\Office Work\Projects\POC\Triply\android\app\build\intermediates\cxx\Debug\a5l173wn\obj\armeabi-v7a\libreactnative.so' failed. Doing a slower copy instead.
-C/C++: Hard link from 'C:\Users\Asus\.gradle\caches\9.0.0\transforms\6674e6cc609acce3f4c1e3e62b9ca47c\transformed\react-android-0.84.0-debug\prefab\modules\reactnative\libs\android.armeabi-v7a\libreactnative.so' to 'D:\Office Work\Projects\POC\Triply\android\app\build\intermediates\cxx\Debug\a5l173wn\obj\armeabi-v7a\libreactnative.so' failed. Doing a slower copy instead.
-
-> Task :app:configureCMakeDebug[x86]
-> Task :app:buildCMakeDebug[x86]
-> Task :app:configureCMakeDebug[x86_64]
-> Task :app:buildCMakeDebug[x86_64]
-> Task :app:mergeDebugJniLibFolders UP-TO-DATE
-> Task :react-native-gesture-handler:configureCMakeDebug[arm64-v8a]
-> Task :react-native-gesture-handler:buildCMakeDebug[arm64-v8a]
-> Task :react-native-gesture-handler:configureCMakeDebug[armeabi-v7a]
-> Task :react-native-gesture-handler:buildCMakeDebug[armeabi-v7a]
-> Task :react-native-gesture-handler:configureCMakeDebug[x86]
-
-> Task :react-native-gesture-handler:buildCMakeDebug[x86]
-C/C++: Hard link from 'C:\Users\Asus\.gradle\caches\9.0.0\transforms\6674e6cc609acce3f4c1e3e62b9ca47c\transformed\react-android-0.84.0-debug\prefab\modules\reactnative\libs\android.x86\libreactnative.so' to 'D:\Office Work\Projects\POC\Triply\node_modules\react-native-gesture-handler\android\build\intermediates\cxx\Debug\3573191k\obj\x86\libreactnative.so' failed. Doing a slower copy instead.
-C/C++: Hard link from 'C:\Users\Asus\.gradle\caches\9.0.0\transforms\6674e6cc609acce3f4c1e3e62b9ca47c\transformed\react-android-0.84.0-debug\prefab\modules\reactnative\libs\android.x86\libreactnative.so' to 'D:\Office Work\Projects\POC\Triply\node_modules\react-native-gesture-handler\android\build\intermediates\cxx\Debug\3573191k\obj\x86\libreactnative.so' failed. Doing a slower copy instead.
-
-> Task :react-native-gesture-handler:configureCMakeDebug[x86_64] FAILED
-
-[Incubating] Problems report is available at: file:///D:/Office%20Work/Projects/POC/Triply/android/build/reports/problems/problems-report.html
-.\gradlew : 
+> Task :app:compileReleaseKotlin FAILED
+cmd : e: file:///D:/Office%20
+Work/Projects/POC/Triply/andr
+oid/app/src/main/java/com/tri
+ply/MainApplication.kt:10:1 
+Class 'MainApplication' is 
+not abstract and does not 
+implement abstract member:
 At line:1 char:1
-+ .\gradlew build 
---stacktrace > 
++ cmd /c gradlew.bat 
+:app:compileReleaseKotlin > 
 build_error.log 2>&1
 + ~~~~~~~~~~~~~~~~~~~~~~~~~~~
-~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~
     + CategoryInfo           
-   : NotSpecified: (:String  
-  ) [], RemoteException
+   : NotSpecified: (e: file  
+  :///D:/O...bstract membe   
+ r::String) [], RemoteExc    
+eption
     + FullyQualifiedErrorId  
    : NativeCommandError
  
+val reactNativeHost: 
+ReactNativeHost
+e: file:///D:/Office%20Work/P
+rojects/POC/Triply/android/ap
+p/src/main/java/com/triply/Ma
+inApplication.kt:13:5 
+Overload resolution 
+ambiguity between candidates:
+fun 
+getDefaultReactHost(context: 
+Context, packageList: 
+List<ReactPackage>, 
+jsMainModulePath: String = 
+..., jsBundleAssetPath: 
+String = ..., 
+jsBundleFilePath: String? = 
+..., jsRuntimeFactory: 
+JSRuntimeFactory? = ..., 
+useDevSupport: Boolean = 
+..., 
+cxxReactPackageProviders: 
+List<Function1<ReactContext, 
+CxxReactPackage>> = ...): 
+ReactHost
+fun 
+getDefaultReactHost(context: 
+Context, packageList: 
+List<ReactPackage>, 
+jsMainModulePath: String = 
+..., jsBundleAssetPath: 
+String = ..., 
+jsBundleFilePath: String? = 
+..., jsRuntimeFactory: 
+JSRuntimeFactory? = ..., 
+useDevSupport: Boolean = 
+..., 
+cxxReactPackageProviders: 
+List<Function1<ReactContext, 
+CxxReactPackage>> = ..., 
+exceptionHandler: 
+(Exception) -> Unit = ..., 
+bindingsInstaller: 
+BindingsInstaller? = ...): 
+ReactHost
+fun 
+getDefaultReactHost(context: 
+Context, packageList: 
+List<ReactPackage>, 
+jsMainModulePath: String = 
+..., jsBundleAssetPath: 
+String = ..., 
+jsBundleFilePath: String? = 
+..., isHermesEnabled: 
+Boolean = ..., 
+useDevSupport: Boolean = 
+..., 
+cxxReactPackageProviders: 
+List<Function1<ReactContext, 
+CxxReactPackage>> = ..., 
+exceptionHandler: 
+(Exception) -> Unit = ..., 
+bindingsInstaller: 
+BindingsInstaller? = ...): 
+ReactHost
+fun 
+getDefaultReactHost(context: 
+Context, packageList: 
+List<ReactPackage>, 
+jsMainModulePath: String = 
+..., jsBundleAssetPath: 
+String = ..., 
+jsBundleFilePath: String? = 
+..., isHermesEnabled: 
+Boolean = ..., 
+useDevSupport: Boolean = 
+..., 
+cxxReactPackageProviders: 
+List<Function1<ReactContext, 
+CxxReactPackage>> = ...): 
+ReactHost
+
+[Incubating] Problems report is available at: file:///D:/Office%20Work/Projects/POC/Triply/android/build/reports/problems/problems-report.html
+
 FAILURE: Build failed with 
 an exception.
 
 * What went wrong:
-Execution failed for task ':r
-eact-native-gesture-handler:c
-onfigureCMakeDebug[x86_64]'.
-> Unable to delete directory 
-'D:\Office Work\Projects\POC\
-Triply\node_modules\react-nat
-ive-gesture-handler\android\b
-uild\intermediates\cxx\Debug\
-3573191k\logs\x86_64'
-    Failed to delete some 
-children. This might happen 
-because a process has files 
-open or has its working 
-directory set in the target 
-directory.
-    - D:\Office Work\Projects
-\POC\Triply\node_modules\reac
-t-native-gesture-handler\andr
-oid\build\intermediates\cxx\D
-ebug\3573191k\logs\x86_64\con
-figure_stderr.txt
-    - D:\Office Work\Projects
-\POC\Triply\node_modules\reac
-t-native-gesture-handler\andr
-oid\build\intermediates\cxx\D
-ebug\3573191k\logs\x86_64\con
-figure_stdout.txt
+Execution failed for task 
+':app:compileReleaseKotlin'.
+> A failure occurred while 
+executing org.jetbrains.kotli
+n.compilerRunner.GradleCompil
+erRunnerWithWorkers$GradleKot
+linCompilerWorkAction
+   > Compilation error. See 
+log for more details
 
 * Try:
+> Run with --stacktrace 
+option to get the stack 
+trace.
 > Run with --info or --debug 
 option to get more log 
 output.
@@ -434,958 +325,11 @@ generate a Build Scan
 > Get more help at 
 https://help.gradle.org.
 
-* Exception is:
-org.gradle.api.tasks.TaskExec
-utionException: Execution 
-failed for task ':react-nativ
-e-gesture-handler:configureCM
-akeDebug[x86_64]'.
-	at org.gradle.api.internal.t
-asks.execution.CatchException
-TaskExecuter.execute(CatchExc
-eptionTaskExecuter.java:38)
-	at org.gradle.api.internal.t
-asks.execution.EventFiringTas
-kExecuter$1.executeTask(Event
-FiringTaskExecuter.java:77)
-	at org.gradle.api.internal.t
-asks.execution.EventFiringTas
-kExecuter$1.call(EventFiringT
-askExecuter.java:55)
-	at org.gradle.api.internal.t
-asks.execution.EventFiringTas
-kExecuter$1.call(EventFiringT
-askExecuter.java:52)
-	at org.gradle.internal.opera
-tions.DefaultBuildOperationRu
-nner$CallableBuildOperationWo
-rker.execute(DefaultBuildOper
-ationRunner.java:209)
-	at org.gradle.internal.opera
-tions.DefaultBuildOperationRu
-nner$CallableBuildOperationWo
-rker.execute(DefaultBuildOper
-ationRunner.java:204)
-	at org.gradle.internal.opera
-tions.DefaultBuildOperationRu
-nner$2.execute(DefaultBuildOp
-erationRunner.java:66)
-	at org.gradle.internal.opera
-tions.DefaultBuildOperationRu
-nner$2.execute(DefaultBuildOp
-erationRunner.java:59)
-	at org.gradle.internal.opera
-tions.DefaultBuildOperationRu
-nner.execute(DefaultBuildOper
-ationRunner.java:166)
-	at org.gradle.internal.opera
-tions.DefaultBuildOperationRu
-nner.execute(DefaultBuildOper
-ationRunner.java:59)
-	at org.gradle.internal.opera
-tions.DefaultBuildOperationRu
-nner.call(DefaultBuildOperati
-onRunner.java:53)
-	at org.gradle.api.internal.t
-asks.execution.EventFiringTas
-kExecuter.execute(EventFiring
-TaskExecuter.java:52)
-	at org.gradle.execution.plan
-.LocalTaskNodeExecutor.execut
-e(LocalTaskNodeExecutor.java:
-45)
-	at org.gradle.execution.task
-graph.DefaultTaskExecutionGra
-ph$InvokeNodeExecutorsAction.
-execute(DefaultTaskExecutionG
-raph.java:347)
-	at org.gradle.execution.task
-graph.DefaultTaskExecutionGra
-ph$InvokeNodeExecutorsAction.
-execute(DefaultTaskExecutionG
-raph.java:334)
-	at org.gradle.execution.task
-graph.DefaultTaskExecutionGra
-ph$BuildOperationAwareExecuti
-onAction.lambda$execute$0(Def
-aultTaskExecutionGraph.java:3
-30)
-	at org.gradle.internal.opera
-tions.CurrentBuildOperationRe
-f.with(CurrentBuildOperationR
-ef.java:84)
-	at org.gradle.execution.task
-graph.DefaultTaskExecutionGra
-ph$BuildOperationAwareExecuti
-onAction.execute(DefaultTaskE
-xecutionGraph.java:330)
-	at org.gradle.execution.task
-graph.DefaultTaskExecutionGra
-ph$BuildOperationAwareExecuti
-onAction.execute(DefaultTaskE
-xecutionGraph.java:319)
-	at org.gradle.execution.plan
-.DefaultPlanExecutor$Executor
-Worker.execute(DefaultPlanExe
-cutor.java:459)
-	at org.gradle.execution.plan
-.DefaultPlanExecutor$Executor
-Worker.run(DefaultPlanExecuto
-r.java:376)
-	at org.gradle.internal.concu
-rrent.ExecutorPolicy$CatchAnd
-RecordFailures.onExecute(Exec
-utorPolicy.java:64)
-	at org.gradle.internal.concu
-rrent.AbstractManagedExecutor
-$1.run(AbstractManagedExecuto
-r.java:47)
-Caused by: org.gradle.interna
-l.operations.BuildOperationIn
-vocationException: Unable to 
-delete directory 'D:\Office W
-ork\Projects\POC\Triply\node_
-modules\react-native-gesture-
-handler\android\build\interme
-diates\cxx\Debug\3573191k\log
-s\x86_64'
-  Failed to delete some 
-children. This might happen 
-because a process has files 
-open or has its working 
-directory set in the target 
-directory.
-  - D:\Office Work\Projects\P
-OC\Triply\node_modules\react-
-native-gesture-handler\androi
-d\build\intermediates\cxx\Deb
-ug\3573191k\logs\x86_64\confi
-gure_stderr.txt
-  - D:\Office Work\Projects\P
-OC\Triply\node_modules\react-
-native-gesture-handler\androi
-d\build\intermediates\cxx\Deb
-ug\3573191k\logs\x86_64\confi
-gure_stdout.txt
-	at org.gradle.internal.opera
-tions.DefaultBuildOperationRu
-nner.throwAsBuildOperationInv
-ocationException(DefaultBuild
-OperationRunner.java:197)
-	at org.gradle.internal.opera
-tions.DefaultBuildOperationRu
-nner.access$100(DefaultBuildO
-perationRunner.java:24)
-	at org.gradle.internal.opera
-tions.DefaultBuildOperationRu
-nner$2.execute(DefaultBuildOp
-erationRunner.java:75)
-	at org.gradle.internal.opera
-tions.DefaultBuildOperationRu
-nner$2.execute(DefaultBuildOp
-erationRunner.java:59)
-	at org.gradle.internal.opera
-tions.DefaultBuildOperationRu
-nner.execute(DefaultBuildOper
-ationRunner.java:166)
-	at org.gradle.internal.opera
-tions.DefaultBuildOperationRu
-nner.execute(DefaultBuildOper
-ationRunner.java:59)
-	at org.gradle.internal.opera
-tions.DefaultBuildOperationRu
-nner.run(DefaultBuildOperatio
-nRunner.java:47)
-	at org.gradle.internal.execu
-tion.steps.HandleStaleOutputs
-Step.cleanupStaleOutputs(Hand
-leStaleOutputsStep.java:99)
-	at org.gradle.internal.execu
-tion.steps.HandleStaleOutputs
-Step.execute(HandleStaleOutpu
-tsStep.java:73)
-	at org.gradle.internal.execu
-tion.steps.HandleStaleOutputs
-Step.execute(HandleStaleOutpu
-tsStep.java:41)
-	at org.gradle.internal.execu
-tion.steps.AssignMutableWorks
-paceStep.lambda$execute$0(Ass
-ignMutableWorkspaceStep.java:
-35)
-	at org.gradle.api.internal.t
-asks.execution.TaskExecution$
-4.withWorkspace(TaskExecution
-.java:297)
-	at org.gradle.internal.execu
-tion.steps.AssignMutableWorks
-paceStep.execute(AssignMutabl
-eWorkspaceStep.java:31)
-	at org.gradle.internal.execu
-tion.steps.AssignMutableWorks
-paceStep.execute(AssignMutabl
-eWorkspaceStep.java:22)
-	at org.gradle.internal.execu
-tion.steps.ChoosePipelineStep
-.execute(ChoosePipelineStep.j
-ava:40)
-	at org.gradle.internal.execu
-tion.steps.ChoosePipelineStep
-.execute(ChoosePipelineStep.j
-ava:23)
-	at org.gradle.internal.execu
-tion.steps.ExecuteWorkBuildOp
-erationFiringStep.lambda$exec
-ute$2(ExecuteWorkBuildOperati
-onFiringStep.java:67)
-	at org.gradle.internal.execu
-tion.steps.ExecuteWorkBuildOp
-erationFiringStep.execute(Exe
-cuteWorkBuildOperationFiringS
-tep.java:67)
-	at org.gradle.internal.execu
-tion.steps.ExecuteWorkBuildOp
-erationFiringStep.execute(Exe
-cuteWorkBuildOperationFiringS
-tep.java:39)
-	at org.gradle.internal.execu
-tion.steps.IdentityCacheStep.
-execute(IdentityCacheStep.jav
-a:46)
-	at org.gradle.internal.execu
-tion.steps.IdentityCacheStep.
-execute(IdentityCacheStep.jav
-a:34)
-	at org.gradle.internal.execu
-tion.steps.IdentifyStep.execu
-te(IdentifyStep.java:47)
-	at org.gradle.internal.execu
-tion.steps.IdentifyStep.execu
-te(IdentifyStep.java:34)
-	at org.gradle.internal.execu
-tion.impl.DefaultExecutionEng
-ine$1.execute(DefaultExecutio
-nEngine.java:64)
-	at org.gradle.api.internal.t
-asks.execution.ExecuteActions
-TaskExecuter.executeIfValid(E
-xecuteActionsTaskExecuter.jav
-a:132)
-	at org.gradle.api.internal.t
-asks.execution.ExecuteActions
-TaskExecuter.execute(ExecuteA
-ctionsTaskExecuter.java:121)
-	at org.gradle.api.internal.t
-asks.execution.ProblemsTaskPa
-thTrackingTaskExecuter.execut
-e(ProblemsTaskPathTrackingTas
-kExecuter.java:41)
-	at org.gradle.api.internal.t
-asks.execution.FinalizeProper
-tiesTaskExecuter.execute(Fina
-lizePropertiesTaskExecuter.ja
-va:46)
-	at org.gradle.api.internal.t
-asks.execution.ResolveTaskExe
-cutionModeExecuter.execute(Re
-solveTaskExecutionModeExecute
-r.java:51)
-	at org.gradle.api.internal.t
-asks.execution.SkipTaskWithNo
-ActionsExecuter.execute(SkipT
-askWithNoActionsExecuter.java
-:57)
-	at org.gradle.api.internal.t
-asks.execution.SkipOnlyIfTask
-Executer.execute(SkipOnlyIfTa
-skExecuter.java:74)
-	at org.gradle.api.internal.t
-asks.execution.CatchException
-TaskExecuter.execute(CatchExc
-eptionTaskExecuter.java:36)
-	... 22 more
-Caused by: 
-java.io.IOException: Unable 
-to delete directory 
-'D:\Office Work\Projects\POC\
-Triply\node_modules\react-nat
-ive-gesture-handler\android\b
-uild\intermediates\cxx\Debug\
-3573191k\logs\x86_64'
-  Failed to delete some 
-children. This might happen 
-because a process has files 
-open or has its working 
-directory set in the target 
-directory.
-  - D:\Office Work\Projects\P
-OC\Triply\node_modules\react-
-native-gesture-handler\androi
-d\build\intermediates\cxx\Deb
-ug\3573191k\logs\x86_64\confi
-gure_stderr.txt
-  - D:\Office Work\Projects\P
-OC\Triply\node_modules\react-
-native-gesture-handler\androi
-d\build\intermediates\cxx\Deb
-ug\3573191k\logs\x86_64\confi
-gure_stdout.txt
-	at org.gradle.internal.file.
-impl.DefaultDeleter.throwWith
-HelpMessage(DefaultDeleter.ja
-va:233)
-	at org.gradle.internal.file.
-impl.DefaultDeleter.deleteRec
-ursively(DefaultDeleter.java:
-117)
-	at org.gradle.internal.file.
-impl.DefaultDeleter.deleteRec
-ursively(DefaultDeleter.java:
-72)
-	at org.gradle.internal.file.
-impl.DefaultDeleter.deleteRec
-ursively(DefaultDeleter.java:
-66)
-	at org.gradle.internal.execu
-tion.steps.HandleStaleOutputs
-Step$2.run(HandleStaleOutputs
-Step.java:104)
-	at org.gradle.internal.opera
-tions.DefaultBuildOperationRu
-nner$1.execute(DefaultBuildOp
-erationRunner.java:29)
-	at org.gradle.internal.opera
-tions.DefaultBuildOperationRu
-nner$1.execute(DefaultBuildOp
-erationRunner.java:26)
-	at org.gradle.internal.opera
-tions.DefaultBuildOperationRu
-nner$2.execute(DefaultBuildOp
-erationRunner.java:66)
-	... 51 more
-	Suppressed: java.nio.file.Fi
-leSystemException: D:\Office 
-Work\Projects\POC\Triply\node
-_modules\react-native-gesture
--handler\android\build\interm
-ediates\cxx\Debug\3573191k\lo
-gs\x86_64\configure_stderr.tx
-t: The process cannot access 
-the file because it is being 
-used by another process
-		at java.base/sun.nio.fs.Win
-dowsException.translateToIOEx
-ception(WindowsException.java
-:92)
-		at java.base/sun.nio.fs.Win
-dowsException.rethrowAsIOExce
-ption(WindowsException.java:1
-03)
-		at java.base/sun.nio.fs.Win
-dowsException.rethrowAsIOExce
-ption(WindowsException.java:1
-08)
-		at java.base/sun.nio.fs.Win
-dowsFileSystemProvider.implDe
-lete(WindowsFileSystemProvide
-r.java:275)
-		at java.base/sun.nio.fs.Abs
-tractFileSystemProvider.delet
-eIfExists(AbstractFileSystemP
-rovider.java:110)
-		at java.base/java.nio.file.
-Files.deleteIfExists(Files.ja
-va:1191)
-		at org.gradle.internal.file
-.impl.DefaultDeleter.deleteFi
-le(DefaultDeleter.java:198)
-		at org.gradle.internal.file
-.impl.DefaultDeleter.tryHardT
-oDelete(DefaultDeleter.java:1
-86)
-		at org.gradle.internal.file
-.impl.DefaultDeleter.deleteRe
-cursively(DefaultDeleter.java
-:143)
-		at org.gradle.internal.file
-.impl.DefaultDeleter.deleteRe
-cursively(DefaultDeleter.java
-:134)
-		at org.gradle.internal.file
-.impl.DefaultDeleter.deleteRe
-cursively(DefaultDeleter.java
-:115)
-		at org.gradle.internal.file
-.impl.DefaultDeleter.deleteRe
-cursively(DefaultDeleter.java
-:72)
-		at org.gradle.internal.file
-.impl.DefaultDeleter.deleteRe
-cursively(DefaultDeleter.java
-:66)
-		at org.gradle.internal.exec
-ution.steps.HandleStaleOutput
-sStep$2.run(HandleStaleOutput
-sStep.java:104)
-		at org.gradle.internal.oper
-ations.DefaultBuildOperationR
-unner$1.execute(DefaultBuildO
-perationRunner.java:29)
-		at org.gradle.internal.oper
-ations.DefaultBuildOperationR
-unner$1.execute(DefaultBuildO
-perationRunner.java:26)
-		at org.gradle.internal.oper
-ations.DefaultBuildOperationR
-unner$2.execute(DefaultBuildO
-perationRunner.java:66)
-		at org.gradle.internal.oper
-ations.DefaultBuildOperationR
-unner$2.execute(DefaultBuildO
-perationRunner.java:59)
-		at org.gradle.internal.oper
-ations.DefaultBuildOperationR
-unner.execute(DefaultBuildOpe
-rationRunner.java:166)
-		at org.gradle.internal.oper
-ations.DefaultBuildOperationR
-unner.execute(DefaultBuildOpe
-rationRunner.java:59)
-		at org.gradle.internal.oper
-ations.DefaultBuildOperationR
-unner.run(DefaultBuildOperati
-onRunner.java:47)
-		at org.gradle.internal.exec
-ution.steps.HandleStaleOutput
-sStep.cleanupStaleOutputs(Han
-dleStaleOutputsStep.java:99)
-		at org.gradle.internal.exec
-ution.steps.HandleStaleOutput
-sStep.execute(HandleStaleOutp
-utsStep.java:73)
-		at org.gradle.internal.exec
-ution.steps.HandleStaleOutput
-sStep.execute(HandleStaleOutp
-utsStep.java:41)
-		at org.gradle.internal.exec
-ution.steps.AssignMutableWork
-spaceStep.lambda$execute$0(As
-signMutableWorkspaceStep.java
-:35)
-		at org.gradle.api.internal.
-tasks.execution.TaskExecution
-$4.withWorkspace(TaskExecutio
-n.java:297)
-		at org.gradle.internal.exec
-ution.steps.AssignMutableWork
-spaceStep.execute(AssignMutab
-leWorkspaceStep.java:31)
-		at org.gradle.internal.exec
-ution.steps.AssignMutableWork
-spaceStep.execute(AssignMutab
-leWorkspaceStep.java:22)
-		at org.gradle.internal.exec
-ution.steps.ChoosePipelineSte
-p.execute(ChoosePipelineStep.
-java:40)
-		at org.gradle.internal.exec
-ution.steps.ChoosePipelineSte
-p.execute(ChoosePipelineStep.
-java:23)
-		at org.gradle.internal.exec
-ution.steps.ExecuteWorkBuildO
-perationFiringStep.lambda$exe
-cute$2(ExecuteWorkBuildOperat
-ionFiringStep.java:67)
-		at java.base/java.util.Opti
-onal.orElseGet(Optional.java:
-364)
-		at org.gradle.internal.exec
-ution.steps.ExecuteWorkBuildO
-perationFiringStep.execute(Ex
-ecuteWorkBuildOperationFiring
-Step.java:67)
-		at org.gradle.internal.exec
-ution.steps.ExecuteWorkBuildO
-perationFiringStep.execute(Ex
-ecuteWorkBuildOperationFiring
-Step.java:39)
-		at org.gradle.internal.exec
-ution.steps.IdentityCacheStep
-.execute(IdentityCacheStep.ja
-va:46)
-		at org.gradle.internal.exec
-ution.steps.IdentityCacheStep
-.execute(IdentityCacheStep.ja
-va:34)
-		at org.gradle.internal.exec
-ution.steps.IdentifyStep.exec
-ute(IdentifyStep.java:47)
-		at org.gradle.internal.exec
-ution.steps.IdentifyStep.exec
-ute(IdentifyStep.java:34)
-		at org.gradle.internal.exec
-ution.impl.DefaultExecutionEn
-gine$1.execute(DefaultExecuti
-onEngine.java:64)
-		at org.gradle.api.internal.
-tasks.execution.ExecuteAction
-sTaskExecuter.executeIfValid(
-ExecuteActionsTaskExecuter.ja
-va:132)
-		at org.gradle.api.internal.
-tasks.execution.ExecuteAction
-sTaskExecuter.execute(Execute
-ActionsTaskExecuter.java:121)
-		at org.gradle.api.internal.
-tasks.execution.ProblemsTaskP
-athTrackingTaskExecuter.execu
-te(ProblemsTaskPathTrackingTa
-skExecuter.java:41)
-		at org.gradle.api.internal.
-tasks.execution.FinalizePrope
-rtiesTaskExecuter.execute(Fin
-alizePropertiesTaskExecuter.j
-ava:46)
-		at org.gradle.api.internal.
-tasks.execution.ResolveTaskEx
-ecutionModeExecuter.execute(R
-esolveTaskExecutionModeExecut
-er.java:51)
-		at org.gradle.api.internal.
-tasks.execution.SkipTaskWithN
-oActionsExecuter.execute(Skip
-TaskWithNoActionsExecuter.jav
-a:57)
-		at org.gradle.api.internal.
-tasks.execution.SkipOnlyIfTas
-kExecuter.execute(SkipOnlyIfT
-askExecuter.java:74)
-		at org.gradle.api.internal.
-tasks.execution.CatchExceptio
-nTaskExecuter.execute(CatchEx
-ceptionTaskExecuter.java:36)
-		at org.gradle.api.internal.
-tasks.execution.EventFiringTa
-skExecuter$1.executeTask(Even
-tFiringTaskExecuter.java:77)
-		at org.gradle.api.internal.
-tasks.execution.EventFiringTa
-skExecuter$1.call(EventFiring
-TaskExecuter.java:55)
-		at org.gradle.api.internal.
-tasks.execution.EventFiringTa
-skExecuter$1.call(EventFiring
-TaskExecuter.java:52)
-		at org.gradle.internal.oper
-ations.DefaultBuildOperationR
-unner$CallableBuildOperationW
-orker.execute(DefaultBuildOpe
-rationRunner.java:209)
-		at org.gradle.internal.oper
-ations.DefaultBuildOperationR
-unner$CallableBuildOperationW
-orker.execute(DefaultBuildOpe
-rationRunner.java:204)
-		at org.gradle.internal.oper
-ations.DefaultBuildOperationR
-unner$2.execute(DefaultBuildO
-perationRunner.java:66)
-		at org.gradle.internal.oper
-ations.DefaultBuildOperationR
-unner$2.execute(DefaultBuildO
-perationRunner.java:59)
-		at org.gradle.internal.oper
-ations.DefaultBuildOperationR
-unner.execute(DefaultBuildOpe
-rationRunner.java:166)
-		at org.gradle.internal.oper
-ations.DefaultBuildOperationR
-unner.execute(DefaultBuildOpe
-rationRunner.java:59)
-		at org.gradle.internal.oper
-ations.DefaultBuildOperationR
-unner.call(DefaultBuildOperat
-ionRunner.java:53)
-		at org.gradle.api.internal.
-tasks.execution.EventFiringTa
-skExecuter.execute(EventFirin
-gTaskExecuter.java:52)
-		at org.gradle.execution.pla
-n.LocalTaskNodeExecutor.execu
-te(LocalTaskNodeExecutor.java
-:45)
-		at org.gradle.execution.tas
-kgraph.DefaultTaskExecutionGr
-aph$InvokeNodeExecutorsAction
-.execute(DefaultTaskExecution
-Graph.java:347)
-		at org.gradle.execution.tas
-kgraph.DefaultTaskExecutionGr
-aph$InvokeNodeExecutorsAction
-.execute(DefaultTaskExecution
-Graph.java:334)
-		at org.gradle.execution.tas
-kgraph.DefaultTaskExecutionGr
-aph$BuildOperationAwareExecut
-ionAction.lambda$execute$0(De
-faultTaskExecutionGraph.java:
-330)
-		at org.gradle.internal.oper
-ations.CurrentBuildOperationR
-ef.with(CurrentBuildOperation
-Ref.java:84)
-		at org.gradle.execution.tas
-kgraph.DefaultTaskExecutionGr
-aph$BuildOperationAwareExecut
-ionAction.execute(DefaultTask
-ExecutionGraph.java:330)
-		at org.gradle.execution.tas
-kgraph.DefaultTaskExecutionGr
-aph$BuildOperationAwareExecut
-ionAction.execute(DefaultTask
-ExecutionGraph.java:319)
-		at org.gradle.execution.pla
-n.DefaultPlanExecutor$Executo
-rWorker.execute(DefaultPlanEx
-ecutor.java:459)
-		at org.gradle.execution.pla
-n.DefaultPlanExecutor$Executo
-rWorker.run(DefaultPlanExecut
-or.java:376)
-		at org.gradle.internal.conc
-urrent.ExecutorPolicy$CatchAn
-dRecordFailures.onExecute(Exe
-cutorPolicy.java:64)
-		at org.gradle.internal.conc
-urrent.AbstractManagedExecuto
-r$1.run(AbstractManagedExecut
-or.java:47)
-		at java.base/java.util.conc
-urrent.ThreadPoolExecutor.run
-Worker(ThreadPoolExecutor.jav
-a:1136)
-		at java.base/java.util.conc
-urrent.ThreadPoolExecutor$Wor
-ker.run(ThreadPoolExecutor.ja
-va:635)
-		at java.base/java.lang.Thre
-ad.run(Thread.java:840)
-	Suppressed: java.nio.file.Fi
-leSystemException: D:\Office 
-Work\Projects\POC\Triply\node
-_modules\react-native-gesture
--handler\android\build\interm
-ediates\cxx\Debug\3573191k\lo
-gs\x86_64\configure_stdout.tx
-t: The process cannot access 
-the file because it is being 
-used by another process
-		at java.base/sun.nio.fs.Win
-dowsException.translateToIOEx
-ception(WindowsException.java
-:92)
-		at java.base/sun.nio.fs.Win
-dowsException.rethrowAsIOExce
-ption(WindowsException.java:1
-03)
-		at java.base/sun.nio.fs.Win
-dowsException.rethrowAsIOExce
-ption(WindowsException.java:1
-08)
-		at java.base/sun.nio.fs.Win
-dowsFileSystemProvider.implDe
-lete(WindowsFileSystemProvide
-r.java:275)
-		at java.base/sun.nio.fs.Abs
-tractFileSystemProvider.delet
-eIfExists(AbstractFileSystemP
-rovider.java:110)
-		at java.base/java.nio.file.
-Files.deleteIfExists(Files.ja
-va:1191)
-		at org.gradle.internal.file
-.impl.DefaultDeleter.deleteFi
-le(DefaultDeleter.java:198)
-		at org.gradle.internal.file
-.impl.DefaultDeleter.tryHardT
-oDelete(DefaultDeleter.java:1
-86)
-		at org.gradle.internal.file
-.impl.DefaultDeleter.deleteRe
-cursively(DefaultDeleter.java
-:143)
-		at org.gradle.internal.file
-.impl.DefaultDeleter.deleteRe
-cursively(DefaultDeleter.java
-:134)
-		at org.gradle.internal.file
-.impl.DefaultDeleter.deleteRe
-cursively(DefaultDeleter.java
-:115)
-		at org.gradle.internal.file
-.impl.DefaultDeleter.deleteRe
-cursively(DefaultDeleter.java
-:72)
-		at org.gradle.internal.file
-.impl.DefaultDeleter.deleteRe
-cursively(DefaultDeleter.java
-:66)
-		at org.gradle.internal.exec
-ution.steps.HandleStaleOutput
-sStep$2.run(HandleStaleOutput
-sStep.java:104)
-		at org.gradle.internal.oper
-ations.DefaultBuildOperationR
-unner$1.execute(DefaultBuildO
-perationRunner.java:29)
-		at org.gradle.internal.oper
-ations.DefaultBuildOperationR
-unner$1.execute(DefaultBuildO
-perationRunner.java:26)
-		at org.gradle.internal.oper
-ations.DefaultBuildOperationR
-unner$2.execute(DefaultBuildO
-perationRunner.java:66)
-		at org.gradle.internal.oper
-ations.DefaultBuildOperationR
-unner$2.execute(DefaultBuildO
-perationRunner.java:59)
-		at org.gradle.internal.oper
-ations.DefaultBuildOperationR
-unner.execute(DefaultBuildOpe
-rationRunner.java:166)
-		at org.gradle.internal.oper
-ations.DefaultBuildOperationR
-unner.execute(DefaultBuildOpe
-rationRunner.java:59)
-		at org.gradle.internal.oper
-ations.DefaultBuildOperationR
-unner.run(DefaultBuildOperati
-onRunner.java:47)
-		at org.gradle.internal.exec
-ution.steps.HandleStaleOutput
-sStep.cleanupStaleOutputs(Han
-dleStaleOutputsStep.java:99)
-		at org.gradle.internal.exec
-ution.steps.HandleStaleOutput
-sStep.execute(HandleStaleOutp
-utsStep.java:73)
-		at org.gradle.internal.exec
-ution.steps.HandleStaleOutput
-sStep.execute(HandleStaleOutp
-utsStep.java:41)
-		at org.gradle.internal.exec
-ution.steps.AssignMutableWork
-spaceStep.lambda$execute$0(As
-signMutableWorkspaceStep.java
-:35)
-
 Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
 
 You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
 
 For more on this, please refer to https://docs.gradle.org/9.0.0/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
-259 actionable tasks: 47 executed, 212 up-to-date
-		at org.gradle.api.internal.
-tasks.execution.TaskExecution
-$4.withWorkspace(TaskExecutio
-n.java:297)
-		at org.gradle.internal.exec
-ution.steps.AssignMutableWork
-spaceStep.execute(AssignMutab
-leWorkspaceStep.java:31)
-		at org.gradle.internal.exec
-ution.steps.AssignMutableWork
-spaceStep.execute(AssignMutab
-leWorkspaceStep.java:22)
-		at org.gradle.internal.exec
-ution.steps.ChoosePipelineSte
-p.execute(ChoosePipelineStep.
-java:40)
-		at org.gradle.internal.exec
-ution.steps.ChoosePipelineSte
-p.execute(ChoosePipelineStep.
-java:23)
-		at org.gradle.internal.exec
-ution.steps.ExecuteWorkBuildO
-perationFiringStep.lambda$exe
-cute$2(ExecuteWorkBuildOperat
-ionFiringStep.java:67)
-		at java.base/java.util.Opti
-onal.orElseGet(Optional.java:
-364)
-		at org.gradle.internal.exec
-ution.steps.ExecuteWorkBuildO
-perationFiringStep.execute(Ex
-ecuteWorkBuildOperationFiring
-Step.java:67)
-		at org.gradle.internal.exec
-ution.steps.ExecuteWorkBuildO
-perationFiringStep.execute(Ex
-ecuteWorkBuildOperationFiring
-Step.java:39)
-		at org.gradle.internal.exec
-ution.steps.IdentityCacheStep
-.execute(IdentityCacheStep.ja
-va:46)
-		at org.gradle.internal.exec
-ution.steps.IdentityCacheStep
-.execute(IdentityCacheStep.ja
-va:34)
-		at org.gradle.internal.exec
-ution.steps.IdentifyStep.exec
-ute(IdentifyStep.java:47)
-		at org.gradle.internal.exec
-ution.steps.IdentifyStep.exec
-ute(IdentifyStep.java:34)
-		at org.gradle.internal.exec
-ution.impl.DefaultExecutionEn
-gine$1.execute(DefaultExecuti
-onEngine.java:64)
-		at org.gradle.api.internal.
-tasks.execution.ExecuteAction
-sTaskExecuter.executeIfValid(
-ExecuteActionsTaskExecuter.ja
-va:132)
-		at org.gradle.api.internal.
-tasks.execution.ExecuteAction
-sTaskExecuter.execute(Execute
-ActionsTaskExecuter.java:121)
-		at org.gradle.api.internal.
-tasks.execution.ProblemsTaskP
-athTrackingTaskExecuter.execu
-te(ProblemsTaskPathTrackingTa
-skExecuter.java:41)
-		at org.gradle.api.internal.
-tasks.execution.FinalizePrope
-rtiesTaskExecuter.execute(Fin
-alizePropertiesTaskExecuter.j
-ava:46)
-		at org.gradle.api.internal.
-tasks.execution.ResolveTaskEx
-ecutionModeExecuter.execute(R
-esolveTaskExecutionModeExecut
-er.java:51)
-		at org.gradle.api.internal.
-tasks.execution.SkipTaskWithN
-oActionsExecuter.execute(Skip
-TaskWithNoActionsExecuter.jav
-a:57)
-		at org.gradle.api.internal.
-tasks.execution.SkipOnlyIfTas
-kExecuter.execute(SkipOnlyIfT
-askExecuter.java:74)
-		at org.gradle.api.internal.
-tasks.execution.CatchExceptio
-nTaskExecuter.execute(CatchEx
-ceptionTaskExecuter.java:36)
-		at org.gradle.api.internal.
-tasks.execution.EventFiringTa
-skExecuter$1.executeTask(Even
-tFiringTaskExecuter.java:77)
-		at org.gradle.api.internal.
-tasks.execution.EventFiringTa
-skExecuter$1.call(EventFiring
-TaskExecuter.java:55)
-		at org.gradle.api.internal.
-tasks.execution.EventFiringTa
-skExecuter$1.call(EventFiring
-TaskExecuter.java:52)
-		at org.gradle.internal.oper
-ations.DefaultBuildOperationR
-unner$CallableBuildOperationW
-orker.execute(DefaultBuildOpe
-rationRunner.java:209)
-		at org.gradle.internal.oper
-ations.DefaultBuildOperationR
-unner$CallableBuildOperationW
-orker.execute(DefaultBuildOpe
-rationRunner.java:204)
-		at org.gradle.internal.oper
-ations.DefaultBuildOperationR
-unner$2.execute(DefaultBuildO
-perationRunner.java:66)
-		at org.gradle.internal.oper
-ations.DefaultBuildOperationR
-unner$2.execute(DefaultBuildO
-perationRunner.java:59)
-		at org.gradle.internal.oper
-ations.DefaultBuildOperationR
-unner.execute(DefaultBuildOpe
-rationRunner.java:166)
-		at org.gradle.internal.oper
-ations.DefaultBuildOperationR
-unner.execute(DefaultBuildOpe
-rationRunner.java:59)
-		at org.gradle.internal.oper
-ations.DefaultBuildOperationR
-unner.call(DefaultBuildOperat
-ionRunner.java:53)
-		at org.gradle.api.internal.
-tasks.execution.EventFiringTa
-skExecuter.execute(EventFirin
-gTaskExecuter.java:52)
-		at org.gradle.execution.pla
-n.LocalTaskNodeExecutor.execu
-te(LocalTaskNodeExecutor.java
-:45)
-		at org.gradle.execution.tas
-kgraph.DefaultTaskExecutionGr
-aph$InvokeNodeExecutorsAction
-.execute(DefaultTaskExecution
-Graph.java:347)
-		at org.gradle.execution.tas
-kgraph.DefaultTaskExecutionGr
-aph$InvokeNodeExecutorsAction
-.execute(DefaultTaskExecution
-Graph.java:334)
-		at org.gradle.execution.tas
-kgraph.DefaultTaskExecutionGr
-aph$BuildOperationAwareExecut
-ionAction.lambda$execute$0(De
-faultTaskExecutionGraph.java:
-330)
-		at org.gradle.internal.oper
-ations.CurrentBuildOperationR
-ef.with(CurrentBuildOperation
-Ref.java:84)
-		at org.gradle.execution.tas
-kgraph.DefaultTaskExecutionGr
-aph$BuildOperationAwareExecut
-ionAction.execute(DefaultTask
-ExecutionGraph.java:330)
-		at org.gradle.execution.tas
-kgraph.DefaultTaskExecutionGr
-aph$BuildOperationAwareExecut
-ionAction.execute(DefaultTask
-ExecutionGraph.java:319)
-		at org.gradle.execution.pla
-n.DefaultPlanExecutor$Executo
-rWorker.execute(DefaultPlanEx
-ecutor.java:459)
-		at org.gradle.execution.pla
-n.DefaultPlanExecutor$Executo
-rWorker.run(DefaultPlanExecut
-or.java:376)
-		at org.gradle.internal.conc
-urrent.ExecutorPolicy$CatchAn
-dRecordFailures.onExecute(Exe
-cutorPolicy.java:64)
-		at org.gradle.internal.conc
-urrent.AbstractManagedExecuto
-r$1.run(AbstractManagedExecut
-or.java:47)
-		at java.base/java.util.conc
-urrent.ThreadPoolExecutor.run
-Worker(ThreadPoolExecutor.jav
-a:1136)
-		at java.base/java.util.conc
-urrent.ThreadPoolExecutor$Wor
-ker.run(ThreadPoolExecutor.ja
-va:635)
-		at java.base/java.lang.Thre
-ad.run(Thread.java:840)
+158 actionable tasks: 4 executed, 154 up-to-date
 
-
-BUILD FAILED in 3m 12s
+BUILD FAILED in 3s
