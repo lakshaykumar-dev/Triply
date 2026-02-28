@@ -1,17 +1,42 @@
-import React, { useMemo } from 'react';
+import React, { useMemo, useState, useCallback } from 'react';
 import { View, StyleSheet, Text, SafeAreaView, StatusBar, ScrollView, TouchableOpacity, Linking } from 'react-native';
 import CalendarPicker from 'react-native-calendar-picker';
-import { useStateContext } from '../StateContext';
-import { useNavigation } from '@react-navigation/native';
+import { useNavigation, useFocusEffect } from '@react-navigation/native';
 import { NativeStackNavigationProp } from '@react-navigation/native-stack';
 import Feather from 'react-native-vector-icons/Feather';
 import { RootStackParamList } from '../navigation/types';
+import { getDbConnection, loadItinerary } from '../Database';
+import { ItineraryItems } from '../StateContext';
 
 type NavigationProp = NativeStackNavigationProp<RootStackParamList, 'Dashboard'>;
 
 export default function DashboardScreen() {
-  const { itinerary } = useStateContext();
+  const [itinerary, setItinerary] = useState<ItineraryItems>({});
   const navigation = useNavigation<NavigationProp>();
+
+  useFocusEffect(
+    useCallback(() => {
+      let isActive = true;
+
+      const fetchItinerary = async () => {
+        try {
+          const db = await getDbConnection();
+          const data = await loadItinerary(db);
+          if (isActive) {
+            setItinerary(data);
+          }
+        } catch (error) {
+          console.error("Failed to load itinerary from SQLite:", error);
+        }
+      };
+
+      fetchItinerary();
+
+      return () => {
+        isActive = false;
+      };
+    }, [])
+  );
 
   const todayString = useMemo(() => {
     const d = new Date();
@@ -27,8 +52,9 @@ export default function DashboardScreen() {
     return Object.keys(itinerary)
       .filter((date) => itinerary[date] && itinerary[date].length > 0)
       .map((date) => {
+        const [year, month, day] = date.split('-');
         return {
-          date: new Date(date),
+          date: new Date(Number(year), Number(month) - 1, Number(day), 12, 0, 0),
           style: { backgroundColor: '#E0F2FE', borderRadius: 20 },
           textStyle: { fontWeight: 'bold' as const, color: '#0369A1' }
         };
@@ -37,7 +63,6 @@ export default function DashboardScreen() {
 
   const onDateChange = (date: any) => {
     if (date) {
-      // Create a local YYYY-MM-DD string that isn't distorted by UTC shifts
       const d = new Date(date);
       const year = d.getFullYear();
       const month = String(d.getMonth() + 1).padStart(2, '0');
@@ -47,6 +72,11 @@ export default function DashboardScreen() {
       navigation.navigate('Itinerary', { date: dateString });
     }
   };
+
+  // Generate a key that changes when the number of dates with items changes to force CalendarPicker to re-render
+  const calendarKey = useMemo(() => {
+    return Object.keys(itinerary).filter(d => itinerary[d] && itinerary[d].length > 0).join(',');
+  }, [itinerary]);
 
   return (
     <SafeAreaView style={styles.container}>
@@ -59,6 +89,7 @@ export default function DashboardScreen() {
       
       <View style={styles.calendarContainer}>
         <CalendarPicker
+          key={calendarKey}
           onDateChange={onDateChange}
           customDatesStyles={customDatesStyles}
           showDayStragglers={true}
@@ -116,7 +147,7 @@ export default function DashboardScreen() {
                  </TouchableOpacity>
                )}
                <TouchableOpacity onPress={() => navigation.navigate('Itinerary', { date: todayString })} style={styles.iconButton}>
-                 <Feather name="edit-2" size={18} color="#64748B" />
+                 <Feather name="chevron-right" size={18} color="#64748B" />
                </TouchableOpacity>
             </View>
           ))

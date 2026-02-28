@@ -1,34 +1,54 @@
-import React, { useState } from 'react';
-import { View, Text, TextInput, Button, StyleSheet, TouchableOpacity, Linking, Modal, Alert } from 'react-native';
+import React, { useState, useEffect } from 'react';
+import { View, Text, TextInput, StyleSheet, TouchableOpacity, Linking, Modal, Alert } from 'react-native';
 import DraggableFlatList, { ScaleDecorator, RenderItemParams } from 'react-native-draggable-flatlist';
 import { GestureHandlerRootView } from 'react-native-gesture-handler';
 import { RouteProp, useRoute } from '@react-navigation/native';
 import { RootStackParamList } from '../navigation/types';
-import { useStateContext, Place } from '../StateContext';
 import Feather from 'react-native-vector-icons/Feather';
+import { getDbConnection, getPlacesByDate, dbAddPlace, dbUpdatePlace, dbRemovePlace, dbTogglePlaceDone, dbUpdatePlacesOrder } from '../Database';
+import { Place } from '../StateContext';
+import { v4 as uuidv4 } from 'uuid';
+import { SQLiteDatabase } from 'react-native-sqlite-storage';
 
 type ItineraryScreenRouteProp = RouteProp<RootStackParamList, 'Itinerary'>;
 
 export default function ItineraryScreen() {
   const route = useRoute<ItineraryScreenRouteProp>();
   const { date } = route.params;
-  const { itinerary, addPlace, updatePlacesOrder, removePlace, editPlace, togglePlaceDone } = useStateContext();
+
+  const [places, setPlaces] = useState<Place[]>([]);
+  const [db, setDb] = useState<SQLiteDatabase | null>(null);
 
   const [name, setName] = useState('');
   const [url, setUrl] = useState('');
-
-  const places = itinerary[date] || [];
 
   const [editModalVisible, setEditModalVisible] = useState(false);
   const [editingPlaceId, setEditingPlaceId] = useState<string | null>(null);
   const [editName, setEditName] = useState('');
   const [editUrl, setEditUrl] = useState('');
 
-  const handleAddPlace = () => {
-    if (name.trim()) {
-      addPlace(date, url.trim(), name.trim());
+  useEffect(() => {
+    const loadData = async () => {
+      try {
+        const connection = await getDbConnection();
+        setDb(connection);
+        const fetchedPlaces = await getPlacesByDate(connection, date);
+        setPlaces(fetchedPlaces);
+      } catch (err) {
+        console.error("Error loading SQLite db for itinerary:", err);
+      }
+    };
+    loadData();
+  }, [date]);
+
+  const handleAddPlace = async () => {
+    if (name.trim() && db) {
+      const newPlace: Place = { id: uuidv4(), url: url.trim(), name: name.trim(), isDone: false };
+      const updatedPlaces = [...places, newPlace];
+      setPlaces(updatedPlaces);
       setName('');
       setUrl('');
+      await dbAddPlace(db, date, newPlace, updatedPlaces.length - 1);
     }
   };
 
@@ -39,9 +59,10 @@ export default function ItineraryScreen() {
     setEditModalVisible(true);
   };
 
-  const handleEditSave = () => {
-    if (editingPlaceId && editName.trim()) {
-      editPlace(date, editingPlaceId, editName.trim(), editUrl.trim());
+  const handleEditSave = async () => {
+    if (editingPlaceId && editName.trim() && db) {
+      setPlaces(prev => prev.map(p => p.id === editingPlaceId ? { ...p, name: editName.trim(), url: editUrl.trim() } : p));
+      await dbUpdatePlace(db, editingPlaceId, editName.trim(), editUrl.trim());
       setEditModalVisible(false);
       setEditingPlaceId(null);
     }
@@ -51,16 +72,40 @@ export default function ItineraryScreen() {
     Linking.openURL(link).catch(err => console.error("Couldn't load page", err));
   };
 
+  const removePlaceAction = async (id: string) => {
+    if (db) {
+      setPlaces(prev => prev.filter(p => p.id !== id));
+      await dbRemovePlace(db, id);
+    }
+  };
+
   const confirmDelete = (id: string, name: string) => {
     Alert.alert(
       "Remove Place",
       `Are you sure you want to remove ${name} from your itinerary?`,
       [
         { text: "Cancel", style: "cancel" },
-        { text: "Remove", style: "destructive", onPress: () => removePlace(date, id) }
+        { text: "Remove", style: "destructive", onPress: () => removePlaceAction(id) }
       ],
       { cancelable: true }
     );
+  };
+
+  const handleToggleDone = async (id: string) => {
+    if (db) {
+      const place = places.find(p => p.id === id);
+      if (place) {
+        setPlaces(prev => prev.map(p => p.id === id ? { ...p, isDone: !p.isDone } : p));
+        await dbTogglePlaceDone(db, id, !place.isDone);
+      }
+    }
+  };
+
+  const handleDragEnd = async (newPlaces: Place[]) => {
+    setPlaces(newPlaces);
+    if (db) {
+      await dbUpdatePlacesOrder(db, newPlaces);
+    }
   };
 
   const renderItem = ({ item, drag, isActive }: RenderItemParams<Place>) => {
@@ -90,7 +135,7 @@ export default function ItineraryScreen() {
           <TouchableOpacity onPress={() => confirmDelete(item.id, item.name)} style={styles.iconButton}>
             <Feather name="trash-2" style={[styles.iconStyles, { color: '#EF4444' }]} />
           </TouchableOpacity>
-          <TouchableOpacity onPress={() => togglePlaceDone(date, item.id)} style={styles.doneButton}>
+          <TouchableOpacity onPress={() => handleToggleDone(item.id)} style={styles.doneButton}>
             <Feather 
               name={item.isDone ? 'check-circle' : 'circle'} 
               style={[styles.doneIcon, item.isDone && styles.doneIconActive]} 
@@ -133,7 +178,7 @@ export default function ItineraryScreen() {
 
       <DraggableFlatList
         data={places}
-        onDragEnd={({ data }) => updatePlacesOrder(date, data)}
+        onDragEnd={({ data }) => handleDragEnd(data)}
         keyExtractor={(item) => item.id}
         renderItem={renderItem}
         contentContainerStyle={styles.listContainer}
