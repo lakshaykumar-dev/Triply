@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
-import { View, Text, TextInput, StyleSheet, TouchableOpacity, Linking, Modal, Alert } from 'react-native';
+import { View, Text, TextInput, StyleSheet, TouchableOpacity, Linking, Modal, Alert, KeyboardAvoidingView, Platform } from 'react-native';
 import DraggableFlatList, { ScaleDecorator, RenderItemParams } from 'react-native-draggable-flatlist';
-import { GestureHandlerRootView } from 'react-native-gesture-handler';
+import { GestureHandlerRootView, Swipeable } from 'react-native-gesture-handler';
 import { RouteProp, useRoute } from '@react-navigation/native';
 import { RootStackParamList } from '../navigation/types';
 import Feather from 'react-native-vector-icons/Feather';
@@ -19,6 +19,7 @@ export default function ItineraryScreen() {
   const [places, setPlaces] = useState<Place[]>([]);
   const [db, setDb] = useState<SQLiteDatabase | null>(null);
 
+  const [addModalVisible, setAddModalVisible] = useState(false);
   const [name, setName] = useState('');
   const [url, setUrl] = useState('');
 
@@ -41,6 +42,12 @@ export default function ItineraryScreen() {
     loadData();
   }, [date]);
 
+  const openAddModal = () => {
+    setName('');
+    setUrl('');
+    setAddModalVisible(true);
+  };
+
   const handleAddPlace = async () => {
     if (name.trim() && db) {
       const newPlace: Place = { id: uuidv4(), url: url.trim(), name: name.trim(), isDone: false };
@@ -48,6 +55,7 @@ export default function ItineraryScreen() {
       setPlaces(updatedPlaces);
       setName('');
       setUrl('');
+      setAddModalVisible(false);
       await dbAddPlace(db, date, newPlace, updatedPlaces.length - 1);
     }
   };
@@ -122,45 +130,63 @@ export default function ItineraryScreen() {
       waypoints = `&waypoints=${encodeURIComponent(waypointsArray.join('|'))}`;
     }
 
-    // Omitting origin defaults to the user's current GPS location in Google Maps
     const mapUrl = `https://www.google.com/maps/dir/?api=1&destination=${destination}${waypoints}`;
-    
     Linking.openURL(mapUrl).catch(err => console.error("Couldn't open maps", err));
   };
+
+  const renderRightActions = (item: Place) => (
+    <View style={styles.swipeActionsContainer}>
+      <TouchableOpacity 
+        style={[styles.swipeAction, styles.editAction]} 
+        onPress={() => openEditModal(item)}
+      >
+        <Feather name="edit-2" style={styles.swipeActionIcon} />
+      </TouchableOpacity>
+      <TouchableOpacity 
+        style={[styles.swipeAction, styles.deleteAction]} 
+        onPress={() => confirmDelete(item.id, item.name)}
+      >
+        <Feather name="trash-2" style={styles.swipeActionIcon} />
+      </TouchableOpacity>
+    </View>
+  );
 
   const renderItem = ({ item, drag, isActive }: RenderItemParams<Place>) => {
     return (
       <ScaleDecorator>
-        <View
-          style={[
-            styles.item,
-            { backgroundColor: isActive ? '#f0f0f0' : '#ffffff' },
-          ]}
-        >
-          <TouchableOpacity onLongPress={drag} onPressIn={drag} style={styles.dragHandle}>
-            <Feather name="menu" style={styles.dragIcon} />
-          </TouchableOpacity>
-          <View style={styles.itemContent}>
-            <Text style={[styles.itemName, item.isDone && styles.itemNameDone]}>{item.name}</Text>
-            {!!item.url && <Text style={styles.itemUrl} numberOfLines={1}>{item.url}</Text>}
-          </View>
-          {!!item.url && (
-            <TouchableOpacity onPress={() => openUrl(item.url)} style={styles.iconButton}>
-              <Feather name="map-pin" style={styles.iconStyles} />
-            </TouchableOpacity>
-          )}
-          <TouchableOpacity onPress={() => openEditModal(item)} style={styles.iconButton}>
-            <Feather name="edit-2" style={styles.iconStyles} />
-          </TouchableOpacity>
-          <TouchableOpacity onPress={() => confirmDelete(item.id, item.name)} style={styles.iconButton}>
-            <Feather name="trash-2" style={[styles.iconStyles, { color: '#EF4444' }]} />
-          </TouchableOpacity>
-          <TouchableOpacity onPress={() => handleToggleDone(item.id)} style={styles.doneButton}>
-            <Feather 
-              name={item.isDone ? 'check-circle' : 'circle'} 
-              style={[styles.doneIcon, item.isDone && styles.doneIconActive]} 
-            />
-          </TouchableOpacity>
+        <View style={styles.swipeableContainer}>
+          <Swipeable renderRightActions={() => renderRightActions(item)}>
+            <View
+              style={[
+                styles.item,
+                { backgroundColor: isActive ? '#f0f0f0' : '#ffffff' },
+              ]}
+            >
+              <TouchableOpacity onLongPress={drag} onPressIn={drag} style={styles.dragHandle}>
+                <Feather name="menu" style={styles.dragIcon} />
+              </TouchableOpacity>
+              
+              <View style={styles.itemContent}>
+                <Text style={[styles.itemName, item.isDone && styles.itemNameDone]}>{item.name}</Text>
+                {!!item.url && <Text style={styles.itemUrl} numberOfLines={1}>{item.url}</Text>}
+              </View>
+              
+              <View style={styles.mapPinContainer}>
+                {!!item.url && (
+                  <TouchableOpacity onPress={() => openUrl(item.url)} style={styles.iconButton}>
+                    <Feather name="map-pin" style={styles.iconStyles} />
+                  </TouchableOpacity>
+                )}
+              </View>
+
+              <TouchableOpacity onPress={() => handleToggleDone(item.id)} style={styles.doneButton}>
+                <Feather 
+                  name={item.isDone ? 'check-circle' : 'circle'} 
+                  style={[styles.doneIcon, item.isDone && styles.doneIconActive]} 
+                />
+              </TouchableOpacity>
+            </View>
+          </Swipeable>
         </View>
       </ScaleDecorator>
     );
@@ -170,30 +196,15 @@ export default function ItineraryScreen() {
     <GestureHandlerRootView style={styles.container}>
       <Text style={styles.header}>Itinerary for {date}</Text>
 
-      <View style={styles.inputContainer}>
-        <TextInput
-          style={styles.input}
-          placeholder="Place Name (e.g., Eiffel Tower)"
-          placeholderTextColor="#888"
-          value={name}
-          onChangeText={setName}
+      <View style={{ flex: 1 }}>
+        <DraggableFlatList
+          data={places}
+          onDragEnd={({ data }) => handleDragEnd(data)}
+          keyExtractor={(item) => item.id}
+          renderItem={renderItem}
+          contentContainerStyle={styles.listContainer}
+          ListEmptyComponent={<Text style={styles.emptyText}>No places added yet. Add some below!</Text>}
         />
-        <TextInput
-          style={styles.input}
-          placeholder="Google Maps URL (Optional)"
-          placeholderTextColor="#888"
-          value={url}
-          onChangeText={setUrl}
-          autoCapitalize="none"
-          keyboardType="url"
-        />
-        <TouchableOpacity 
-          style={[styles.addButton, !name.trim() && styles.addButtonDisabled]} 
-          onPress={handleAddPlace} 
-          disabled={!name.trim()}
-        >
-          <Text style={styles.addButtonText}>Add Place</Text>
-        </TouchableOpacity>
       </View>
 
       {places.length >= 1 && (
@@ -203,22 +214,66 @@ export default function ItineraryScreen() {
         </TouchableOpacity>
       )}
 
-      <DraggableFlatList
-        data={places}
-        onDragEnd={({ data }) => handleDragEnd(data)}
-        keyExtractor={(item) => item.id}
-        renderItem={renderItem}
-        contentContainerStyle={styles.listContainer}
-        ListEmptyComponent={<Text style={styles.emptyText}>No places added yet. Add some above!</Text>}
-      />
+      <TouchableOpacity style={styles.fab} onPress={openAddModal}>
+        <Feather name="plus" size={24} color="#FFFFFF" />
+      </TouchableOpacity>
 
+      {/* Add Place Modal */}
+      <Modal
+        animationType="slide"
+        transparent={true}
+        visible={addModalVisible}
+        onRequestClose={() => setAddModalVisible(false)}
+      >
+        <KeyboardAvoidingView 
+          style={styles.modalOverlay}
+          behavior={Platform.OS === 'ios' ? 'padding' : undefined}
+        >
+          <View style={styles.modalContent}>
+            <Text style={styles.modalHeader}>Add Place</Text>
+            <TextInput
+              style={styles.input}
+              placeholder="Place Name (e.g., Eiffel Tower)"
+              placeholderTextColor="#888"
+              value={name}
+              onChangeText={setName}
+            />
+            <TextInput
+              style={styles.input}
+              placeholder="Google Maps URL (Optional)"
+              placeholderTextColor="#888"
+              value={url}
+              onChangeText={setUrl}
+              autoCapitalize="none"
+              keyboardType="url"
+            />
+            <View style={styles.modalButtons}>
+              <TouchableOpacity style={styles.modalCancelButton} onPress={() => setAddModalVisible(false)}>
+                <Text style={styles.modalCancelButtonText}>Cancel</Text>
+              </TouchableOpacity>
+              <TouchableOpacity 
+                style={[styles.modalSaveButton, !name.trim() && styles.modalSaveButtonDisabled]} 
+                onPress={handleAddPlace} 
+                disabled={!name.trim()}
+              >
+                <Text style={styles.modalSaveButtonText}>Add</Text>
+              </TouchableOpacity>
+            </View>
+          </View>
+        </KeyboardAvoidingView>
+      </Modal>
+
+      {/* Edit Place Modal */}
       <Modal
         animationType="slide"
         transparent={true}
         visible={editModalVisible}
         onRequestClose={() => setEditModalVisible(false)}
       >
-        <View style={styles.modalOverlay}>
+        <KeyboardAvoidingView
+          style={styles.modalOverlay}
+          behavior={Platform.OS === 'ios' ? 'padding' : undefined}
+        >
           <View style={styles.modalContent}>
             <Text style={styles.modalHeader}>Edit Place</Text>
             <TextInput
@@ -228,15 +283,15 @@ export default function ItineraryScreen() {
               value={editName}
               onChangeText={setEditName}
             />
-              <TextInput
-                style={styles.input}
-                placeholder="Google Maps URL (Optional)"
-                placeholderTextColor="#888"
-                value={editUrl}
-                onChangeText={setEditUrl}
-                autoCapitalize="none"
-                keyboardType="url"
-              />
+            <TextInput
+              style={styles.input}
+              placeholder="Google Maps URL (Optional)"
+              placeholderTextColor="#888"
+              value={editUrl}
+              onChangeText={setEditUrl}
+              autoCapitalize="none"
+              keyboardType="url"
+            />
             <View style={styles.modalButtons}>
               <TouchableOpacity style={styles.modalCancelButton} onPress={() => setEditModalVisible(false)}>
                 <Text style={styles.modalCancelButtonText}>Cancel</Text>
@@ -250,8 +305,9 @@ export default function ItineraryScreen() {
               </TouchableOpacity>
             </View>
           </View>
-        </View>
+        </KeyboardAvoidingView>
       </Modal>
+
     </GestureHandlerRootView>
   );
 }
@@ -269,81 +325,50 @@ const styles = StyleSheet.create({
     color: '#0F172A',
     letterSpacing: 0.5,
   },
-  inputContainer: {
-    marginHorizontal: 16,
-    padding: 20,
-    backgroundColor: '#FFFFFF',
-    borderRadius: 16,
-    elevation: 4,
-    shadowColor: '#64748B',
-    shadowOpacity: 0.1,
-    shadowRadius: 8,
-    shadowOffset: { width: 0, height: 4 },
-    marginBottom: 10,
-  },
-  input: {
-    backgroundColor: '#F1F5F9',
-    padding: 14,
-    marginBottom: 12,
-    borderRadius: 10,
-    color: '#334155',
-    fontSize: 16,
-    fontWeight: '500',
-  },
-  addButton: {
-    backgroundColor: '#3B82F6',
-    padding: 14,
-    borderRadius: 10,
-    alignItems: 'center',
-    marginTop: 4,
-  },
-  addButtonDisabled: {
-    backgroundColor: '#94A3B8',
-  },
-  addButtonText: {
-    color: '#FFFFFF',
-    fontSize: 16,
-    fontWeight: 'bold',
-    letterSpacing: 0.5,
-  },
-  routeButton: {
-    backgroundColor: '#10B981', // Emerald green
-    marginHorizontal: 16,
-    padding: 14,
-    borderRadius: 16,
-    flexDirection: 'row',
-    alignItems: 'center',
-    justifyContent: 'center',
-    marginBottom: 10,
-    elevation: 4,
-    shadowColor: '#10B981',
-    shadowOpacity: 0.2,
-    shadowRadius: 6,
-    shadowOffset: { width: 0, height: 3 },
-  },
-  routeIcon: {
-    marginRight: 8,
-  },
-  routeButtonText: {
-    color: '#FFFFFF',
-    fontSize: 16,
-    fontWeight: 'bold',
-    letterSpacing: 0.5,
-  },
   listContainer: {
     padding: 16,
+    paddingBottom: 80, // Extra padding for FAB
   },
-  item: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    padding: 16,
+  swipeableContainer: {
     marginBottom: 12,
     borderRadius: 12,
+    backgroundColor: '#ffffff', // Ensures actions don't peek out
     elevation: 3,
     shadowColor: '#64748B',
     shadowOpacity: 0.15,
     shadowRadius: 6,
     shadowOffset: { width: 0, height: 3 },
+  },
+  item: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    padding: 16,
+    backgroundColor: '#ffffff',
+    borderRadius: 12,
+  },
+  swipeActionsContainer: {
+    flexDirection: 'row',
+    alignItems: 'stretch',
+    paddingLeft: 4, // create a small gap if needed
+    backgroundColor: '#F8FAFC',
+    borderRadius: 12,
+  },
+  swipeAction: {
+    justifyContent: 'center',
+    alignItems: 'center',
+    width: 60,
+  },
+  editAction: {
+    backgroundColor: '#3B82F6',
+  },
+  deleteAction: {
+    backgroundColor: '#EF4444',
+    borderTopRightRadius: 12,
+    borderBottomRightRadius: 12,
+  },
+  swipeActionIcon: {
+    fontSize: 22,
+    color: '#FFFFFF',
   },
   itemContent: {
     flex: 1,
@@ -367,15 +392,84 @@ const styles = StyleSheet.create({
     fontSize: 16,
     fontWeight: '600',
   },
+  mapPinContainer: {
+    width: 36,
+    alignItems: 'center',
+  },
   iconButton: {
     padding: 8,
-    marginHorizontal: 2,
     backgroundColor: '#F1F5F9',
     borderRadius: 8,
   },
   iconStyles: {
     fontSize: 18,
-    color: '#64748B',
+    color: '#3B82F6',
+  },
+  dragHandle: {
+    paddingRight: 12,
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
+  dragIcon: {
+    fontSize: 22,
+    color: '#94A3B8',
+  },
+  doneButton: {
+    paddingLeft: 8,
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
+  doneIcon: {
+    fontSize: 22,
+    color: '#CBD5E1',
+  },
+  doneIconActive: {
+    color: '#22C55E',
+  },
+  itemNameDone: {
+    textDecorationLine: 'line-through',
+    color: '#94A3B8',
+  },
+  routeButton: {
+    backgroundColor: '#10B981',
+    marginHorizontal: 16,
+    marginBottom: 24,
+    marginTop: 12,
+    padding: 14,
+    borderRadius: 16,
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'center',
+    elevation: 6,
+    shadowColor: '#10B981',
+    shadowOpacity: 0.3,
+    shadowRadius: 8,
+    shadowOffset: { width: 0, height: 4 },
+  },
+  routeIcon: {
+    marginRight: 8,
+  },
+  routeButtonText: {
+    color: '#FFFFFF',
+    fontSize: 16,
+    fontWeight: 'bold',
+    letterSpacing: 0.5,
+  },
+  fab: {
+    position: 'absolute',
+    right: 20,
+    bottom: 110, // Places it safely above the standalone route button
+    backgroundColor: '#3B82F6',
+    width: 56,
+    height: 56,
+    borderRadius: 28,
+    justifyContent: 'center',
+    alignItems: 'center',
+    elevation: 6,
+    shadowColor: '#3B82F6',
+    shadowOpacity: 0.3,
+    shadowRadius: 8,
+    shadowOffset: { width: 0, height: 4 },
   },
   modalOverlay: {
     flex: 1,
@@ -400,6 +494,15 @@ const styles = StyleSheet.create({
     marginBottom: 20,
     textAlign: 'center',
     color: '#1E293B'
+  },
+  input: {
+    backgroundColor: '#F1F5F9',
+    padding: 14,
+    marginBottom: 12,
+    borderRadius: 10,
+    color: '#334155',
+    fontSize: 16,
+    fontWeight: '500',
   },
   modalButtons: {
     flexDirection: 'row',
@@ -434,30 +537,5 @@ const styles = StyleSheet.create({
     color: '#FFFFFF',
     fontWeight: 'bold',
     fontSize: 16,
-  },
-  dragHandle: {
-    paddingRight: 12,
-    justifyContent: 'center',
-    alignItems: 'center',
-  },
-  dragIcon: {
-    fontSize: 22,
-    color: '#94A3B8',
-  },
-  doneButton: {
-    paddingLeft: 8,
-    justifyContent: 'center',
-    alignItems: 'center',
-  },
-  doneIcon: {
-    fontSize: 22,
-    color: '#CBD5E1',
-  },
-  doneIconActive: {
-    color: '#22C55E',
-  },
-  itemNameDone: {
-    textDecorationLine: 'line-through',
-    color: '#94A3B8',
   }
 });
