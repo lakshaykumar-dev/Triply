@@ -186,16 +186,18 @@ export default function ItineraryScreen() {
   };
 
   const handleOpenRoute = () => {
-    if (places.length === 0) {
-      Alert.alert('No places', 'Add at least 1 place to create a route.');
+    const routePlaces = places.filter(p => !p.isDone);
+
+    if (routePlaces.length === 0) {
+      Alert.alert('No places', 'Add at least 1 pending place to create a route.');
       return;
     }
 
-    const destination = encodeURIComponent(getLocationQuery(places[places.length - 1]));
+    const destination = encodeURIComponent(getLocationQuery(routePlaces[routePlaces.length - 1]));
     
     let waypoints = '';
-    if (places.length > 1) {
-      const waypointsArray = places.slice(0, places.length - 1).map(p => getLocationQuery(p));
+    if (routePlaces.length > 1) {
+      const waypointsArray = routePlaces.slice(0, routePlaces.length - 1).map(p => getLocationQuery(p));
       waypoints = `&waypoints=${encodeURIComponent(waypointsArray.join('|'))}`;
     }
 
