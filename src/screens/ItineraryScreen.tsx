@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { View, Text, TextInput, StyleSheet, TouchableOpacity, Linking, Modal, Alert, KeyboardAvoidingView, Platform } from 'react-native';
+import { View, Text, TextInput, StyleSheet, TouchableOpacity, Linking, Modal, Alert, KeyboardAvoidingView, Platform, ActivityIndicator } from 'react-native';
 import DraggableFlatList, { ScaleDecorator, RenderItemParams } from 'react-native-draggable-flatlist';
 import { GestureHandlerRootView, Swipeable } from 'react-native-gesture-handler';
 import { RouteProp, useRoute } from '@react-navigation/native';
@@ -28,6 +28,33 @@ export default function ItineraryScreen() {
   const [editName, setEditName] = useState('');
   const [editUrl, setEditUrl] = useState('');
 
+  const [isSaving, setIsSaving] = useState(false);
+
+  const expandUrl = async (inputUrl: string): Promise<string> => {
+    if (!inputUrl || !inputUrl.includes('goo.gl') && !inputUrl.includes('maps.app.goo.gl')) return inputUrl;
+    try {
+      const response = await fetch(inputUrl, { method: 'HEAD' });
+      if (response.url && response.url !== inputUrl) {
+        return response.url;
+      }
+      if (!response.url || response.url === inputUrl) {
+         const getResponse = await fetch(inputUrl, { method: 'GET' });
+         if (getResponse.url && getResponse.url !== inputUrl) {
+            return getResponse.url;
+         }
+      }
+      return inputUrl;
+    } catch (error) {
+      try {
+        const response = await fetch(inputUrl, { method: 'GET' });
+        return response.url && response.url !== inputUrl ? response.url : inputUrl;
+      } catch (err) {
+        console.warn("Could not expand URL:", err);
+        return inputUrl;
+      }
+    }
+  };
+
   useEffect(() => {
     const loadData = async () => {
       try {
@@ -50,13 +77,16 @@ export default function ItineraryScreen() {
 
   const handleAddPlace = async () => {
     if (name.trim() && db) {
-      const newPlace: Place = { id: uuidv4(), url: url.trim(), name: name.trim(), isDone: false };
+      setIsSaving(true);
+      const finalUrl = await expandUrl(url.trim());
+      const newPlace: Place = { id: uuidv4(), url: finalUrl, name: name.trim(), isDone: false };
       const updatedPlaces = [...places, newPlace];
       setPlaces(updatedPlaces);
       setName('');
       setUrl('');
       setAddModalVisible(false);
       await dbAddPlace(db, date, newPlace, updatedPlaces.length - 1);
+      setIsSaving(false);
     }
   };
 
@@ -69,10 +99,13 @@ export default function ItineraryScreen() {
 
   const handleEditSave = async () => {
     if (editingPlaceId && editName.trim() && db) {
-      setPlaces(prev => prev.map(p => p.id === editingPlaceId ? { ...p, name: editName.trim(), url: editUrl.trim() } : p));
-      await dbUpdatePlace(db, editingPlaceId, editName.trim(), editUrl.trim());
+      setIsSaving(true);
+      const finalUrl = await expandUrl(editUrl.trim());
+      setPlaces(prev => prev.map(p => p.id === editingPlaceId ? { ...p, name: editName.trim(), url: finalUrl } : p));
+      await dbUpdatePlace(db, editingPlaceId, editName.trim(), finalUrl);
       setEditModalVisible(false);
       setEditingPlaceId(null);
+      setIsSaving(false);
     }
   };
 
@@ -116,17 +149,53 @@ export default function ItineraryScreen() {
     }
   };
 
+  const getLocationQuery = (place: Place): string => {
+    if (place.url) {
+      // 1. Try to extract exact lat/lng coordinates if present (!3d... !4d...)
+      const d3Match = place.url.match(/!3d(-?\d+\.\d+)!4d(-?\d+\.\d+)/);
+      if (d3Match) {
+         return `${d3Match[1]},${d3Match[2]}`;
+      }
+
+      // 2. Try the full address from the /place/ or /search/ route
+      const placeMatch = place.url.match(/\/(?:place|search)\/([^\/?]+)/);
+      if (placeMatch && placeMatch[1]) {
+        const decoded = decodeURIComponent(placeMatch[1].replace(/\+/g, ' '));
+        // If it looks like a generic name but we have @coordinates, use the coordinates for precision
+        const atMatch = place.url.match(/@(-?\d+\.\d+),(-?\d+\.\d+)/);
+        if (decoded.split(' ').length <= 2 && atMatch) {
+          return `${atMatch[1]},${atMatch[2]}`;
+        }
+        return decoded;
+      }
+
+      // 3. Fallback to extracting from q= parameter
+      const qMatch = place.url.match(/[\?&]q=([^&]+)/);
+      if (qMatch && qMatch[1]) {
+        return decodeURIComponent(qMatch[1].replace(/\+/g, ' '));
+      }
+      
+      // 4. Fallback to @lat,lng
+      const atMatch = place.url.match(/@(-?\d+\.\d+),(-?\d+\.\d+)/);
+      if (atMatch) {
+         return `${atMatch[1]},${atMatch[2]}`;
+      }
+    }
+    // Final fallback is the user-provided name
+    return place.name;
+  };
+
   const handleOpenRoute = () => {
     if (places.length === 0) {
       Alert.alert('No places', 'Add at least 1 place to create a route.');
       return;
     }
 
-    const destination = encodeURIComponent(places[places.length - 1].name);
+    const destination = encodeURIComponent(getLocationQuery(places[places.length - 1]));
     
     let waypoints = '';
     if (places.length > 1) {
-      const waypointsArray = places.slice(0, places.length - 1).map(p => p.name);
+      const waypointsArray = places.slice(0, places.length - 1).map(p => getLocationQuery(p));
       waypoints = `&waypoints=${encodeURIComponent(waypointsArray.join('|'))}`;
     }
 
@@ -248,15 +317,23 @@ export default function ItineraryScreen() {
               keyboardType="url"
             />
             <View style={styles.modalButtons}>
-              <TouchableOpacity style={styles.modalCancelButton} onPress={() => setAddModalVisible(false)}>
+              <TouchableOpacity 
+                style={styles.modalCancelButton} 
+                onPress={() => setAddModalVisible(false)}
+                disabled={isSaving}
+              >
                 <Text style={styles.modalCancelButtonText}>Cancel</Text>
               </TouchableOpacity>
               <TouchableOpacity 
-                style={[styles.modalSaveButton, !name.trim() && styles.modalSaveButtonDisabled]} 
+                style={[styles.modalSaveButton, (!name.trim() || isSaving) && styles.modalSaveButtonDisabled]} 
                 onPress={handleAddPlace} 
-                disabled={!name.trim()}
+                disabled={!name.trim() || isSaving}
               >
-                <Text style={styles.modalSaveButtonText}>Add</Text>
+                {isSaving ? (
+                  <ActivityIndicator color="#FFFFFF" />
+                ) : (
+                  <Text style={styles.modalSaveButtonText}>Add</Text>
+                )}
               </TouchableOpacity>
             </View>
           </View>
@@ -293,15 +370,23 @@ export default function ItineraryScreen() {
               keyboardType="url"
             />
             <View style={styles.modalButtons}>
-              <TouchableOpacity style={styles.modalCancelButton} onPress={() => setEditModalVisible(false)}>
+              <TouchableOpacity 
+                style={styles.modalCancelButton} 
+                onPress={() => setEditModalVisible(false)}
+                disabled={isSaving}
+              >
                 <Text style={styles.modalCancelButtonText}>Cancel</Text>
               </TouchableOpacity>
               <TouchableOpacity 
-                style={[styles.modalSaveButton, !editName.trim() && styles.modalSaveButtonDisabled]} 
+                style={[styles.modalSaveButton, (!editName.trim() || isSaving) && styles.modalSaveButtonDisabled]} 
                 onPress={handleEditSave} 
-                disabled={!editName.trim()}
+                disabled={!editName.trim() || isSaving}
               >
-                <Text style={styles.modalSaveButtonText}>Save</Text>
+                {isSaving ? (
+                  <ActivityIndicator color="#FFFFFF" />
+                ) : (
+                  <Text style={styles.modalSaveButtonText}>Save</Text>
+                )}
               </TouchableOpacity>
             </View>
           </View>
