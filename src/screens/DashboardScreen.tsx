@@ -1,5 +1,5 @@
-import React, { useMemo, useState, useCallback } from 'react';
-import { View, StyleSheet, Text, SafeAreaView, StatusBar, ScrollView, TouchableOpacity, Linking } from 'react-native';
+import React, { useMemo, useState, useCallback, useEffect } from 'react';
+import { View, StyleSheet, Text, SafeAreaView, StatusBar, ScrollView, TouchableOpacity, Linking, DeviceEventEmitter } from 'react-native';
 import CalendarPicker from 'react-native-calendar-picker';
 import { useNavigation, useFocusEffect } from '@react-navigation/native';
 import { NativeStackNavigationProp } from '@react-navigation/native-stack';
@@ -14,11 +14,21 @@ export default function DashboardScreen() {
   const [itinerary, setItinerary] = useState<ItineraryItems>({});
   const navigation = useNavigation<NavigationProp>();
 
+  const fetchItinerary = useCallback(async () => {
+    try {
+      const db = await getDbConnection();
+      const data = await loadItinerary(db);
+      setItinerary(data);
+    } catch (error) {
+      console.error("Failed to load itinerary from SQLite:", error);
+    }
+  }, []);
+
   useFocusEffect(
     useCallback(() => {
       let isActive = true;
 
-      const fetchItinerary = async () => {
+      const fetchIfActive = async () => {
         try {
           const db = await getDbConnection();
           const data = await loadItinerary(db);
@@ -30,13 +40,18 @@ export default function DashboardScreen() {
         }
       };
 
-      fetchItinerary();
+      fetchIfActive();
 
       return () => {
         isActive = false;
       };
     }, [])
   );
+
+  useEffect(() => {
+    const subscription = DeviceEventEmitter.addListener('RefreshDashboard', fetchItinerary);
+    return () => subscription.remove();
+  }, [fetchItinerary]);
 
   const todayString = useMemo(() => {
     const d = new Date();
