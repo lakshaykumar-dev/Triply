@@ -1,5 +1,5 @@
-import React, { useState, useEffect } from 'react';
-import { View, Text, TextInput, StyleSheet, TouchableOpacity, Linking, Modal, Alert, KeyboardAvoidingView, Platform, ActivityIndicator } from 'react-native';
+import React, { useState, useEffect, useMemo } from 'react';
+import { View, Text, TextInput, StyleSheet, TouchableOpacity, Linking, Modal, Alert, KeyboardAvoidingView, Platform, ActivityIndicator, PermissionsAndroid } from 'react-native';
 import DraggableFlatList, { ScaleDecorator, RenderItemParams } from 'react-native-draggable-flatlist';
 import { GestureHandlerRootView, Swipeable } from 'react-native-gesture-handler';
 import { RouteProp, useRoute } from '@react-navigation/native';
@@ -9,6 +9,7 @@ import { getDbConnection, getPlacesByDate, dbAddPlace, dbUpdatePlace, dbRemovePl
 import { Place } from '../StateContext';
 import { v4 as uuidv4 } from 'uuid';
 import { SQLiteDatabase } from 'react-native-sqlite-storage';
+import { WebView } from 'react-native-webview';
 
 type ItineraryScreenRouteProp = RouteProp<RootStackParamList, 'Itinerary'>;
 
@@ -56,6 +57,10 @@ export default function ItineraryScreen() {
   };
 
   useEffect(() => {
+    if (Platform.OS === 'android') {
+      PermissionsAndroid.request(PermissionsAndroid.PERMISSIONS.ACCESS_FINE_LOCATION);
+    }
+
     const loadData = async () => {
       try {
         const connection = await getDbConnection();
@@ -185,13 +190,9 @@ export default function ItineraryScreen() {
     return place.name;
   };
 
-  const handleOpenRoute = () => {
+  const mapUrl = useMemo(() => {
     const routePlaces = places.filter(p => !p.isDone);
-
-    if (routePlaces.length === 0) {
-      Alert.alert('No places', 'Add at least 1 pending place to create a route.');
-      return;
-    }
+    if (routePlaces.length === 0) return null;
 
     const destination = encodeURIComponent(getLocationQuery(routePlaces[routePlaces.length - 1]));
     
@@ -201,8 +202,15 @@ export default function ItineraryScreen() {
       waypoints = `&waypoints=${encodeURIComponent(waypointsArray.join('|'))}`;
     }
 
-    const mapUrl = `https://www.google.com/maps/dir/?api=1&destination=${destination}${waypoints}`;
-    Linking.openURL(mapUrl).catch(err => console.error("Couldn't open maps", err));
+    return `https://www.google.com/maps/dir/?api=1&destination=${destination}${waypoints}`;
+  }, [places]);
+
+  const handleOpenRouteApp = () => {
+    if (mapUrl) {
+      Linking.openURL(mapUrl).catch(err => console.error("Couldn't open maps", err));
+    } else {
+      Alert.alert('No places', 'Add at least 1 pending place to create a route.');
+    }
   };
 
   const renderRightActions = (item: Place) => (
@@ -265,25 +273,39 @@ export default function ItineraryScreen() {
 
   return (
     <GestureHandlerRootView style={styles.container}>
-      <Text style={styles.header}>Itinerary for {date}</Text>
-
       <View style={{ flex: 1 }}>
         <DraggableFlatList
           data={places}
           onDragEnd={({ data }) => handleDragEnd(data)}
           keyExtractor={(item) => item.id}
           renderItem={renderItem}
+          ListFooterComponent={
+            mapUrl ? (
+              <View style={styles.mapContainer}>
+                <View pointerEvents="none" style={styles.webviewWrapper}>
+                  <WebView 
+                    source={{ uri: mapUrl }} 
+                    style={styles.webview}
+                    startInLoadingState={true}
+                    geolocationEnabled={true}
+                    renderLoading={() => (
+                      <View style={styles.webviewLoaderContainer}>
+                        <ActivityIndicator size="large" color="#3B82F6" />
+                      </View>
+                    )}
+                  />
+                </View>
+                <TouchableOpacity style={styles.mapAppButton} onPress={handleOpenRouteApp}>
+                  <Feather name="external-link" size={16} color="#FFFFFF" style={styles.routeIcon} />
+                  <Text style={styles.routeButtonText}>Open in Google Maps App</Text>
+                </TouchableOpacity>
+              </View>
+            ) : null
+          }
           contentContainerStyle={styles.listContainer}
           ListEmptyComponent={<Text style={styles.emptyText}>No places added yet. Add some below!</Text>}
         />
       </View>
-
-      {places.length >= 1 && (
-        <TouchableOpacity style={styles.routeButton} onPress={handleOpenRoute}>
-          <Feather name="map" size={18} color="#FFFFFF" style={styles.routeIcon} />
-          <Text style={styles.routeButtonText}>Create Route in Google Maps</Text>
-        </TouchableOpacity>
-      )}
 
       <TouchableOpacity style={styles.fab} onPress={openAddModal}>
         <Feather name="plus" size={24} color="#FFFFFF" />
@@ -404,14 +426,6 @@ const styles = StyleSheet.create({
     flex: 1,
     backgroundColor: '#F8FAFC',
   },
-  header: {
-    fontSize: 22,
-    fontWeight: '800',
-    textAlign: 'center',
-    marginVertical: 20,
-    color: '#0F172A',
-    letterSpacing: 0.5,
-  },
   listContainer: {
     padding: 16,
     paddingBottom: 80, // Extra padding for FAB
@@ -517,21 +531,38 @@ const styles = StyleSheet.create({
     textDecorationLine: 'line-through',
     color: '#94A3B8',
   },
-  routeButton: {
-    backgroundColor: '#10B981',
-    marginHorizontal: 16,
-    marginBottom: 24,
-    marginTop: 12,
-    padding: 14,
+  mapContainer: {
+    height: 800,
+    marginTop: 16,
+    marginBottom: 16,
     borderRadius: 16,
+    backgroundColor: '#FFFFFF',
+    elevation: 4,
+    shadowColor: '#000',
+    shadowOpacity: 0.1,
+    shadowRadius: 6,
+    shadowOffset: { width: 0, height: 2 },
+    overflow: 'hidden',
+  },
+  webviewWrapper: {
+    flex: 1,
+  },
+  webview: {
+    flex: 1,
+  },
+  webviewLoaderContainer: {
+    position: 'absolute',
+    top: 0, bottom: 0, left: 0, right: 0,
+    justifyContent: 'center',
+    alignItems: 'center',
+    backgroundColor: '#F8FAFC',
+  },
+  mapAppButton: {
+    backgroundColor: '#10B981',
+    padding: 12,
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'center',
-    elevation: 6,
-    shadowColor: '#10B981',
-    shadowOpacity: 0.3,
-    shadowRadius: 8,
-    shadowOffset: { width: 0, height: 4 },
   },
   routeIcon: {
     marginRight: 8,
